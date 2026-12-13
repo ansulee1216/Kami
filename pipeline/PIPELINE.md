@@ -24,6 +24,8 @@ The owner is Ansu. He approves questions from his phone. Keep messages to him sh
    - Mix it up: don't pick two questions that overlap heavily (e.g. "ghosts" and "horror" on the same day).
    - You may write a new question in the same format if it uses an existing tag/trait and passes `check`
      (character questions can combine traits, e.g. `"trait":["fire powers","ice powers"]`).
+     A character question may also add `"show":["Magic"]` to accept anyone from an anime with that tag
+     (the "uses magic" question does this, since trait tags alone miss many mages).
 4. For each, choose a **Kami answer** with `python3 pipeline/kami.py kami anime=Ghost` (or `trait="wears glasses"`; see `python3 pipeline/kami.py traits` for all 429 traits).
    Pick a deep cut that a dedicated fan could plausibly know and that clearly fits the question,
    not just the single most obscure entry. Use your own knowledge to make sure it really fits.

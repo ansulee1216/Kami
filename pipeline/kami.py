@@ -4,7 +4,8 @@
   python3 pipeline/kami.py date [+N]          LA (America/Los_Angeles) date key, today or N days ahead, e.g. 2026-12-14
   python3 pipeline/kami.py bank               question bank with valid-answer counts, recently used ones marked
   python3 pipeline/kami.py kami <spec>        Kami candidates for one question spec, e.g.  anime=Ghost   or   trait="wears glasses"
-                                              (several traits: trait="fire powers|ice powers")
+                                              (several traits: trait="fire powers|ice powers";
+                                               add magic shows: trait="uses magic|magical girl;show=Magic|G:Mahou Shoujo")
   python3 pipeline/kami.py traits             every character trait with its answer count
   python3 pipeline/kami.py check <file>       validate a proposal file
   python3 pipeline/kami.py show <file>        print a proposal in plain words
@@ -58,6 +59,14 @@ class Lib:
                        "yr": a[6], "fm": a[7], "rank": i} for i, a in enumerate(d["anime"])]
         self.chars = [{"nm": c[0], "alt": c[1], "show": c[3], "tr": {d["traits"][t] for t in c[4]}, "rank": i}
                       for i, c in enumerate(d["chars"])]
+        # each character's anime tags (matched by title), for questions like "uses magic" that also accept magic shows
+        ti = {}
+        for a in self.anime:
+            for t in [a["ro"], a["en"], *a["syn"]]:
+                ti.setdefault(norm(t), a) if norm(t) else None
+        for c in self.chars:
+            a = ti.get(norm(c["show"]))
+            c["atags"] = a["tags"] if a else set()
 
     def trait_names(self, tr):
         """trait spec -> list of trait names: a list of names, one name, or old one-letter codes like 'g' / 'FIL'"""
@@ -72,7 +81,7 @@ class Lib:
     def fits(self, spec, x):
         if "anime" in spec:
             return spec["anime"] in x["tags"]
-        return any(t in x["tr"] for t in self.trait_names(spec["trait"]))
+        return any(t in x["tr"] for t in self.trait_names(spec["trait"])) or any(t in x["atags"] for t in spec.get("show", []))
 
     def pool(self, spec):
         return [x for x in (self.anime if "anime" in spec else self.chars) if self.fits(spec, x)]
@@ -110,8 +119,11 @@ def cmd_traits(lib):
 
 
 def cmd_kami(lib, arg):
-    k, v = arg.split("=", 1)
-    spec = {k: v.split("|") if k == "trait" else v}
+    spec = {}
+    for part in arg.split(";"):
+        kk, v = part.split("=", 1)
+        spec[kk] = v.split("|") if kk in ("trait", "show") else v
+    k = "anime" if "anime" in spec else "trait"
     pool = lib.pool(spec)
     cut = KAMI_ANIME_RANK if k == "anime" else KAMI_CHAR_RANK
     deep = [x for x in pool if x["rank"] >= cut]

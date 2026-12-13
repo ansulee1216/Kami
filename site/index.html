@@ -413,11 +413,11 @@ let SCENES=CUR,DAILY=CUR,DIVE=false;
 const TRC={g:'wears glasses',s:'scar on face',f:'can fly or levitate',w:'fights with a sword',F:'fire powers',I:'ice powers',L:'lightning powers',t:'can transform',n:'not human',m:'wears a mask',h:'iconic hat',e:'animal ears',R:'red hair',W:'white or silver hair',P:'pink hair',B:'blue hair',Y:'blonde hair',k:'royalty',T:'teacher',v:'has been an antagonist'};
 /* a scene's tr can be a list of trait names, one trait name, or old one-letter codes ('g', 'FIL') */
 const trs=sc=>sc._tr||(sc._tr=Array.isArray(sc.tr)?sc.tr:(/^[A-Za-z]{1,4}$/.test(sc.tr)&&[...sc.tr].every(c=>TRC[c])?[...sc.tr].map(c=>TRC[c]):[sc.tr]));
-const TQ=[[['can fly or levitate'],"Name a character who can defy gravity"],[['wears glasses'],"Name a character who wears glasses"],[['scar on face'],"Name a character with a scar on their face"],[['fights with a sword'],"Name a character who fights with a sword"],[['fire powers','ice powers','lightning powers'],"Name a character with fire, ice or lightning powers"],[['can transform'],"Name a character who can transform"],[['not human'],"Name a character who isn’t human"],[['wears a mask'],"Name a character who wears a mask"],[['iconic hat'],"Name a character known for their hat"],[['animal ears'],"Name a character with animal ears"],[['red hair'],"Name a red-haired character"],[['white or silver hair'],"Name a character with white or silver hair"],[['pink hair'],"Name a pink-haired character"],[['blue hair'],"Name a blue-haired character"],[['blonde hair'],"Name a blonde character"],[['royalty'],"Name a character who’s royalty"],[['has been an antagonist'],"Name an anime villain"],[['black hair'],"Name a black-haired character"],[['student','high school student','middle school student','elementary school student','university student'],"Name a character who’s a student"],[['has siblings','has a twin','quintuplet'],"Name a character who has a sibling"],[['knows martial arts'],"Name a character who knows martial arts"],[['uses magic','magical girl'],"Name a character who uses magic"],[['uses an alias','secret identity'],"Name a character with a secret identity or alias"],[['military member'],"Name a character in the military"],[['team captain'],"Name a character who’s a team captain"],[['strategist'],"Name a master strategist"],[['teacher','mentor'],"Name a character who’s a teacher or mentor"]];
+const TQ=[[['can fly or levitate'],"Name a character who can defy gravity"],[['wears glasses'],"Name a character who wears glasses"],[['scar on face'],"Name a character with a scar on their face"],[['fights with a sword'],"Name a character who fights with a sword"],[['fire powers','ice powers','lightning powers'],"Name a character with fire, ice or lightning powers"],[['can transform'],"Name a character who can transform"],[['not human'],"Name a character who isn’t human"],[['wears a mask'],"Name a character who wears a mask"],[['iconic hat'],"Name a character known for their hat"],[['animal ears'],"Name a character with animal ears"],[['red hair'],"Name a red-haired character"],[['white or silver hair'],"Name a character with white or silver hair"],[['pink hair'],"Name a pink-haired character"],[['blue hair'],"Name a blue-haired character"],[['blonde hair'],"Name a blonde character"],[['royalty'],"Name a character who’s royalty"],[['has been an antagonist'],"Name an anime villain"],[['black hair'],"Name a black-haired character"],[['student','high school student','middle school student','elementary school student','university student'],"Name a character who’s a student"],[['has siblings','has a twin','quintuplet'],"Name a character who has a sibling"],[['knows martial arts'],"Name a character who knows martial arts"],[['uses magic','magical girl'],"Name a character who uses magic",['Magic','G:Mahou Shoujo']],[['uses an alias','secret identity'],"Name a character with a secret identity or alias"],[['military member'],"Name a character in the military"],[['team captain'],"Name a character who’s a team captain"],[['strategist'],"Name a master strategist"],[['teacher','mentor'],"Name a character who’s a teacher or mentor"]];
 const AQ=[['G:Mecha','Name a mecha anime'],['G:Music','Name a music anime'],['Vampire','Name an anime with vampires'],['Idol','Name an idol anime'],['Food','Name an anime about food'],['Ninja','Name an anime with ninjas'],['Time Manipulation','Name an anime where someone messes with time'],['Video Games','Name an anime about video games'],['Detective','Name a detective anime'],['Pirates','Name an anime with pirates'],['Samurai','Name a samurai anime'],['Dragons','Name an anime with dragons'],['Post-Apocalyptic','Name a post-apocalyptic anime'],['Kaiju','Name an anime with giant monsters'],['G:Horror','Name a horror anime'],['Ghost','Name an anime with ghosts'],['Zombie','Name an anime with zombies'],['Martial Arts','Name a martial arts anime'],['Space','Name an anime set in space'],['Gods','Name an anime with gods'],['Survival','Name a survival anime'],['Delinquents','Name an anime about delinquents'],['Assassins','Name an anime with assassins'],['Witch','Name an anime with witches'],['Maids','Name an anime with maids'],['Virtual World','Name an anime set in a virtual world'],['Reincarnation','Name an anime about reincarnation'],['School Club','Name an anime about a school club'],['Card Battle','Name a card-battle anime'],['G:Mystery','Name a mystery anime'],['G:Psychological','Name a psychological anime'],['G:Mahou Shoujo','Name a magical girl anime'],['Monster Girl','Name an anime with monster girls'],['Revenge','Name a revenge anime'],['Twins','Name an anime with twins'],['Amnesia','Name an anime where someone loses their memory'],['Battle Royale','Name a battle royale anime'],['Swordplay','Name an anime with sword fights']];
 function buildDay(day=today){
   const cc=CUR.filter(s=>s.k!=='anime'),ca=CUR.filter(s=>s.k==='anime');
-  const cp=[...cc,...TQ.filter(([t])=>!cc.some(s=>trs(s).join('|')===t.join('|'))).map(([t,q])=>({q,tr:t,a:[]}))];
+  const cp=[...cc,...TQ.filter(([t])=>!cc.some(s=>trs(s).join('|')===t.join('|'))).map(([t,q,st])=>({q,tr:t,st,a:[]}))];
   const ap=[...ca,...AQ.map(([tg,q])=>({q,k:'anime',rule:tg.startsWith('G:')?{genre:tg.slice(2)}:{tag:tg},a:[]}))];
   const r=rng(7),sh=p=>{for(let i=p.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[p[i],p[j]]=[p[j],p[i]]}return p};sh(cp);sh(ap);
   const[y,m,dd]=day.split('-').map(Number),n=Math.round(Date.UTC(y,m-1,dd)/864e5);
@@ -427,15 +427,15 @@ function buildDay(day=today){
   const nA=n%2?4:3,nC=5-nA,aS=Math.floor(n*7/2),cS=Math.ceil(n*3/2);
   const a=[...Array(nA)].map((_,k)=>ap[(aS+k)%ap.length]),c=[...Array(nC)].map((_,k)=>cp[(cS+k)%cp.length]);
   return nA===3?[a[0],c[0],a[1],c[1],a[2]]:[a[0],a[1],c[0],a[2],a[3]]}
-/* data/schedule.json: {"YYYY-M-D":[{q, anime:"Tag" or "G:Genre" | trait:"wears glasses" or ["fire powers","ice powers"], kami:[name,sub,aliases], answers:[[name,tier,sub,aliases]]}]} */
+/* data/schedule.json: {"YYYY-M-D":[{q, anime:"Tag" or "G:Genre" | trait:"wears glasses" or ["fire powers","ice powers"] (+ optional show:["Magic"] = also anyone from an anime with that tag), kami:[name,sub,aliases], answers:[[name,tier,sub,aliases]]}]} */
 let SCHED=null;
 function specScene(s){if(!s||!s.q)return null;
   const a=(s.answers||[]).map(x=>[x[0],x[1],x[2]||'',x[3]||[]]);
   if(s.kami)a.push([s.kami[0],4,s.kami[1]||'',s.kami[2]||[]]);
   if(s.anime)return{q:s.q,k:'anime',rule:s.anime.startsWith('G:')?{genre:s.anime.slice(2)}:{tag:s.anime},a};
-  if(s.trait)return{q:s.q,tr:s.trait,a};
+  if(s.trait)return{q:s.q,tr:s.trait,st:s.show,a};
   return a.length?{q:s.q,a}:null}
-const hasTr=(sc,x)=>trs(sc).some(t=>x.tr.has(t));
+const hasTr=(sc,x)=>trs(sc).some(t=>x.tr.has(t))||!!(sc.st&&x.atags&&sc.st.some(t=>x.atags.has(t)));
 function kamiOf(sc){const h=sc.a.find(e=>e[1]===4);if(h||!DB)return h||null;let b=null;
   if(sc.k==='anime'){for(const a of DB.A)if(a.rank<4000&&okA(sc,a))b=a;return b?[b.en||b.ro,4,aSub(b)]:null}
   if(sc.tr){for(const c of DB.C)if(hasTr(sc,c))b=c;return b?[b.nm,4,b.show]:null}return null}
@@ -445,6 +445,7 @@ const dbReady=fetch('data/library.json').then(r=>{if(!r.ok)throw 0;return r.json
   const C=d.chars.map((x,j)=>({nm:x[0],alt:x[1],fav:x[2],show:x[3],tr:new Set((x[4]||[]).map(t=>d.traits[t])),rank:j}));
   const aK=a=>{const ts=[a.ro,a.en,...a.syn].filter(Boolean);return[...ts,...ts.map(x=>x.split(/[:\-–(]/)[0])].map(norm)};
   const cK=c=>{const ws=c.nm.split(/\s+/);return[c.nm,ws.slice().reverse().join(' '),...c.alt,...[c.nm,...c.alt].flatMap(x=>x.split(/\s+/)).filter(w=>w.length>=3)].map(norm)};
+  {const ti=new Map();for(const a of A)for(const t of[a.ro,a.en,...a.syn]){const k=norm(t||'');if(k&&!ti.has(k))ti.set(k,a)}for(const c of C){const a=ti.get(norm(c.show||''));c.atags=a?a.tags:null}}
   DB={A,C,aK,cK,aIdx:mkIdx(A,aK),cIdx:mkIdx(C,cK),cAll:null};
   return fetch('data/schedule.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null).then(x=>{SCHED=x;SCENES=DAILY=buildDay()});
 }).catch(()=>{});
@@ -464,11 +465,17 @@ function match(sc,txt){
     return x?[cur[0],sc.k==='anime'?TIER_A(x.rank):TIER_C(x.rank),cur[2],cur[3]]:cur}
   if(!DB)return null;
   if(sc.k==='anime'){
-    const a=dbBest(DB.aIdx,DB.A,[t],x=>okA(sc,x))||dbFuzzy(elig(sc),[t]);
+    const ex=dbBest(DB.aIdx,DB.A,[t]),a=dbBest(DB.aIdx,DB.A,[t],x=>okA(sc,x))||(ex?null:dbFuzzy(elig(sc),[t]));
     if(a)return[a.en||a.ro,TIER_A(a.rank),aSub(a)];
     if(dbBest(DB.aIdx,DB.A,[t]))lastMiss='Wrong category';
     return null}
-  if(sc.tr){const c=dbBest(DB.cIdx,DB.C,[t],x=>hasTr(sc,x))||dbFuzzy(trPairs(sc),[t]);if(c)return[c.nm,TIER_C(c.rank),c.show]}
+  if(sc.tr){
+    /* exact name: if the best-known character with that name doesn't fit, accept a fitting one only if its full name/alias was typed
+       or it's similarly well known (so "levi" isn't swapped for an obscure Levi); spelling guesses only when the name matches nobody */
+    const ex=dbBest(DB.cIdx,DB.C,[t]),f=dbBest(DB.cIdx,DB.C,[t],x=>hasTr(sc,x));
+    const full=x=>[x.nm,x.nm.split(/\s+/).reverse().join(' '),...x.alt].map(norm).includes(t);
+    const c=f&&(f===ex||full(f)||f.rank<=ex.rank*4+100)?f:(ex?null:dbFuzzy(trPairs(sc),[t]));
+    if(c)return[c.nm,TIER_C(c.rank),c.show]}
   if(findChar([t]))lastMiss='Doesn’t fit this one';
   return null}
 
@@ -595,7 +602,7 @@ dbReady.then(()=>{if(!saved||saved.d!==today||saved.q)return;
   saved=null;try{localStorage.removeItem('kami-day')}catch(e){}
   const n=st.streak||1,a=$('arcTxt');a.innerHTML='';const b=document.createElement('b');b.textContent=`第${n}話`;a.append(b,`Day ${n} Arc begins`);$('begin').textContent="Begin Today's Episode"});
 /* a saved result is shown with the questions it was played on, even if today's questions were edited afterwards */
-function savedScenes(){if(!saved.q||saved.q.every((q,k)=>SCENES[k]&&SCENES[k].q===q))return;const pool=[...SCENES,...pastScenes(),...CUR,...TQ.map(([t,q])=>({q,tr:t,a:[]})),...AQ.map(([tg,q])=>({q,k:'anime',rule:tg.startsWith('G:')?{genre:tg.slice(2)}:{tag:tg},a:[]}))];SCENES=saved.q.map(q=>pool.find(s=>s.q===q)||{q,a:[]})}
+function savedScenes(){if(!saved.q||saved.q.every((q,k)=>SCENES[k]&&SCENES[k].q===q))return;const pool=[...SCENES,...pastScenes(),...CUR,...TQ.map(([t,q,st])=>({q,tr:t,st,a:[]})),...AQ.map(([tg,q])=>({q,k:'anime',rule:tg.startsWith('G:')?{genre:tg.slice(2)}:{tag:tg},a:[]}))];SCENES=saved.q.map(q=>pool.find(s=>s.q===q)||{q,a:[]})}
 function showSaved(){savedScenes();power=saved.p;res=saved.r.map(([t,nm,sb],k)=>({tier:t,e:nm?(SCENES[k].a.find(x=>x[0]===nm)||[nm,t,sb||'']):null}));$('intro').classList.add('hide');$('sq').innerHTML=res.map(x=>`<i class="dot t${x.tier}"></i>`).join('');trailTier=Math.max(1,...res.map(x=>x.tier));target=power*K;tau=420;setPower(power);setTimeout(finish,1600)}
 $('begin').addEventListener('click',()=>dbReady.then(()=>done()?showSaved():start()));
 const dev=()=>$('again').classList.toggle('hide',location.hash!=='#dev');dev();addEventListener('hashchange',dev);
