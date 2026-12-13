@@ -556,7 +556,7 @@ function compare(){const T=$('vsTxt'),you=$('vsYou');you.style.left='0%';request
     const bins=Array(25).fill(0);let below=0,eq=0;for(const[v,n]of Object.entries(h.c)){const p=+v;bins[Math.min(24,Math.floor(p/20))]+=n;if(p<power)below+=n;else if(p===power)eq+=n}
     const mx=Math.max(1,...bins),mine=Math.min(24,Math.floor(power/20));$('vsHist').innerHTML=bins.map((n,k)=>`<i class="${k===mine?'me':''}" style="height:${n?Math.max(8,n/mx*100):4}%"></i>`).join('');
     const others=h.n-1;
-    if(others<3){T.textContent=`You’re one of today’s first ${Math.max(1,h.n)} adventurers — check back later to see how you stack up.`;return}
+    if(others<3){T.textContent='You’re one of today’s first adventurers — check back later to see how you stack up.';return}
     const beat=Math.round((below+(eq-1)/2)/others*100);
     T.innerHTML='';const b=document.createElement('b');b.textContent=beat>=50?`Top ${Math.max(1,100-beat)}%`:`You beat ${beat}%`;T.append(b,` of ${h.n.toLocaleString()} players today`)})
   .catch(()=>{T.textContent='Player comparison isn’t available right now.'})}
