@@ -1,0 +1,13 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Noto+Sans+JP:wght@700;900&display=swap');
+body{margin:0;background:#cdeeff;color:#241b30;font:500 16px/1.6 "Outfit","Noto Sans JP",system-ui,sans-serif}
+.page{max-width:680px;margin:32px auto;padding:28px 26px;background:#fffaf0;border:2.5px solid #241b30;border-radius:16px;box-shadow:5px 5px 0 #241b30}
+h1{font-family:"Outfit","Noto Sans JP",sans-serif;font-weight:800;color:#ef4b3a;font-size:32px;line-height:1.2;margin:10px 0 6px}
+h2{font-size:18px;font-weight:900;margin:26px 0 6px}
+a{color:#2f6fd6}
+.back{font-weight:700;text-decoration:none}
+.meta,.small{color:#7d7183;font-size:13px}
+.lead{font-size:17px}
+table{border-collapse:collapse;width:100%;margin:10px 0}
+th,td{text-align:left;padding:8px 10px;border-bottom:2px dashed #e4d6bf}
+th{font-weight:900}
+@media (max-width:720px){.page{margin:0;border-radius:0;border-left:0;border-right:0}}

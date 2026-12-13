@@ -1,0 +1,234 @@
+{
+ "anime": [
+  {
+   "q": "Name a mecha anime",
+   "anime": "G:Mecha"
+  },
+  {
+   "q": "Name a music anime",
+   "anime": "G:Music"
+  },
+  {
+   "q": "Name an anime with vampires",
+   "anime": "Vampire"
+  },
+  {
+   "q": "Name an idol anime",
+   "anime": "Idol"
+  },
+  {
+   "q": "Name an anime about food",
+   "anime": "Food"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "anime": "Ninja"
+  },
+  {
+   "q": "Name an anime where someone messes with time",
+   "anime": "Time Manipulation"
+  },
+  {
+   "q": "Name an anime about video games",
+   "anime": "Video Games"
+  },
+  {
+   "q": "Name a detective anime",
+   "anime": "Detective"
+  },
+  {
+   "q": "Name an anime with pirates",
+   "anime": "Pirates"
+  },
+  {
+   "q": "Name a samurai anime",
+   "anime": "Samurai"
+  },
+  {
+   "q": "Name an anime with dragons",
+   "anime": "Dragons"
+  },
+  {
+   "q": "Name a post-apocalyptic anime",
+   "anime": "Post-Apocalyptic"
+  },
+  {
+   "q": "Name an anime with giant monsters",
+   "anime": "Kaiju"
+  },
+  {
+   "q": "Name a horror anime",
+   "anime": "G:Horror"
+  },
+  {
+   "q": "Name an anime with ghosts",
+   "anime": "Ghost"
+  },
+  {
+   "q": "Name an anime with zombies",
+   "anime": "Zombie"
+  },
+  {
+   "q": "Name a martial arts anime",
+   "anime": "Martial Arts"
+  },
+  {
+   "q": "Name an anime set in space",
+   "anime": "Space"
+  },
+  {
+   "q": "Name an anime with gods",
+   "anime": "Gods"
+  },
+  {
+   "q": "Name a survival anime",
+   "anime": "Survival"
+  },
+  {
+   "q": "Name an anime about delinquents",
+   "anime": "Delinquents"
+  },
+  {
+   "q": "Name an anime with assassins",
+   "anime": "Assassins"
+  },
+  {
+   "q": "Name an anime with witches",
+   "anime": "Witch"
+  },
+  {
+   "q": "Name an anime with maids",
+   "anime": "Maids"
+  },
+  {
+   "q": "Name an anime set in a virtual world",
+   "anime": "Virtual World"
+  },
+  {
+   "q": "Name an anime about reincarnation",
+   "anime": "Reincarnation"
+  },
+  {
+   "q": "Name an anime about a school club",
+   "anime": "School Club"
+  },
+  {
+   "q": "Name a card-battle anime",
+   "anime": "Card Battle"
+  },
+  {
+   "q": "Name a mystery anime",
+   "anime": "G:Mystery"
+  },
+  {
+   "q": "Name a psychological anime",
+   "anime": "G:Psychological"
+  },
+  {
+   "q": "Name a magical girl anime",
+   "anime": "G:Mahou Shoujo"
+  },
+  {
+   "q": "Name an anime with monster girls",
+   "anime": "Monster Girl"
+  },
+  {
+   "q": "Name a revenge anime",
+   "anime": "Revenge"
+  },
+  {
+   "q": "Name an anime with twins",
+   "anime": "Twins"
+  },
+  {
+   "q": "Name an anime where someone loses their memory",
+   "anime": "Amnesia"
+  },
+  {
+   "q": "Name a battle royale anime",
+   "anime": "Battle Royale"
+  },
+  {
+   "q": "Name an anime with sword fights",
+   "anime": "Swordplay"
+  },
+  {
+   "q": "Name an anime where someone gets sent to another world",
+   "anime": "Isekai"
+  },
+  {
+   "q": "Name a sports anime",
+   "anime": "G:Sports"
+  }
+ ],
+ "character": [
+  {
+   "q": "Name a character who can defy gravity",
+   "trait": "f"
+  },
+  {
+   "q": "Name a character who wears glasses",
+   "trait": "g"
+  },
+  {
+   "q": "Name a character with a scar on their face",
+   "trait": "s"
+  },
+  {
+   "q": "Name a character who fights with a sword",
+   "trait": "w"
+  },
+  {
+   "q": "Name a character with fire, ice or lightning powers",
+   "trait": "FIL"
+  },
+  {
+   "q": "Name a character who can transform",
+   "trait": "t"
+  },
+  {
+   "q": "Name a character who isn’t human",
+   "trait": "n"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "trait": "m"
+  },
+  {
+   "q": "Name a character known for their hat",
+   "trait": "h"
+  },
+  {
+   "q": "Name a character with animal ears",
+   "trait": "e"
+  },
+  {
+   "q": "Name a red-haired character",
+   "trait": "R"
+  },
+  {
+   "q": "Name a character with white or silver hair",
+   "trait": "W"
+  },
+  {
+   "q": "Name a pink-haired character",
+   "trait": "P"
+  },
+  {
+   "q": "Name a blue-haired character",
+   "trait": "B"
+  },
+  {
+   "q": "Name a blonde character",
+   "trait": "Y"
+  },
+  {
+   "q": "Name a character who’s royalty",
+   "trait": "k"
+  },
+  {
+   "q": "Name an anime villain",
+   "trait": "v"
+  }
+ ]
+}

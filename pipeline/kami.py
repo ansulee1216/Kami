@@ -1,0 +1,183 @@
+#!/usr/bin/env python3
+"""Kami daily-question toolkit. Run from the repo root.
+
+  python3 pipeline/kami.py date [+N]          LA (America/Los_Angeles) date key, today or N days ahead, e.g. 2026-12-14
+  python3 pipeline/kami.py bank               question bank with valid-answer counts, recently used ones marked
+  python3 pipeline/kami.py kami <spec>        Kami candidates for one question spec, e.g.  anime=Ghost   or   trait=g
+  python3 pipeline/kami.py check <file>       validate a proposal file
+  python3 pipeline/kami.py show <file>        print a proposal in plain words
+  python3 pipeline/kami.py publish <date>     copy pipeline/proposals/<date>.json into site/data/schedule.json + history
+
+Date keys follow the game: no zero padding (2026-12-4, not 2026-12-04).
+A proposal is a JSON list of 5 scenes, each {"q": text, "anime": tag | "G:Genre"} or {"q": text, "trait": letters},
+plus "kami": [name, subtitle]. Mix: 3-4 anime scenes and 1-2 character scenes.
+"""
+import json, sys, datetime, unicodedata, re
+from zoneinfo import ZoneInfo
+
+ROOT = __file__.rsplit("/pipeline/", 1)[0]
+LIB = f"{ROOT}/site/data/library.json"
+SCHED = f"{ROOT}/site/data/schedule.json"
+HIST = f"{ROOT}/pipeline/history.json"
+BANK = f"{ROOT}/pipeline/question_bank.json"
+KAMI_ANIME_RANK, KAMI_CHAR_RANK = 2500, 2500   # same cut-offs as the game
+
+
+def load(p):
+    with open(p, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def save(p, obj, indent=1):
+    with open(p, "w", encoding="utf-8") as f:
+        json.dump(obj, f, ensure_ascii=False, indent=indent)
+        f.write("\n")
+
+
+def key(d):
+    return f"{d.year}-{d.month}-{d.day}"
+
+
+def la_date(offset=0):
+    return datetime.datetime.now(ZoneInfo("America/Los_Angeles")).date() + datetime.timedelta(days=offset)
+
+
+def norm(s):
+    return re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", s or "").lower())
+
+
+class Lib:
+    def __init__(self):
+        d = load(LIB)
+        self.tags = d["tags"]
+        self.traits = d["traits"]
+        self.anime = [{"ro": a[1], "en": a[2], "syn": a[3], "tags": {d["tags"][t] for t in a[5]},
+                       "yr": a[6], "fm": a[7], "rank": i} for i, a in enumerate(d["anime"])]
+        self.chars = [{"nm": c[0], "alt": c[1], "show": c[3], "tr": c[4], "rank": i} for i, c in enumerate(d["chars"])]
+
+    def fits(self, spec, x):
+        if "anime" in spec:
+            return spec["anime"] in x["tags"]
+        return any(t in x["tr"] for t in spec["trait"])
+
+    def pool(self, spec):
+        return [x for x in (self.anime if "anime" in spec else self.chars) if self.fits(spec, x)]
+
+    def find(self, spec, name):
+        n = norm(name)
+        for x in self.pool(spec):
+            names = [x["ro"], x["en"], *x["syn"]] if "anime" in spec else [x["nm"], *x["alt"]]
+            if n in {norm(v) for v in names if v}:
+                return x
+        return None
+
+
+def recent(days=30):
+    h = load(HIST)
+    cut = la_date(-days)
+    return {e["q"] for e in h if datetime.date.fromisoformat(e["iso"]) >= cut}
+
+
+def cmd_bank(lib):
+    used = recent()
+    b = load(BANK)
+    for kind in ("anime", "character"):
+        print(f"== {kind} ==")
+        for s in b[kind]:
+            n = len(lib.pool(s))
+            print(f"  {n:5d} answers  {'(used in last 30 days) ' if s['q'] in used else ''}{s['q']}   {json.dumps({k: v for k, v in s.items() if k != 'q'})}")
+
+
+def cmd_kami(lib, arg):
+    k, v = arg.split("=", 1)
+    spec = {k: v}
+    pool = lib.pool(spec)
+    cut = KAMI_ANIME_RANK if k == "anime" else KAMI_CHAR_RANK
+    deep = [x for x in pool if x["rank"] >= cut]
+    print(f"{len(pool)} valid answers, {len(deep)} at Kami depth (rank >= {cut}). Deep cuts, most recognizable first:")
+    for x in deep[:25]:
+        if k == "anime":
+            print(f"  #{x['rank'] + 1:5d}  {x['en'] or x['ro']}  |  {x['ro']}  |  {x['yr']} {x['fm']}")
+        else:
+            print(f"  #{x['rank'] + 1:5d}  {x['nm']}  |  {x['show']}")
+
+
+def cmd_check(lib, path):
+    p = load(path)
+    errs = []
+    if not isinstance(p, list) or len(p) != 5:
+        errs.append("proposal must be a list of exactly 5 scenes")
+        p = p if isinstance(p, list) else []
+    na = sum(1 for s in p if "anime" in s)
+    if not 3 <= na <= 4:
+        errs.append(f"needs 3-4 anime scenes, has {na}")
+    used = recent()
+    for i, s in enumerate(p, 1):
+        if not s.get("q"):
+            errs.append(f"scene {i}: missing q")
+        if ("anime" in s) == ("trait" in s):
+            errs.append(f"scene {i}: needs exactly one of anime / trait")
+            continue
+        if "anime" in s and s["anime"] not in lib.tags:
+            errs.append(f"scene {i}: unknown anime tag {s['anime']!r}")
+            continue
+        if "trait" in s and any(t not in lib.traits for t in s["trait"]):
+            errs.append(f"scene {i}: unknown trait {s['trait']!r}")
+            continue
+        n = len(lib.pool(s))
+        if n < 20:
+            errs.append(f"scene {i}: only {n} valid answers (need 20+)")
+        if s.get("q") in used:
+            errs.append(f"scene {i}: question used in the last 30 days")
+        k = s.get("kami")
+        if not k:
+            errs.append(f"scene {i}: missing kami answer")
+        else:
+            x = lib.find(s, k[0])
+            if not x:
+                errs.append(f"scene {i}: kami answer {k[0]!r} not found among valid answers")
+    qs = [s.get("q") for s in p]
+    if len(set(qs)) != len(qs):
+        errs.append("duplicate questions")
+    print("OK" if not errs else "PROBLEMS:\n  " + "\n  ".join(errs))
+    return not errs
+
+
+def cmd_show(path):
+    for i, s in enumerate(load(path), 1):
+        kind = "Anime" if "anime" in s else "Character"
+        k = s.get("kami") or ["?", ""]
+        print(f"{i}. [{kind}] {s['q']}\n   Kami answer: {k[0]}" + (f" ({k[1]})" if k[1] else ""))
+
+
+def cmd_publish(lib, date):
+    prop = f"{ROOT}/pipeline/proposals/{date}.json"
+    p = load(prop)
+    if not cmd_check(lib, prop):
+        print("refusing to publish an invalid proposal")
+        return False
+    sched = load(SCHED)
+    sched[date] = p
+    iso = datetime.date(*map(int, date.split("-")))
+    sched = {k: v for k, v in sched.items() if datetime.date(*map(int, k.split("-"))) >= iso - datetime.timedelta(days=2)}
+    save(SCHED, sched, indent=None)
+    h = [e for e in load(HIST) if e["date"] != date]
+    h += [{"date": date, "iso": iso.isoformat(), "q": s["q"]} for s in p]
+    save(HIST, h)
+    print(f"published {date}")
+    return True
+
+
+if __name__ == "__main__":
+    a = sys.argv[1:]
+    if not a:
+        print(__doc__)
+    elif a[0] == "date":
+        print(key(la_date(int(a[1]) if len(a) > 1 else 0)))
+    elif a[0] == "show":
+        cmd_show(a[1])
+    else:
+        lib = Lib()
+        ok = {"bank": lambda: cmd_bank(lib), "kami": lambda: cmd_kami(lib, a[1]),
+              "check": lambda: cmd_check(lib, a[1]), "publish": lambda: cmd_publish(lib, a[1])}[a[0]]()
+        sys.exit(0 if ok in (None, True) else 1)
