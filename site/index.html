@@ -196,6 +196,12 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--pink);outline-o
 .vsLbl span{position:absolute;transform:translateX(-50%)}
 #vsTxt{font-size:14px;font-weight:700;margin-top:4px;text-align:center}
 #vsTxt b{color:var(--red)}
+/* boxes ~15% see-through so the world shows faintly behind them */
+.box,#hud.box,#intro{background-color:rgba(255,250,240,.85)!important}
+.row,.vs{background:rgba(246,236,219,.85)}
+.alist,.alist h4{background:rgba(255,250,240,.85)}
+.alist h4{background:rgba(255,250,240,.96)}
+.vsEst{display:block;font-size:11px;font-weight:600;color:var(--soft);margin-top:1px}
 /* every valid answer, per question */
 .more{grid-column:2/4;justify-self:start;background:none;font-size:13px;font-weight:800;color:#2f6fd6;padding:4px 0;min-height:0}
 .alist{grid-column:1/4;max-height:230px;overflow:auto;background:var(--paper);border:2px solid #e4d6bf;border-radius:10px;padding:6px 10px;margin-top:4px;overscroll-behavior:contain}
@@ -221,7 +227,7 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--pink);outline-o
     <div id="vsTxt"></div>
   </div>
   <div class="rows" id="rows"></div>
-  <div class="acts"><button class="pri" id="share">Copy my results</button><button id="dive">Dive More ↓</button><button id="backToday" class="hide">Today's results</button><button id="again" class="hide">Replay (dev)</button></div>
+  <div class="acts"><button class="pri" id="share">Copy my results</button><button id="dive">Ascend More ↑</button><button id="backToday" class="hide">Today's results</button><button id="again" class="hide">Replay (dev)</button></div>
   <div id="adRes" class="adslot hide" aria-label="Advertisement"></div>
   <div class="note hand" id="cd">next episode drops at midnight</div>
 </section>
@@ -516,8 +522,8 @@ function gate(){$('bar').classList.add('hide');$('chipwrap').querySelectorAll('.
 $('seePL').addEventListener('click',()=>{$('seePL').classList.add('hide');finish()});
 function finish(){
   $('play').classList.add('hide');$('bar').classList.add('hide');$('seePL').classList.add('hide');$('res').classList.remove('hide');$('res').scrollTop=0;
-  $('share').classList.toggle('hide',DIVE);$('backToday').classList.toggle('hide',!DIVE);$('vs').classList.toggle('hide',DIVE);$('dive').textContent=DIVE?'Dive again ↓':'Dive More ↓';
-  if(DIVE){$('resArc').textContent='Dive · practice run';finishBody();return}
+  $('share').classList.toggle('hide',DIVE);$('backToday').classList.toggle('hide',!DIVE);$('vs').classList.toggle('hide',DIVE);$('dive').textContent=DIVE?'Ascend again ↑':'Ascend More ↑';
+  if(DIVE){$('resArc').textContent='Ascend · practice run';finishBody();return}
   if(st.last!==today){st.streak=arcDay();st.last=today;try{localStorage.setItem('kami-st',JSON.stringify(st))}catch(e){}}
   try{localStorage.setItem('kami-day',JSON.stringify({d:today,p:power,r:res.map(x=>[x.tier,x.e?x.e[0]:null,x.e?x.e[2]:null])}))}catch(e){}
   $('resArc').textContent=`第${st.streak}話 · Day ${st.streak} Arc`;
@@ -548,18 +554,26 @@ function answerList(sc){const box=document.createElement('div');box.className='a
     g.slice(0,CAP).forEach(x=>{const r=document.createElement('div'),n=document.createElement('span'),s=document.createElement('small');n.textContent=x[0];s.textContent=x[2];r.append(n,s);box.appendChild(r)});
     if(g.length>CAP){const r=document.createElement('div');r.className='moreN';r.textContent=`…and ${g.length-CAP} more`;box.appendChild(r)}});
   return box}
-/* how you stack up: anonymous daily score counter (only the score is sent, once per day) */
-function compare(){const T=$('vsTxt'),you=$('vsYou');you.style.left='0%';requestAnimationFrame(()=>you.style.left=Math.min(100,power/5)+'%');$('vsHist').innerHTML='';T.textContent='Checking today’s players…';
+/* how you stack up: anonymous daily score counter (only the score is sent, once per day).
+   Until 5+ players have finished today, an estimated typical-score curve is shown instead
+   (its average sits somewhere between low B and upper A, fixed for the whole day). */
+function baseline(day){const[y,m,d]=day.split('-').map(Number),r=rng(Math.round(Date.UTC(y,m-1,d)/864e5)+17);r();
+  const mean=120+r()*140,sd=58+r()*22,pdf=x=>Math.exp(-((x-mean)**2)/(2*sd*sd));
+  const cdf=x=>{const z=(x-mean)/(sd*Math.SQRT2),t=1/(1+.3275911*Math.abs(z)),e=1-(((((1.061405429*t-1.453152027)*t)+1.421413741)*t-.284496736)*t+.254829592)*t*Math.exp(-z*z);return .5*(1+(z<0?-e:e))};
+  return{bins:Array.from({length:25},(_,k)=>pdf(k*20+10)),beat:p=>cdf(p)*100,mean}}
+function drawVs(bins,beat,est){const mx=Math.max(1e-9,...bins),mine=Math.min(24,Math.floor(power/20));
+  $('vsHist').innerHTML=bins.map((n,k)=>`<i class="${k===mine?'me':''}" style="height:${n?Math.max(8,n/mx*100):4}%"></i>`).join('');
+  const b=Math.max(1,Math.min(99,Math.round(beat))),T=$('vsTxt');T.innerHTML='';const s=document.createElement('b');
+  s.textContent=b>=50?`Top ${100-b}%`:`You beat ${b}%`;T.append(s,' of players today');
+  if(est){const n=document.createElement('small');n.className='vsEst';n.textContent='estimated · live stats kick in once more players finish';T.appendChild(n)}}
+function compare(){const you=$('vsYou');you.style.left='0%';requestAnimationFrame(()=>you.style.left=Math.min(100,power/5)+'%');
+  const B=baseline(today);drawVs(B.bins,B.beat(power),true);
   let sent=null;try{sent=localStorage.getItem('kami-sent')}catch(e){}
   const req=sent===today?fetch('api/day?d='+today,{cache:'no-store'}):fetch('api/day',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({d:today,p:power})});
   req.then(r=>{if(!r.ok)throw 0;return r.json()}).then(h=>{if(sent!==today)try{localStorage.setItem('kami-sent',today)}catch(e){}
+    if(h.n<5)return;
     const bins=Array(25).fill(0);let below=0,eq=0;for(const[v,n]of Object.entries(h.c)){const p=+v;bins[Math.min(24,Math.floor(p/20))]+=n;if(p<power)below+=n;else if(p===power)eq+=n}
-    const mx=Math.max(1,...bins),mine=Math.min(24,Math.floor(power/20));$('vsHist').innerHTML=bins.map((n,k)=>`<i class="${k===mine?'me':''}" style="height:${n?Math.max(8,n/mx*100):4}%"></i>`).join('');
-    const others=h.n-1;
-    if(others<3){T.textContent='You’re one of today’s first adventurers — check back later to see how you stack up.';return}
-    const beat=Math.round((below+(eq-1)/2)/others*100);
-    T.innerHTML='';const b=document.createElement('b');b.textContent=beat>=50?`Top ${Math.max(1,100-beat)}%`:`You beat ${beat}%`;T.append(b,` of ${h.n.toLocaleString()} players today`)})
-  .catch(()=>{T.textContent='Player comparison isn’t available right now.'})}
+    drawVs(bins,(below+(eq-1)/2)/(h.n-1)*100,false)}).catch(()=>{})}
 /* Dive More: practice with questions that already appeared (doesn't count for streaks or the daily comparison) */
 const LAUNCH='2026-12-13';
 function pastScenes(){const out=[],seen=new Set(),[y,m,d]=LAUNCH.split('-').map(Number),[ty,tm,td]=today.split('-').map(Number);
