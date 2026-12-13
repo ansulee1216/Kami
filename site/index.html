@@ -102,7 +102,7 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--pink);outline-o
   <div class="ep" id="arcTxt"><b>第1話</b>Day 1 Arc begins</div>
   <button class="go" id="begin">Begin Today's Episode</button>
   <div class="legend" id="legend"></div>
-  <div class="note" id="dbnote">Loading the anime library…</div>
+  <div class="note" id="dbnote">How deep does your anime knowledge go?</div>
   <div class="note links"><a href="about.html">How to play</a> · <a href="privacy.html">Privacy</a></div>
 </section>
 
@@ -411,9 +411,8 @@ const dbReady=fetch('data/library.json').then(r=>{if(!r.ok)throw 0;return r.json
   const aK=a=>{const ts=[a.ro,a.en,...a.syn].filter(Boolean);return[...ts,...ts.map(x=>x.split(/[:\-–(]/)[0])].map(norm)};
   const cK=c=>{const ws=c.nm.split(/\s+/);return[c.nm,ws.slice().reverse().join(' '),...c.alt,...[c.nm,...c.alt].flatMap(x=>x.split(/\s+/)).filter(w=>w.length>=3)].map(norm)};
   DB={A,C,aK,cK,aIdx:mkIdx(A,aK),cIdx:mkIdx(C,cK),cAll:null};
-  $('dbnote').textContent=`Answers checked against ${A.length.toLocaleString()} anime and ${C.length.toLocaleString()} characters`;
   return fetch('data/schedule.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null).then(x=>{SCHED=x;SCENES=buildDay()});
-}).catch(()=>{$('dbnote').textContent=''});
+}).catch(()=>{});
 const okA=(sc,a)=>!sc.rule||((!sc.rule.tag||a.tags.has(sc.rule.tag))&&(!sc.rule.genre||a.tags.has('G:'+sc.rule.genre)));
 function dbBest(map,list,ks,f){let b=null;for(const k of ks)for(const j of map.get(k)||[]){const x=list[j];if(f&&!f(x))continue;if(!b||x.rank<b.rank)b=x}return b}
 function dbFuzzy(pairs,ks){let b=null,bd=9;for(const t of ks){if(t.length<5)continue;const lim=t.length>=9?2:1;for(const[k,x]of pairs){if(Math.abs(k.length-t.length)>lim)continue;const d=lev(t,k);if(d<=lim&&(d<bd||(d===bd&&x.rank<b.rank))){bd=d;b=x}}}return b}
