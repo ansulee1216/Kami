@@ -183,7 +183,7 @@ def cmd_publish(lib, date):
     sched = load(SCHED)
     sched[date] = p
     iso = datetime.date(*map(int, date.split("-")))
-    sched = {k: v for k, v in sched.items() if datetime.date(*map(int, k.split("-"))) >= iso - datetime.timedelta(days=2)}
+    # keep every past day: the game's "Dive More" practice mode replays questions that already appeared
     save(SCHED, sched, indent=None)
     h = [e for e in load(HIST) if e["date"] != date]
     h += [{"date": date, "iso": iso.isoformat(), "q": s["q"]} for s in p]

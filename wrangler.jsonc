@@ -1,6 +1,9 @@
 {
-  // Cloudflare settings: serve only the site/ folder (pipeline/ stays private)
+  // Cloudflare settings: serve the site/ folder (pipeline/ stays private) and run worker/index.js for /api/*
   "name": "kami",
   "compatibility_date": "2026-12-01",
-  "assets": { "directory": "./site" }
+  "main": "worker/index.js",
+  "assets": { "directory": "./site" },
+  "durable_objects": { "bindings": [{ "name": "DAYS", "class_name": "DayStats" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["DayStats"] }]
 }

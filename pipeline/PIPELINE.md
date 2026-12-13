@@ -9,7 +9,8 @@ The owner is Ansu. He approves questions from his phone. Keep messages to him sh
 
 ## Files
 - `site/data/library.json` — anime + character library (answers, tags, traits, popularity order).
-- `site/data/schedule.json` — `{date: [scenes]}`; the game uses today's entry, else its own rotation.
+- `site/data/schedule.json` — `{date: [scenes]}`; the game uses today's entry, else its own rotation. Past days are kept
+  on purpose (the game's "Dive More" practice mode replays them) — never delete old dates.
 - `pipeline/question_bank.json` — the question types to choose from.
 - `pipeline/proposals/<date>.json` — the proposed scenes for a date (date keys like `2026-12-14`, no zero padding).
 - `pipeline/history.json` — questions already published (for the 30-day no-repeat rule).
