@@ -201,7 +201,6 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--pink);outline-o
 .row,.vs{background:rgba(246,236,219,.85)}
 .alist,.alist h4{background:rgba(255,250,240,.85)}
 .alist h4{background:rgba(255,250,240,.96)}
-.vsEst{display:block;font-size:11px;font-weight:600;color:var(--soft);margin-top:1px}
 /* every valid answer, per question */
 .more{grid-column:2/4;justify-self:start;background:none;font-size:13px;font-weight:800;color:#2f6fd6;padding:4px 0;min-height:0}
 .alist{grid-column:1/4;max-height:230px;overflow:auto;background:var(--paper);border:2px solid #e4d6bf;border-radius:10px;padding:6px 10px;margin-top:4px;overscroll-behavior:contain}
@@ -564,8 +563,7 @@ function baseline(day){const[y,m,d]=day.split('-').map(Number),r=rng(Math.round(
 function drawVs(bins,beat,est){const mx=Math.max(1e-9,...bins),mine=Math.min(24,Math.floor(power/20));
   $('vsHist').innerHTML=bins.map((n,k)=>`<i class="${k===mine?'me':''}" style="height:${n?Math.max(8,n/mx*100):4}%"></i>`).join('');
   const b=Math.max(1,Math.min(99,Math.round(beat))),T=$('vsTxt');T.innerHTML='';const s=document.createElement('b');
-  s.textContent=b>=50?`Top ${100-b}%`:`You beat ${b}%`;T.append(s,' of players today');
-  if(est){const n=document.createElement('small');n.className='vsEst';n.textContent='estimated · live stats kick in once more players finish';T.appendChild(n)}}
+  s.textContent=b>=50?`Top ${100-b}%`:`You beat ${b}%`;T.append(s,' of players today');}
 function compare(){const you=$('vsYou');you.style.left='0%';requestAnimationFrame(()=>you.style.left=Math.min(100,power/5)+'%');
   const B=baseline(today);drawVs(B.bins,B.beat(power),true);
   let sent=null;try{sent=localStorage.getItem('kami-sent')}catch(e){}
