@@ -164,71 +164,176 @@
  "character": [
   {
    "q": "Name a character who can defy gravity",
-   "trait": "f"
+   "trait": [
+    "can fly or levitate"
+   ]
   },
   {
    "q": "Name a character who wears glasses",
-   "trait": "g"
+   "trait": [
+    "wears glasses"
+   ]
   },
   {
    "q": "Name a character with a scar on their face",
-   "trait": "s"
+   "trait": [
+    "scar on face"
+   ]
   },
   {
    "q": "Name a character who fights with a sword",
-   "trait": "w"
+   "trait": [
+    "fights with a sword"
+   ]
   },
   {
    "q": "Name a character with fire, ice or lightning powers",
-   "trait": "FIL"
+   "trait": [
+    "fire powers",
+    "ice powers",
+    "lightning powers"
+   ]
   },
   {
    "q": "Name a character who can transform",
-   "trait": "t"
+   "trait": [
+    "can transform"
+   ]
   },
   {
    "q": "Name a character who isn’t human",
-   "trait": "n"
+   "trait": [
+    "not human"
+   ]
   },
   {
    "q": "Name a character who wears a mask",
-   "trait": "m"
+   "trait": [
+    "wears a mask"
+   ]
   },
   {
    "q": "Name a character known for their hat",
-   "trait": "h"
+   "trait": [
+    "iconic hat"
+   ]
   },
   {
    "q": "Name a character with animal ears",
-   "trait": "e"
+   "trait": [
+    "animal ears"
+   ]
   },
   {
    "q": "Name a red-haired character",
-   "trait": "R"
+   "trait": [
+    "red hair"
+   ]
   },
   {
    "q": "Name a character with white or silver hair",
-   "trait": "W"
+   "trait": [
+    "white or silver hair"
+   ]
   },
   {
    "q": "Name a pink-haired character",
-   "trait": "P"
+   "trait": [
+    "pink hair"
+   ]
   },
   {
    "q": "Name a blue-haired character",
-   "trait": "B"
+   "trait": [
+    "blue hair"
+   ]
   },
   {
    "q": "Name a blonde character",
-   "trait": "Y"
+   "trait": [
+    "blonde hair"
+   ]
   },
   {
    "q": "Name a character who’s royalty",
-   "trait": "k"
+   "trait": [
+    "royalty"
+   ]
   },
   {
    "q": "Name an anime villain",
-   "trait": "v"
+   "trait": [
+    "has been an antagonist"
+   ]
+  },
+  {
+   "q": "Name a black-haired character",
+   "trait": [
+    "black hair"
+   ]
+  },
+  {
+   "q": "Name a character who’s a student",
+   "trait": [
+    "student",
+    "high school student",
+    "middle school student",
+    "elementary school student",
+    "university student"
+   ]
+  },
+  {
+   "q": "Name a character who has a sibling",
+   "trait": [
+    "has siblings",
+    "has a twin",
+    "quintuplet"
+   ]
+  },
+  {
+   "q": "Name a character who knows martial arts",
+   "trait": [
+    "knows martial arts"
+   ]
+  },
+  {
+   "q": "Name a character who uses magic",
+   "trait": [
+    "uses magic",
+    "magical girl"
+   ]
+  },
+  {
+   "q": "Name a character with a secret identity or alias",
+   "trait": [
+    "uses an alias",
+    "secret identity"
+   ]
+  },
+  {
+   "q": "Name a character in the military",
+   "trait": [
+    "military member"
+   ]
+  },
+  {
+   "q": "Name a character who’s a team captain",
+   "trait": [
+    "team captain"
+   ]
+  },
+  {
+   "q": "Name a master strategist",
+   "trait": [
+    "strategist"
+   ]
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "trait": [
+    "teacher",
+    "mentor"
+   ]
   }
  ]
 }

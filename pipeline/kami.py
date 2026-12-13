@@ -3,13 +3,15 @@
 
   python3 pipeline/kami.py date [+N]          LA (America/Los_Angeles) date key, today or N days ahead, e.g. 2026-12-14
   python3 pipeline/kami.py bank               question bank with valid-answer counts, recently used ones marked
-  python3 pipeline/kami.py kami <spec>        Kami candidates for one question spec, e.g.  anime=Ghost   or   trait=g
+  python3 pipeline/kami.py kami <spec>        Kami candidates for one question spec, e.g.  anime=Ghost   or   trait="wears glasses"
+                                              (several traits: trait="fire powers|ice powers")
+  python3 pipeline/kami.py traits             every character trait with its answer count
   python3 pipeline/kami.py check <file>       validate a proposal file
   python3 pipeline/kami.py show <file>        print a proposal in plain words
   python3 pipeline/kami.py publish <date>     copy pipeline/proposals/<date>.json into site/data/schedule.json + history
 
 Date keys follow the game: no zero padding (2026-12-4, not 2026-12-04).
-A proposal is a JSON list of 5 scenes, each {"q": text, "anime": tag | "G:Genre"} or {"q": text, "trait": letters},
+A proposal is a JSON list of 5 scenes, each {"q": text, "anime": tag | "G:Genre"} or {"q": text, "trait": [trait names]},
 plus "kami": [name, subtitle]. Mix: 3-4 anime scenes and 1-2 character scenes.
 """
 import json, sys, datetime, unicodedata, re
@@ -50,15 +52,27 @@ class Lib:
     def __init__(self):
         d = load(LIB)
         self.tags = d["tags"]
-        self.traits = d["traits"]
+        self.traits = set(d["traits"])
+        self.codes = d.get("codes", {})
         self.anime = [{"ro": a[1], "en": a[2], "syn": a[3], "tags": {d["tags"][t] for t in a[5]},
                        "yr": a[6], "fm": a[7], "rank": i} for i, a in enumerate(d["anime"])]
-        self.chars = [{"nm": c[0], "alt": c[1], "show": c[3], "tr": c[4], "rank": i} for i, c in enumerate(d["chars"])]
+        self.chars = [{"nm": c[0], "alt": c[1], "show": c[3], "tr": {d["traits"][t] for t in c[4]}, "rank": i}
+                      for i, c in enumerate(d["chars"])]
+
+    def trait_names(self, tr):
+        """trait spec -> list of trait names: a list of names, one name, or old one-letter codes like 'g' / 'FIL'"""
+        if isinstance(tr, list):
+            return tr
+        if tr in self.traits:
+            return [tr]
+        if all(c in self.codes for c in tr):
+            return [self.codes[c] for c in tr]
+        return [tr]
 
     def fits(self, spec, x):
         if "anime" in spec:
             return spec["anime"] in x["tags"]
-        return any(t in x["tr"] for t in spec["trait"])
+        return any(t in x["tr"] for t in self.trait_names(spec["trait"]))
 
     def pool(self, spec):
         return [x for x in (self.anime if "anime" in spec else self.chars) if self.fits(spec, x)]
@@ -88,13 +102,23 @@ def cmd_bank(lib):
             print(f"  {n:5d} answers  {'(used in last 30 days) ' if s['q'] in used else ''}{s['q']}   {json.dumps({k: v for k, v in s.items() if k != 'q'})}")
 
 
+def cmd_traits(lib):
+    from collections import Counter
+    c = Counter(t for x in lib.chars for t in x["tr"])
+    for t, n in c.most_common():
+        print(f"{n:5d}  {t}")
+
+
 def cmd_kami(lib, arg):
     k, v = arg.split("=", 1)
-    spec = {k: v}
+    spec = {k: v.split("|") if k == "trait" else v}
     pool = lib.pool(spec)
     cut = KAMI_ANIME_RANK if k == "anime" else KAMI_CHAR_RANK
     deep = [x for x in pool if x["rank"] >= cut]
     print(f"{len(pool)} valid answers, {len(deep)} at Kami depth (rank >= {cut}). Deep cuts, most recognizable first:")
+    if not deep:
+        deep = pool[-10:]
+        print("  (none that deep; these are the 10 least popular valid answers — any of them works as the Kami answer)")
     for x in deep[:25]:
         if k == "anime":
             print(f"  #{x['rank'] + 1:5d}  {x['en'] or x['ro']}  |  {x['ro']}  |  {x['yr']} {x['fm']}")
@@ -121,7 +145,7 @@ def cmd_check(lib, path):
         if "anime" in s and s["anime"] not in lib.tags:
             errs.append(f"scene {i}: unknown anime tag {s['anime']!r}")
             continue
-        if "trait" in s and any(t not in lib.traits for t in s["trait"]):
+        if "trait" in s and any(t not in lib.traits for t in lib.trait_names(s["trait"])):
             errs.append(f"scene {i}: unknown trait {s['trait']!r}")
             continue
         n = len(lib.pool(s))
@@ -178,6 +202,6 @@ if __name__ == "__main__":
         cmd_show(a[1])
     else:
         lib = Lib()
-        ok = {"bank": lambda: cmd_bank(lib), "kami": lambda: cmd_kami(lib, a[1]),
+        ok = {"bank": lambda: cmd_bank(lib), "traits": lambda: cmd_traits(lib), "kami": lambda: cmd_kami(lib, a[1]),
               "check": lambda: cmd_check(lib, a[1]), "publish": lambda: cmd_publish(lib, a[1])}[a[0]]()
         sys.exit(0 if ok in (None, True) else 1)

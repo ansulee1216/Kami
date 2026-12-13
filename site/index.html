@@ -122,8 +122,8 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--pink);outline-o
 .chip .pt{text-align:right;font-family:"Outfit","Noto Sans JP",sans-serif;font-weight:800;font-size:22px;line-height:1}
 .chip .pt small{display:block;font-family:"Outfit","Noto Sans JP",sans-serif;font-weight:800;font-size:12px}
 .k0{background:#5a5166}.k1{background:#8792a3}.k2{background:#2f6fd6}.k3{background:#7445e0}.k4{background:linear-gradient(90deg,#ffb800,#ffd95a);color:#2a1d00}
-#np{position:absolute;left:0;right:0;top:10px;text-align:center;font-family:"Outfit","Noto Sans JP",sans-serif;font-weight:800;font-size:clamp(24px,6vw,36px);color:var(--red);-webkit-text-stroke:1.5px var(--paper);text-shadow:0 3px 0 var(--ink);opacity:0;pointer-events:none}
-#np.on{animation:np .9s ease-out}
+#np{position:absolute;left:0;right:0;top:10px;text-align:center;font-family:"Outfit",system-ui,sans-serif;font-weight:800;font-size:clamp(24px,6vw,36px);letter-spacing:.2px;color:var(--red);text-shadow:0 2px 6px rgba(255,250,240,.95),0 0 2px rgba(255,250,240,.95);opacity:0;pointer-events:none}
+#np.on{animation:np 1.4s ease-out}
 @keyframes np{0%{opacity:0;transform:scale(.7)}25%{opacity:1;transform:scale(1.08)}70%{opacity:1}100%{opacity:0;transform:translateY(-30px)}}
 #bar{position:fixed;left:50%;transform:translateX(-50%);bottom:max(14px,env(safe-area-inset-bottom));z-index:12;width:min(94vw,640px);display:flex;gap:10px;align-items:center}
 #ring{width:58px;height:58px;flex:none;position:relative;border-radius:50%;padding:0}
@@ -149,7 +149,7 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--pink);outline-o
   <div id="chipwrap"><div id="np">Not Enough Power</div></div>
 </section>
 <div id="bar" class="hide">
-  <div id="ring" class="box"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="15" fill="none" stroke="#efe4d2" stroke-width="5"/><circle id="arcC" cx="20" cy="20" r="15" fill="none" stroke="#ff6f9c" stroke-width="5" stroke-linecap="round" stroke-dasharray="94.2" stroke-dashoffset="0"/></svg><span id="secs">25</span></div>
+  <div id="ring" class="box"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="15" fill="none" stroke="#efe4d2" stroke-width="5"/><circle id="arcC" cx="20" cy="20" r="15" fill="none" stroke="#ff6f9c" stroke-width="5" stroke-linecap="round" stroke-dasharray="94.2" stroke-dashoffset="0"/></svg><span id="secs">30</span></div>
   <form id="f" autocomplete="off"><input id="ans" placeholder="Type one answer…" aria-label="Your answer" enterkeyhint="go" spellcheck="false"><button>RISE ↑</button></form>
 </div>
 
@@ -375,11 +375,14 @@ let DB=null,lastMiss='';
 const TIER_A=r=>r<150?1:r<800?2:r<2500?3:4,TIER_C=r=>r<60?1:r<350?2:r<2500?3:4;
 /* daily question bank: character traits + anime tags */
 let SCENES=CUR;
-const TQ={f:"Name a character who can defy gravity",g:"Name a character who wears glasses",s:"Name a character with a scar on their face",w:"Name a character who fights with a sword",FIL:"Name a character with fire, ice or lightning powers",t:"Name a character who can transform",n:"Name a character who isn’t human",m:"Name a character who wears a mask",h:"Name a character known for their hat",e:"Name a character with animal ears",R:"Name a red-haired character",W:"Name a character with white or silver hair",P:"Name a pink-haired character",B:"Name a blue-haired character",Y:"Name a blonde character",k:"Name a character who’s royalty",v:"Name an anime villain"};
+const TRC={g:'wears glasses',s:'scar on face',f:'can fly or levitate',w:'fights with a sword',F:'fire powers',I:'ice powers',L:'lightning powers',t:'can transform',n:'not human',m:'wears a mask',h:'iconic hat',e:'animal ears',R:'red hair',W:'white or silver hair',P:'pink hair',B:'blue hair',Y:'blonde hair',k:'royalty',T:'teacher',v:'has been an antagonist'};
+/* a scene's tr can be a list of trait names, one trait name, or old one-letter codes ('g', 'FIL') */
+const trs=sc=>sc._tr||(sc._tr=Array.isArray(sc.tr)?sc.tr:(/^[A-Za-z]{1,4}$/.test(sc.tr)&&[...sc.tr].every(c=>TRC[c])?[...sc.tr].map(c=>TRC[c]):[sc.tr]));
+const TQ=[[['can fly or levitate'],"Name a character who can defy gravity"],[['wears glasses'],"Name a character who wears glasses"],[['scar on face'],"Name a character with a scar on their face"],[['fights with a sword'],"Name a character who fights with a sword"],[['fire powers','ice powers','lightning powers'],"Name a character with fire, ice or lightning powers"],[['can transform'],"Name a character who can transform"],[['not human'],"Name a character who isn’t human"],[['wears a mask'],"Name a character who wears a mask"],[['iconic hat'],"Name a character known for their hat"],[['animal ears'],"Name a character with animal ears"],[['red hair'],"Name a red-haired character"],[['white or silver hair'],"Name a character with white or silver hair"],[['pink hair'],"Name a pink-haired character"],[['blue hair'],"Name a blue-haired character"],[['blonde hair'],"Name a blonde character"],[['royalty'],"Name a character who’s royalty"],[['has been an antagonist'],"Name an anime villain"],[['black hair'],"Name a black-haired character"],[['student','high school student','middle school student','elementary school student','university student'],"Name a character who’s a student"],[['has siblings','has a twin','quintuplet'],"Name a character who has a sibling"],[['knows martial arts'],"Name a character who knows martial arts"],[['uses magic','magical girl'],"Name a character who uses magic"],[['uses an alias','secret identity'],"Name a character with a secret identity or alias"],[['military member'],"Name a character in the military"],[['team captain'],"Name a character who’s a team captain"],[['strategist'],"Name a master strategist"],[['teacher','mentor'],"Name a character who’s a teacher or mentor"]];
 const AQ=[['G:Mecha','Name a mecha anime'],['G:Music','Name a music anime'],['Vampire','Name an anime with vampires'],['Idol','Name an idol anime'],['Food','Name an anime about food'],['Ninja','Name an anime with ninjas'],['Time Manipulation','Name an anime where someone messes with time'],['Video Games','Name an anime about video games'],['Detective','Name a detective anime'],['Pirates','Name an anime with pirates'],['Samurai','Name a samurai anime'],['Dragons','Name an anime with dragons'],['Post-Apocalyptic','Name a post-apocalyptic anime'],['Kaiju','Name an anime with giant monsters'],['G:Horror','Name a horror anime'],['Ghost','Name an anime with ghosts'],['Zombie','Name an anime with zombies'],['Martial Arts','Name a martial arts anime'],['Space','Name an anime set in space'],['Gods','Name an anime with gods'],['Survival','Name a survival anime'],['Delinquents','Name an anime about delinquents'],['Assassins','Name an anime with assassins'],['Witch','Name an anime with witches'],['Maids','Name an anime with maids'],['Virtual World','Name an anime set in a virtual world'],['Reincarnation','Name an anime about reincarnation'],['School Club','Name an anime about a school club'],['Card Battle','Name a card-battle anime'],['G:Mystery','Name a mystery anime'],['G:Psychological','Name a psychological anime'],['G:Mahou Shoujo','Name a magical girl anime'],['Monster Girl','Name an anime with monster girls'],['Revenge','Name a revenge anime'],['Twins','Name an anime with twins'],['Amnesia','Name an anime where someone loses their memory'],['Battle Royale','Name a battle royale anime'],['Swordplay','Name an anime with sword fights']];
 function buildDay(){
   const cc=CUR.filter(s=>s.k!=='anime'),ca=CUR.filter(s=>s.k==='anime');
-  const cp=[...cc,...Object.keys(TQ).filter(t=>!cc.some(s=>s.tr===t)).map(t=>({q:TQ[t],tr:t,a:[]}))];
+  const cp=[...cc,...TQ.filter(([t])=>!cc.some(s=>trs(s).join('|')===t.join('|'))).map(([t,q])=>({q,tr:t,a:[]}))];
   const ap=[...ca,...AQ.map(([tg,q])=>({q,k:'anime',rule:tg.startsWith('G:')?{genre:tg.slice(2)}:{tag:tg},a:[]}))];
   const r=rng(7),sh=p=>{for(let i=p.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[p[i],p[j]]=[p[j],p[i]]}return p};sh(cp);sh(ap);
   const[y,m,dd]=today.split('-').map(Number),n=Math.round(Date.UTC(y,m-1,dd)/864e5);
@@ -389,7 +392,7 @@ function buildDay(){
   const nA=n%2?4:3,nC=5-nA,aS=Math.floor(n*7/2),cS=Math.ceil(n*3/2);
   const a=[...Array(nA)].map((_,k)=>ap[(aS+k)%ap.length]),c=[...Array(nC)].map((_,k)=>cp[(cS+k)%cp.length]);
   return nA===3?[a[0],c[0],a[1],c[1],a[2]]:[a[0],a[1],c[0],a[2],a[3]]}
-/* data/schedule.json: {"YYYY-M-D":[{q, anime:"Tag" or "G:Genre" | trait:"g", kami:[name,sub,aliases], answers:[[name,tier,sub,aliases]]}]} */
+/* data/schedule.json: {"YYYY-M-D":[{q, anime:"Tag" or "G:Genre" | trait:"wears glasses" or ["fire powers","ice powers"], kami:[name,sub,aliases], answers:[[name,tier,sub,aliases]]}]} */
 let SCHED=null;
 function specScene(s){if(!s||!s.q)return null;
   const a=(s.answers||[]).map(x=>[x[0],x[1],x[2]||'',x[3]||[]]);
@@ -397,14 +400,14 @@ function specScene(s){if(!s||!s.q)return null;
   if(s.anime)return{q:s.q,k:'anime',rule:s.anime.startsWith('G:')?{genre:s.anime.slice(2)}:{tag:s.anime},a};
   if(s.trait)return{q:s.q,tr:s.trait,a};
   return a.length?{q:s.q,a}:null}
-const hasTr=(sc,x)=>[...sc.tr].some(c=>x.tr.includes(c));
+const hasTr=(sc,x)=>trs(sc).some(t=>x.tr.has(t));
 function kamiOf(sc){const h=sc.a.find(e=>e[1]===4);if(h||!DB)return h||null;let b=null;
   if(sc.k==='anime'){for(const a of DB.A)if(a.rank<4000&&okA(sc,a))b=a;return b?[b.en||b.ro,4,aSub(b)]:null}
   if(sc.tr){for(const c of DB.C)if(hasTr(sc,c))b=c;return b?[b.nm,4,b.show]:null}return null}
 function mkIdx(list,kf){const m=new Map();list.forEach((x,j)=>{for(const k of kf(x))if(k.length>=2){const a=m.get(k);if(a){if(!a.includes(j))a.push(j)}else m.set(k,[j])}});return m}
 const dbReady=fetch('data/library.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   const A=d.anime.map((x,j)=>({ro:x[1],en:x[2],syn:x[3],pop:x[4],tags:new Set(x[5].map(t=>d.tags[t])),yr:x[6],fm:x[7],rank:j}));
-  const C=d.chars.map((x,j)=>({nm:x[0],alt:x[1],fav:x[2],show:x[3],tr:x[4]||'',rank:j}));
+  const C=d.chars.map((x,j)=>({nm:x[0],alt:x[1],fav:x[2],show:x[3],tr:new Set((x[4]||[]).map(t=>d.traits[t])),rank:j}));
   const aK=a=>{const ts=[a.ro,a.en,...a.syn].filter(Boolean);return[...ts,...ts.map(x=>x.split(/[:\-–(]/)[0])].map(norm)};
   const cK=c=>{const ws=c.nm.split(/\s+/);return[c.nm,ws.slice().reverse().join(' '),...c.alt,...[c.nm,...c.alt].flatMap(x=>x.split(/\s+/)).filter(w=>w.length>=3)].map(norm)};
   DB={A,C,aK,cK,aIdx:mkIdx(A,aK),cIdx:mkIdx(C,cK),cAll:null};
@@ -445,15 +448,15 @@ const arcDay=()=>st.last===today?st.streak:(st.last&&dd(st.last,today)===1?st.st
 {const n=arcDay(),a=$('arcTxt');a.innerHTML='';const b=document.createElement('b');b.textContent=`第${n}話`;a.append(b,st.last===today?`Day ${n} Arc — already played`:`Day ${n} Arc begins`)}
 $('legend').innerHTML='';[1,2,3,4].forEach(t=>{const d=document.createElement('div');d.appendChild(faceImg(t));const b=document.createElement('b');b.textContent=TN[t];b.style.color=`var(--c${t})`;d.appendChild(b);d.append('+'+PTS[t]);$('legend').appendChild(d)});
 
-let i=0,power=0,res=[],tmr=null,left=25,busy=false,t0=0;
+let i=0,power=0,res=[],tmr=null,left=30,busy=false,t0=0;
 function setPower(v){let c=+$('plv').textContent;const s=setInterval(()=>{c+=Math.max(1,Math.ceil((v-c)/6));if(c>=v){c=v;clearInterval(s)}$('plv').textContent=c},30);const p=$('plv');p.style.display='inline-block';p.classList.remove('pump');p.offsetWidth;p.classList.add('pump');$('gfill').style.width=Math.min(100,v/5)+'%';const r=RANK(v),e=$('emb');e.textContent=r;e.className='emb'+(r==='KAMI'?' kami':'');e.style.setProperty('color',ECOL[r],'important');$('rk').textContent=r==='KAMI'?'KAMI Status':r+' Rank'}
 function start(){i=0;power=0;res=[];target=0;$('plv').textContent=0;$('gfill').style.width='0%';$('emb').textContent='C';$('emb').className='emb';$('emb').style.setProperty('color',ECOL.C,'important');$('rk').textContent='C Rank';['intro','res'].forEach(x=>$(x).classList.add('hide'));$('play').classList.remove('hide');$('bar').classList.remove('hide');$('sq').innerHTML=SCENES.map(()=>'<i class="dot"></i>').join('');next()}
 function next(){busy=false;const s=SCENES[i];$('lab').textContent=`Scene ${i+1} / ${SCENES.length}`;$('sq').children[i].className='dot on';
   const p=$('prompt');p.textContent=s.q;p.style.animation='none';p.offsetHeight;p.style.animation='';
   $('chipwrap').querySelectorAll('.chip').forEach(n=>n.remove());$('f').classList.remove('hide');
   const a=$('ans');a.value='';a.disabled=false;a.focus({preventScroll:true});
-  left=25;t0=performance.now();clearInterval(tmr);tmr=setInterval(tick,100);tick()}
-function tick(){const el=(performance.now()-t0)/1000,l=Math.max(0,25-el);$('secs').textContent=Math.ceil(l);const c=$('arcC');c.style.strokeDashoffset=94.2*(1-l/25);c.style.stroke=l<7?'#ef4b3a':'#ff6f9c';if(l<=0){clearInterval(tmr);lock(null)}}
+  left=30;t0=performance.now();clearInterval(tmr);tmr=setInterval(tick,100);tick()}
+function tick(){const el=(performance.now()-t0)/1000,l=Math.max(0,30-el);$('secs').textContent=Math.ceil(l);const c=$('arcC');c.style.strokeDashoffset=94.2*(1-l/30);c.style.stroke=l<7?'#ef4b3a':'#ff6f9c';if(l<=0){clearInterval(tmr);lock(null)}}
 function lock(e){
   if(busy)return;busy=true;clearInterval(tmr);$('ans').disabled=true;
   const tier=e?e[1]:0;res.push({e,tier});$('sq').children[i].className='dot t'+tier;

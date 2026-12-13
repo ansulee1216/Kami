@@ -21,12 +21,13 @@ The owner is Ansu. He approves questions from his phone. Keep messages to him sh
 3. Pick 5 questions: **3 or 4 anime questions and 1 or 2 character questions** (vary it day to day).
    - Skip anything used in the last 30 days and anything with fewer than 20 valid answers.
    - Mix it up: don't pick two questions that overlap heavily (e.g. "ghosts" and "horror" on the same day).
-   - You may write a new question in the same format if it uses an existing tag/trait and passes `check`.
-4. For each, choose a **Kami answer** with `python3 pipeline/kami.py kami anime=Ghost` (or `trait=g`).
+   - You may write a new question in the same format if it uses an existing tag/trait and passes `check`
+     (character questions can combine traits, e.g. `"trait":["fire powers","ice powers"]`).
+4. For each, choose a **Kami answer** with `python3 pipeline/kami.py kami anime=Ghost` (or `trait="wears glasses"`; see `python3 pipeline/kami.py traits` for all 429 traits).
    Pick a deep cut that a dedicated fan could plausibly know and that clearly fits the question,
    not just the single most obscure entry. Use your own knowledge to make sure it really fits.
 5. Write `pipeline/proposals/$D.json`, e.g.
-   `[{"q":"Name an anime with ghosts","anime":"Ghost","kami":["Yami Shibai","2013 · TV SHORT"]}, {"q":"Name a character who wears glasses","trait":"g","kami":["Shinpachi Shimura","Gintama"]}, ...]`
+   `[{"q":"Name an anime with ghosts","anime":"Ghost","kami":["Yami Shibai","2013 · TV SHORT"]}, {"q":"Name a character who wears glasses","trait":["wears glasses"],"kami":["Shinpachi Shimura","Gintama"]}, ...]`
 6. `python3 pipeline/kami.py check pipeline/proposals/$D.json` must print OK. Fix and repeat if not.
 7. Commit and push (`git add pipeline && git commit -m "Propose questions for $D" && git push`).
    This does NOT change the live site.
