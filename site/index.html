@@ -524,7 +524,7 @@ function finish(){
   $('share').classList.toggle('hide',DIVE);$('backToday').classList.toggle('hide',!DIVE);$('vs').classList.toggle('hide',DIVE);$('dive').textContent=DIVE?'Ascend again ↑':'Ascend More ↑';
   if(DIVE){$('resArc').textContent='Ascend · practice run';finishBody();return}
   if(st.last!==today){st.streak=arcDay();st.last=today;try{localStorage.setItem('kami-st',JSON.stringify(st))}catch(e){}}
-  try{localStorage.setItem('kami-day',JSON.stringify({d:today,p:power,r:res.map(x=>[x.tier,x.e?x.e[0]:null,x.e?x.e[2]:null])}))}catch(e){}
+  try{localStorage.setItem('kami-day',JSON.stringify({d:today,p:power,q:SCENES.map(s=>s.q),r:res.map(x=>[x.tier,x.e?x.e[0]:null,x.e?x.e[2]:null])}))}catch(e){}
   $('resArc').textContent=`第${st.streak}話 · Day ${st.streak} Arc`;
   compare();finishBody()}
 function finishBody(){
@@ -579,7 +579,7 @@ function pastScenes(){const out=[],seen=new Set(),[y,m,d]=LAUNCH.split('-').map(
   return out}
 $('dive').addEventListener('click',()=>{const p=pastScenes();for(let k=p.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[p[k],p[j]]=[p[j],p[k]]}
   DIVE=true;SCENES=p.slice(0,5);start()});
-$('backToday').addEventListener('click',()=>{DIVE=false;SCENES=DAILY;try{saved=JSON.parse(localStorage.getItem('kami-day'))}catch(e){}if(!saved)return;
+$('backToday').addEventListener('click',()=>{DIVE=false;SCENES=DAILY;try{saved=JSON.parse(localStorage.getItem('kami-day'))}catch(e){}if(!saved)return;savedScenes();
   power=saved.p;res=saved.r.map(([t,nm,sb],k)=>({tier:t,e:nm?[nm,t,sb||'']:null}));target=power*K;setPower(power);finish()});
 $('share').addEventListener('click',async()=>{const txt=`神 Kami · Day ${st.streak} Arc\n${rankTxt(power)} · ${power}/500\n${res.map(x=>EM[x.tier]).join('')}`;try{await navigator.clipboard.writeText(txt);toast('Copied — go flex it')}catch(e){toast('Copy blocked here')}});
 function toast(t){const n=$('toast');n.textContent=t;n.classList.add('on');setTimeout(()=>n.classList.remove('on'),1800)}
@@ -587,7 +587,9 @@ let saved=null;try{saved=JSON.parse(localStorage.getItem('kami-day'))}catch(e){}
 const done=()=>saved&&saved.d===today&&location.hash!=='#dev';
 function lockIntro(){if(!done())return;const n=st.streak,a=$('arcTxt');a.innerHTML='';const b=document.createElement('b');b.textContent=`第${n}話`;a.append(b,`Episode complete · ${rankTxt(saved.p)}`);$('begin').textContent="See Today's Results"}
 lockIntro();
-function showSaved(){power=saved.p;res=saved.r.map(([t,nm,sb],k)=>({tier:t,e:nm?(SCENES[k].a.find(x=>x[0]===nm)||[nm,t,sb||'']):null}));$('intro').classList.add('hide');$('sq').innerHTML=res.map(x=>`<i class="dot t${x.tier}"></i>`).join('');trailTier=Math.max(1,...res.map(x=>x.tier));target=power*K;tau=420;setPower(power);setTimeout(finish,1600)}
+/* a saved result is shown with the questions it was played on, even if today's questions were edited afterwards */
+function savedScenes(){if(!saved.q||saved.q.every((q,k)=>SCENES[k]&&SCENES[k].q===q))return;const pool=[...SCENES,...pastScenes(),...CUR,...TQ.map(([t,q])=>({q,tr:t,a:[]})),...AQ.map(([tg,q])=>({q,k:'anime',rule:tg.startsWith('G:')?{genre:tg.slice(2)}:{tag:tg},a:[]}))];SCENES=saved.q.map(q=>pool.find(s=>s.q===q)||{q,a:[]})}
+function showSaved(){savedScenes();power=saved.p;res=saved.r.map(([t,nm,sb],k)=>({tier:t,e:nm?(SCENES[k].a.find(x=>x[0]===nm)||[nm,t,sb||'']):null}));$('intro').classList.add('hide');$('sq').innerHTML=res.map(x=>`<i class="dot t${x.tier}"></i>`).join('');trailTier=Math.max(1,...res.map(x=>x.tier));target=power*K;tau=420;setPower(power);setTimeout(finish,1600)}
 $('begin').addEventListener('click',()=>dbReady.then(()=>done()?showSaved():start()));
 const dev=()=>$('again').classList.toggle('hide',location.hash!=='#dev');dev();addEventListener('hashchange',dev);
 setInterval(()=>{const q=ptParts(new Date()),d=Math.max(0,86400-((+q.hour%24)*3600+(+q.minute)*60+(+q.second))),p=x=>String(x).padStart(2,'0');$('cd').textContent=`next episode in ${p(Math.floor(d/3600))}:${p(Math.floor(d%3600/60))}:${p(d%60)}`},1000);$('again').addEventListener('click',()=>{DIVE=false;SCENES=DAILY;start()});
