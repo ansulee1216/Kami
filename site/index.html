@@ -18,7 +18,7 @@
    resultsSlot: the ad-unit ID of a display ad you create in AdSense, shown on the results screen.
    h5:          true once you're approved for AdSense "H5 Games Ads" — shows a full-screen ad after the results.
    test:        true while testing H5 ads (shows Google test ads, earns nothing). Set back to false for launch. */
-window.KAMI_ADS={client:'',resultsSlot:'',h5:false,test:false};
+window.KAMI_ADS={client:'ca-pub-9259861026678704',resultsSlot:'',h5:false,test:false};
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Noto+Sans+JP:wght@700;900&display=swap" rel="stylesheet">
@@ -41,6 +41,7 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--pink);outline-o
 .dot.on,.tab .dot.on{--dc:#fff}.dot.t0{--dc:var(--c0)!important}.dot.t1{--dc:#c3cad4!important}.dot.t2{--dc:#5b9bff!important}.dot.t3{--dc:#a684ff!important}.dot.t4{--dc:#ffc83a!important}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9259861026678704" crossorigin="anonymous"></script>
 </head>
 <body>
 <canvas id="world" aria-hidden="true"></canvas>
@@ -604,10 +605,10 @@ setInterval(()=>{const q=ptParts(new Date()),d=Math.max(0,86400-((+q.hour%24)*36
 <script>
 /* Loads Google AdSense only when KAMI_ADS.client is set. */
 (function(){const A=window.KAMI_ADS;if(!A||!A.client)return;
-  const s=document.createElement('script');s.async=true;s.crossOrigin='anonymous';
+  const s=document.querySelector('script[src*="adsbygoogle.js"]')||document.createElement('script');s.async=true;s.crossOrigin='anonymous';
   s.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+A.client;
   if(A.h5){s.setAttribute('data-ad-frequency-hint','30s');if(A.test)s.setAttribute('data-adbreak-test','on')}
-  document.head.appendChild(s);
+  if(!s.parentNode)document.head.appendChild(s);
   window.adsbygoogle=window.adsbygoogle||[];
   window.adBreak=window.adConfig=function(o){window.adsbygoogle.push(o)};
   if(A.h5)window.adConfig({preloadAdBreaks:'on',sound:'off'});
