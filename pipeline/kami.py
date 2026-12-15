@@ -9,6 +9,10 @@
   python3 pipeline/kami.py traits             every character trait with its answer count
   python3 pipeline/kami.py check <file>       validate a proposal file
   python3 pipeline/kami.py show <file>        print a proposal in plain words
+  python3 pipeline/kami.py missing <spec> [N]  popular entries NOT yet accepted for a spec (top N by popularity, default 400)
+                                              — the list to research: which of these actually fit?
+  python3 pipeline/kami.py research <date>    apply pipeline/research/<date>.json to the game (see pipeline/research.py)
+  python3 pipeline/kami.py consolidate        weekly: write all pending research into the workbook
   python3 pipeline/kami.py publish <date>     copy pipeline/proposals/<date>.json into site/data/schedule.json + history
 
 Date keys follow the game: no zero padding (2026-12-4, not 2026-12-04).
@@ -138,6 +142,21 @@ def cmd_kami(lib, arg):
             print(f"  #{x['rank'] + 1:5d}  {x['nm']}  |  {x['show']}")
 
 
+def cmd_missing(lib, arg, n=400):
+    spec = {}
+    for part in arg.split(";"):
+        kk, v = part.split("=", 1)
+        spec[kk] = v.split("|") if kk in ("trait", "show") else v
+    items = lib.anime if "anime" in spec else lib.chars
+    miss = [x for x in items[:n] if not lib.fits(spec, x)]
+    print(f"{len(miss)} of the top {n} are not accepted yet:")
+    for x in miss:
+        if "anime" in spec:
+            print(f"  #{x['rank'] + 1:5d}  {x['en'] or x['ro']}  |  {x['ro']}  |  {x['yr']} {x['fm']}")
+        else:
+            print(f"  #{x['rank'] + 1:5d}  {x['nm']}  |  {x['show']}")
+
+
 def cmd_check(lib, path):
     p = load(path)
     errs = []
@@ -214,6 +233,17 @@ if __name__ == "__main__":
         cmd_show(a[1])
     else:
         lib = Lib()
-        ok = {"bank": lambda: cmd_bank(lib), "traits": lambda: cmd_traits(lib), "kami": lambda: cmd_kami(lib, a[1]),
+        def _research():
+            sys.path.insert(0, f"{ROOT}/pipeline")
+            import research
+            research.run(a[1])
+            return cmd_check(Lib(), f"{ROOT}/pipeline/proposals/{a[1]}.json")
+
+        def _consolidate():
+            sys.path.insert(0, f"{ROOT}/pipeline")
+            import research
+            return research.consolidate()
+        ok = {"bank": lambda: cmd_bank(lib), "traits": lambda: cmd_traits(lib), "research": _research, "consolidate": _consolidate,
+              "missing": lambda: cmd_missing(lib, a[1], int(a[2]) if len(a) > 2 else 400), "kami": lambda: cmd_kami(lib, a[1]),
               "check": lambda: cmd_check(lib, a[1]), "publish": lambda: cmd_publish(lib, a[1])}[a[0]]()
         sys.exit(0 if ok in (None, True) else 1)
