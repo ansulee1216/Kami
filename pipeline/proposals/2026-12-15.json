@@ -1,0 +1,312 @@
+[
+ {
+  "q": "Name an anime with vampires",
+  "anime": "Vampire",
+  "kami": [
+   "Black Blood Brothers",
+   "2006 · TV"
+  ],
+  "answers": [
+   [
+    "Castlevania",
+    4,
+    "2017 · Netflix",
+    []
+   ],
+   [
+    "Castlevania: Nocturne",
+    4,
+    "2023 · Netflix",
+    [
+     "Castlevania Nocturne"
+    ]
+   ]
+  ]
+ },
+ {
+  "q": "Name a sports anime",
+  "anime": "G:Sports",
+  "kami": [
+   "Bamboo Blade",
+   "2007 · TV"
+  ],
+  "answers": [
+   [
+    "Speed Racer",
+    4,
+    "1967 · TV",
+    [
+     "Mach GoGoGo",
+     "Mach Go Go Go"
+    ]
+   ],
+   [
+    "IGPX: Immortal Grand Prix",
+    4,
+    "2005 · TV",
+    [
+     "IGPX",
+     "Immortal Grand Prix"
+    ]
+   ],
+   [
+    "Future GPX Cyber Formula",
+    4,
+    "1991 · TV",
+    [
+     "Cyber Formula"
+    ]
+   ],
+   [
+    "Attack No. 1",
+    4,
+    "1969 · TV",
+    [
+     "Attack Number 1"
+    ]
+   ],
+   [
+    "Attacker You!",
+    4,
+    "1984 · TV",
+    [
+     "Attacker You"
+    ]
+   ],
+   [
+    "Ring ni Kakero",
+    4,
+    "2004 · TV",
+    [
+     "Ring ni Kakero 1"
+    ]
+   ],
+   [
+    "Star of the Giants",
+    4,
+    "1968 · TV",
+    [
+     "Kyojin no Hoshi"
+    ]
+   ],
+   [
+    "Princess Nine",
+    4,
+    "1998 · TV",
+    []
+   ],
+   [
+    "Taisho Baseball Girls",
+    4,
+    "2009 · TV",
+    [
+     "Taishou Yakyuu Musume"
+    ]
+   ],
+   [
+    "Moshidora",
+    4,
+    "2011 · TV",
+    []
+   ],
+   [
+    "Whistle!",
+    4,
+    "2002 · TV",
+    [
+     "Whistle"
+    ]
+   ],
+   [
+    "Hungry Heart: Wild Striker",
+    4,
+    "2002 · TV",
+    [
+     "Hungry Heart"
+    ]
+   ],
+   [
+    "Ginga e Kickoff!!",
+    4,
+    "2012 · TV",
+    [
+     "Ginga e Kickoff"
+    ]
+   ],
+   [
+    "Ganbare, Kickers!",
+    4,
+    "1986 · TV",
+    [
+     "Ganbare Kickers"
+    ]
+   ],
+   [
+    "Dear Boys",
+    4,
+    "2003 · TV",
+    []
+   ],
+   [
+    "Idaten Jump",
+    4,
+    "2005 · TV",
+    []
+   ],
+   [
+    "Minami Kamakura High School Girls Cycling Club",
+    4,
+    "2017 · TV",
+    [
+     "Minami Kamakura Koukou Joshi Jitensha-bu"
+    ]
+   ],
+   [
+    "Softenni",
+    4,
+    "2011 · TV",
+    []
+   ],
+   [
+    "Oi! Tonbo",
+    4,
+    "2024 · TV",
+    [
+     "Tonbo"
+    ]
+   ]
+  ]
+ },
+ {
+  "q": "Name an anime about video games",
+  "anime": "Video Games",
+  "kami": [
+   "16bit Sensation: Another Layer",
+   "2023 · TV"
+  ]
+ },
+ {
+  "q": "Name a character who wears an eyepatch",
+  "trait": [
+   "wears an eyepatch"
+  ],
+  "kami": [
+   "Sven Vollfied",
+   "Black Cat"
+  ],
+  "answers": [
+   [
+    "K.K.",
+    4,
+    "Blood Blockade Battlefront",
+    [
+     "KK",
+     "K K"
+    ]
+   ],
+   [
+    "Marie Mjolnir",
+    4,
+    "Soul Eater",
+    [
+     "Marie Mjölnir",
+     "Marie"
+    ]
+   ],
+   [
+    "Mio Sakamoto",
+    4,
+    "Strike Witches",
+    []
+   ],
+   [
+    "Adiane",
+    4,
+    "Gurren Lagann",
+    []
+   ],
+   [
+    "Kaede",
+    4,
+    "InuYasha",
+    [
+     "Lady Kaede",
+     "Elder Kaede"
+    ]
+   ],
+   [
+    "Bel Peol",
+    4,
+    "Shakugan no Shana",
+    [
+     "Bel-Peol"
+    ]
+   ],
+   [
+    "Fuu Inubouzaki",
+    4,
+    "Yuki Yuna is a Hero",
+    [
+     "Fu Inubozaki"
+    ]
+   ],
+   [
+    "Gisen Yagyuu",
+    4,
+    "Samurai Girls",
+    [
+     "Gisen Yagyu"
+    ]
+   ],
+   [
+    "Barasuishou",
+    4,
+    "Rozen Maiden",
+    [
+     "Barasuisho"
+    ]
+   ],
+   [
+    "Don Zaloog",
+    4,
+    "Yu-Gi-Oh! GX",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name an anime with giant monsters",
+  "anime": "Kaiju",
+  "kami": [
+   "Rooster Fighter",
+   "2026 · TV"
+  ],
+  "answers": [
+   [
+    "Dai-Guard",
+    4,
+    "1999 · TV",
+    [
+     "Dai Guard"
+    ]
+   ],
+   [
+    "Pacific Rim: The Black",
+    4,
+    "2021 · Netflix",
+    [
+     "Pacific Rim"
+    ]
+   ],
+   [
+    "GAMERA -Rebirth-",
+    4,
+    "2023 · Netflix",
+    [
+     "Gamera",
+     "Gamera Rebirth"
+    ]
+   ]
+  ]
+ }
+]

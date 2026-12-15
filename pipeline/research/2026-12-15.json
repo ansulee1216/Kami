@@ -1,0 +1,1212 @@
+{
+ "date": "2026-12-15",
+ "items": [
+  {
+   "q": "Name an anime with vampires",
+   "kind": "anime",
+   "action": "add",
+   "name": "JoJo's Bizarre Adventure (TV)",
+   "evidence": "https://myanimelist.net/anime/genre/32/Vampire",
+   "note": "Dio and his vampires",
+   "tag": "Vampire",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with vampires",
+   "kind": "anime",
+   "action": "add",
+   "name": "Shiki",
+   "evidence": "https://myanimelist.net/anime/genre/32/Vampire",
+   "note": "Village overrun by vampires",
+   "tag": "Vampire",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with vampires",
+   "kind": "anime",
+   "action": "add",
+   "name": "Blood-C",
+   "evidence": "known canon",
+   "note": "Saya hunts the blood-drinking Elder Bairns; its sequel film is already tagged",
+   "tag": "Vampire",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with vampires",
+   "kind": "anime",
+   "action": "add",
+   "name": "Overlord",
+   "evidence": "known canon",
+   "note": "Shalltear is a true vampire",
+   "tag": "Vampire",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with vampires",
+   "kind": "anime",
+   "action": "add",
+   "name": "Overlord IV",
+   "evidence": "known canon",
+   "note": "Shalltear is a true vampire",
+   "tag": "Vampire",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with vampires",
+   "kind": "anime",
+   "action": "add",
+   "name": "High School DxD NEW",
+   "evidence": "known canon",
+   "note": "Gasper is a half-vampire",
+   "tag": "Vampire",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with vampires",
+   "kind": "anime",
+   "action": "add",
+   "name": "High School DxD BorN",
+   "evidence": "known canon",
+   "note": "Gasper is a half-vampire",
+   "tag": "Vampire",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with vampires",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Eminence in Shadow Season 2",
+   "evidence": "https://the-eminence-in-shadow.fandom.com/wiki/Elisabeth",
+   "note": "Blood Queen arc",
+   "tag": "Vampire",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with vampires",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Unwanted Undead Adventurer",
+   "evidence": "known canon",
+   "note": "Rentt evolves into a vampire-type undead; season 2 is already tagged",
+   "tag": "Vampire",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with vampires",
+   "kind": "anime",
+   "action": "add",
+   "name": "Negima!",
+   "evidence": "known canon",
+   "note": "Evangeline is a vampire",
+   "tag": "Vampire",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with vampires",
+   "kind": "anime",
+   "action": "add",
+   "name": "Castlevania",
+   "evidence": "https://www.netflix.com/tudum/articles/castlevania-nocturne-news-release-date",
+   "note": "Dracula and his vampire court",
+   "sub": "2017 · Netflix",
+   "tag": "Vampire",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with vampires",
+   "kind": "anime",
+   "action": "add",
+   "name": "Castlevania: Nocturne",
+   "evidence": "https://www.netflix.com/tudum/articles/castlevania-nocturne-news-release-date",
+   "note": "",
+   "sub": "2023 · Netflix",
+   "aliases": [
+    "Castlevania Nocturne"
+   ],
+   "tag": "Vampire",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a sports anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "RideBack",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/SportsAnime",
+   "note": "Racing / motorcycle-like machines",
+   "tag": "G:Sports",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a sports anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Speed Racer",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/SportsAnime",
+   "note": "Car racing",
+   "sub": "1967 · TV",
+   "aliases": [
+    "Mach GoGoGo",
+    "Mach Go Go Go"
+   ],
+   "tag": "G:Sports",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a sports anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "IGPX: Immortal Grand Prix",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/SportsAnime",
+   "note": "Robot racing",
+   "sub": "2005 · TV",
+   "aliases": [
+    "IGPX",
+    "Immortal Grand Prix"
+   ],
+   "tag": "G:Sports",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a sports anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Future GPX Cyber Formula",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/SportsAnime",
+   "note": "Car racing",
+   "sub": "1991 · TV",
+   "aliases": [
+    "Cyber Formula"
+   ],
+   "tag": "G:Sports",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a sports anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Attack No. 1",
+   "evidence": "https://screenrant.com/every-sport-associated-anime/",
+   "note": "Volleyball",
+   "sub": "1969 · TV",
+   "aliases": [
+    "Attack Number 1"
+   ],
+   "tag": "G:Sports",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a sports anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Attacker You!",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/SportsAnime",
+   "note": "Volleyball",
+   "sub": "1984 · TV",
+   "aliases": [
+    "Attacker You"
+   ],
+   "tag": "G:Sports",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a sports anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Ring ni Kakero",
+   "evidence": "https://screenrant.com/every-sport-associated-anime/",
+   "note": "Boxing",
+   "sub": "2004 · TV",
+   "aliases": [
+    "Ring ni Kakero 1"
+   ],
+   "tag": "G:Sports",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a sports anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Star of the Giants",
+   "evidence": "https://screenrant.com/every-sport-associated-anime/",
+   "note": "Baseball",
+   "sub": "1968 · TV",
+   "aliases": [
+    "Kyojin no Hoshi"
+   ],
+   "tag": "G:Sports",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a sports anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Princess Nine",
+   "evidence": "https://screenrant.com/every-sport-associated-anime/",
+   "note": "Baseball",
+   "sub": "1998 · TV",
+   "aliases": [],
+   "tag": "G:Sports",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a sports anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Taisho Baseball Girls",
+   "evidence": "https://screenrant.com/every-sport-associated-anime/",
+   "note": "Baseball",
+   "sub": "2009 · TV",
+   "aliases": [
+    "Taishou Yakyuu Musume"
+   ],
+   "tag": "G:Sports",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a sports anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Moshidora",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/SportsAnime",
+   "note": "Baseball",
+   "sub": "2011 · TV",
+   "aliases": [],
+   "tag": "G:Sports",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a sports anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Whistle!",
+   "evidence": "https://screenrant.com/every-sport-associated-anime/",
+   "note": "Soccer",
+   "sub": "2002 · TV",
+   "aliases": [
+    "Whistle"
+   ],
+   "tag": "G:Sports",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a sports anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Hungry Heart: Wild Striker",
+   "evidence": "https://screenrant.com/every-sport-associated-anime/",
+   "note": "Soccer",
+   "sub": "2002 · TV",
+   "aliases": [
+    "Hungry Heart"
+   ],
+   "tag": "G:Sports",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a sports anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Ginga e Kickoff!!",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/SportsAnime",
+   "note": "Soccer",
+   "sub": "2012 · TV",
+   "aliases": [
+    "Ginga e Kickoff"
+   ],
+   "tag": "G:Sports",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a sports anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Ganbare, Kickers!",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/SportsAnime",
+   "note": "Soccer",
+   "sub": "1986 · TV",
+   "aliases": [
+    "Ganbare Kickers"
+   ],
+   "tag": "G:Sports",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a sports anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Dear Boys",
+   "evidence": "https://screenrant.com/every-sport-associated-anime/",
+   "note": "Basketball",
+   "sub": "2003 · TV",
+   "aliases": [],
+   "tag": "G:Sports",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a sports anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Idaten Jump",
+   "evidence": "https://screenrant.com/every-sport-associated-anime/",
+   "note": "Mountain biking",
+   "sub": "2005 · TV",
+   "aliases": [],
+   "tag": "G:Sports",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a sports anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Minami Kamakura High School Girls Cycling Club",
+   "evidence": "https://screenrant.com/every-sport-associated-anime/",
+   "note": "Cycling",
+   "sub": "2017 · TV",
+   "aliases": [
+    "Minami Kamakura Koukou Joshi Jitensha-bu"
+   ],
+   "tag": "G:Sports",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a sports anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Softenni",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/SportsAnime",
+   "note": "Soft tennis",
+   "sub": "2011 · TV",
+   "aliases": [],
+   "tag": "G:Sports",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a sports anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Oi! Tonbo",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/SportsAnime",
+   "note": "Golf",
+   "sub": "2024 · TV",
+   "aliases": [
+    "Tonbo"
+   ],
+   "tag": "G:Sports",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime about video games",
+   "kind": "anime",
+   "action": "add",
+   "name": "Summer Wars",
+   "evidence": "https://www.fandomspot.com/anime-about-gaming/",
+   "note": "The virtual world OZ and its games",
+   "tag": "Video Games",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about video games",
+   "kind": "anime",
+   "action": "add",
+   "name": "D-Frag!",
+   "evidence": "https://www.fandomspot.com/anime-about-gaming/",
+   "note": "Game creation club",
+   "tag": "Video Games",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about video games",
+   "kind": "anime",
+   "action": "add",
+   "name": "Oreimo",
+   "evidence": "https://www.fandomspot.com/anime-about-gaming/",
+   "note": "Kirino's eroge hobby",
+   "tag": "Video Games",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about video games",
+   "kind": "anime",
+   "action": "add",
+   "name": "Oreimo 2",
+   "evidence": "https://www.fandomspot.com/anime-about-gaming/",
+   "note": "Kirino's eroge hobby",
+   "tag": "Video Games",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about video games",
+   "kind": "anime",
+   "action": "add",
+   "name": "Overlord II",
+   "evidence": "known canon",
+   "note": "Player stuck as his MMO character; season 1 is already tagged",
+   "tag": "Video Games",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about video games",
+   "kind": "anime",
+   "action": "add",
+   "name": "Overlord III",
+   "evidence": "known canon",
+   "note": "Player stuck as his MMO character; season 1 is already tagged",
+   "tag": "Video Games",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about video games",
+   "kind": "anime",
+   "action": "add",
+   "name": "Overlord IV",
+   "evidence": "known canon",
+   "note": "Player stuck as his MMO character; season 1 is already tagged",
+   "tag": "Video Games",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about video games",
+   "kind": "anime",
+   "action": "add",
+   "name": "OVERLORD: The Sacred Kingdom",
+   "evidence": "known canon",
+   "note": "Player stuck as his MMO character; season 1 is already tagged",
+   "tag": "Video Games",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about video games",
+   "kind": "anime",
+   "action": "add",
+   "name": "How NOT to Summon a Demon Lord",
+   "evidence": "known canon",
+   "note": "Top MMORPG player summoned as his character",
+   "tag": "Video Games",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about video games",
+   "kind": "anime",
+   "action": "add",
+   "name": "How NOT to Summon a Demon Lord Ω",
+   "evidence": "known canon",
+   "note": "Top MMORPG player summoned as his character",
+   "tag": "Video Games",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about video games",
+   "kind": "anime",
+   "action": "add",
+   "name": "Darwin's Game",
+   "evidence": "known canon",
+   "note": "Deadly mobile game",
+   "tag": "Video Games",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about video games",
+   "kind": "anime",
+   "action": "add",
+   "name": "Himouto! Umaru-chan",
+   "evidence": "known canon",
+   "note": "Umaru is an obsessive gamer (arcade alias UMR)",
+   "tag": "Video Games",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about video games",
+   "kind": "anime",
+   "action": "add",
+   "name": "Himouto! Umaru-chan R",
+   "evidence": "known canon",
+   "note": "Umaru is an obsessive gamer (arcade alias UMR)",
+   "tag": "Video Games",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about video games",
+   "kind": "anime",
+   "action": "add",
+   "name": "Skeleton Knight in Another World",
+   "evidence": "known canon",
+   "note": "Gamer wakes up as his MMO avatar",
+   "tag": "Video Games",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about video games",
+   "kind": "anime",
+   "action": "add",
+   "name": "Demon Lord, Retry!",
+   "evidence": "known canon",
+   "note": "Game admin pulled into his own online game's character",
+   "tag": "Video Games",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about video games",
+   "kind": "anime",
+   "action": "add",
+   "name": "She Professed Herself Pupil of the Wise Man",
+   "evidence": "known canon",
+   "note": "VRMMO player becomes his avatar",
+   "tag": "Video Games",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about video games",
+   "kind": "anime",
+   "action": "add",
+   "name": "Villainess Level 99: I May Be the Hidden Boss but I'm Not the Demon Lord",
+   "evidence": "known canon",
+   "note": "Reborn into an otome RPG",
+   "tag": "Video Games",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about video games",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Most Heretical Last Boss Queen: From Villainess to Savior",
+   "evidence": "known canon",
+   "note": "Reborn into an otome game",
+   "tag": "Video Games",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about video games",
+   "kind": "anime",
+   "action": "add",
+   "name": "THE NEW GATE",
+   "evidence": "known canon",
+   "note": "VRMMO death game",
+   "tag": "Video Games",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about video games",
+   "kind": "anime",
+   "action": "add",
+   "name": "MegaMan NT Warrior",
+   "evidence": "known canon",
+   "note": "Net battling, based on the Battle Network games",
+   "tag": "Video Games",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with giant monsters",
+   "kind": "anime",
+   "action": "add",
+   "name": "Knights of Sidonia",
+   "evidence": "https://www.watchmojo.com/articles/top-10-kaiju-anime",
+   "note": "The giant Gauna",
+   "tag": "Kaiju",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with giant monsters",
+   "kind": "anime",
+   "action": "add",
+   "name": "Knights of Sidonia: Battle for Planet Nine",
+   "evidence": "https://www.watchmojo.com/articles/top-10-kaiju-anime",
+   "note": "The giant Gauna",
+   "tag": "Kaiju",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with giant monsters",
+   "kind": "anime",
+   "action": "add",
+   "name": "Naruto",
+   "evidence": "known canon",
+   "note": "The giant tailed beasts",
+   "tag": "Kaiju",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with giant monsters",
+   "kind": "anime",
+   "action": "add",
+   "name": "Naruto: Shippuden",
+   "evidence": "known canon",
+   "note": "The giant tailed beasts",
+   "tag": "Kaiju",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with giant monsters",
+   "kind": "anime",
+   "action": "add",
+   "name": "ONE PIECE",
+   "evidence": "known canon",
+   "note": "Sea Kings and other giant beasts",
+   "tag": "Kaiju",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with giant monsters",
+   "kind": "anime",
+   "action": "add",
+   "name": "Dragon Ball",
+   "evidence": "known canon",
+   "note": "Great Ape (Oozaru) transformations",
+   "tag": "Kaiju",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with giant monsters",
+   "kind": "anime",
+   "action": "add",
+   "name": "Dragon Ball Z",
+   "evidence": "known canon",
+   "note": "Great Ape (Oozaru) transformations",
+   "tag": "Kaiju",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with giant monsters",
+   "kind": "anime",
+   "action": "add",
+   "name": "DAN DA DAN Season 2",
+   "evidence": "https://dandadan.fandom.com/wiki/Kinta_Sakata,_Momo_Ayase_and_Aira_Shiratori_vs._Bamora_(Exosuit)",
+   "note": "Space kaiju arc",
+   "tag": "Kaiju",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with giant monsters",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Rising of the Shield Hero Season 2",
+   "evidence": "known canon",
+   "note": "The Spirit Tortoise",
+   "tag": "Kaiju",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with giant monsters",
+   "kind": "anime",
+   "action": "add",
+   "name": "GANTZ:O",
+   "evidence": "known canon",
+   "note": "Giant yokai-type aliens in Osaka",
+   "tag": "Kaiju",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with giant monsters",
+   "kind": "anime",
+   "action": "add",
+   "name": "Blue Gender",
+   "evidence": "known canon",
+   "note": "Giant insect-like Blue",
+   "tag": "Kaiju",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with giant monsters",
+   "kind": "anime",
+   "action": "add",
+   "name": "Dai-Guard",
+   "evidence": "https://www.watchmojo.com/articles/top-10-kaiju-anime",
+   "note": "Giant robot vs. the Heterodyne",
+   "sub": "1999 · TV",
+   "aliases": [
+    "Dai Guard"
+   ],
+   "tag": "Kaiju",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with giant monsters",
+   "kind": "anime",
+   "action": "add",
+   "name": "Pacific Rim: The Black",
+   "evidence": "https://sportskeeda.com/anime/10-best-kaiju-anime-featuring-giant-monsters",
+   "note": "",
+   "sub": "2021 · Netflix",
+   "aliases": [
+    "Pacific Rim"
+   ],
+   "tag": "Kaiju",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with giant monsters",
+   "kind": "anime",
+   "action": "add",
+   "name": "GAMERA -Rebirth-",
+   "evidence": "https://wikizilla.org/wiki/GAMERA_-Rebirth-",
+   "note": "",
+   "sub": "2023 · Netflix",
+   "aliases": [
+    "Gamera",
+    "Gamera Rebirth"
+   ],
+   "tag": "Kaiju",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who wears an eyepatch",
+   "kind": "character",
+   "action": "add",
+   "name": "Asuka Langley Souryuu",
+   "evidence": "https://www.fandomspot.com/anime-characters-with-eyepatches/",
+   "note": "Evangelion 3.0",
+   "show": "Neon Genesis Evangelion",
+   "trait": "wears an eyepatch",
+   "accepts": [
+    "wears an eyepatch"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears an eyepatch",
+   "kind": "character",
+   "action": "add",
+   "name": "Rei Ayanami",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/EyepatchOfDoom",
+   "note": "Starts the series with one",
+   "show": "Neon Genesis Evangelion",
+   "trait": "wears an eyepatch",
+   "accepts": [
+    "wears an eyepatch"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears an eyepatch",
+   "kind": "character",
+   "action": "add",
+   "name": "Roy Mustang",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/EyepatchOfDoom",
+   "note": "End of the 2003 anime",
+   "show": "Fullmetal Alchemist: Brotherhood",
+   "trait": "wears an eyepatch",
+   "accepts": [
+    "wears an eyepatch"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears an eyepatch",
+   "kind": "character",
+   "action": "add",
+   "name": "Shouta Aizawa",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/EyepatchOfDoom",
+   "note": "After losing an eye in the war arc",
+   "show": "My Hero Academia",
+   "trait": "wears an eyepatch",
+   "accepts": [
+    "wears an eyepatch"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears an eyepatch",
+   "kind": "character",
+   "action": "add",
+   "name": "Jirou Sakuranosuke Shunsui Kyouraku",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/EyepatchOfDoom",
+   "note": "Thousand-Year Blood War",
+   "show": "Bleach",
+   "trait": "wears an eyepatch",
+   "accepts": [
+    "wears an eyepatch"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears an eyepatch",
+   "kind": "character",
+   "action": "add",
+   "name": "Lelouch Lamperouge",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/EyepatchOfDoom",
+   "note": "As Julius Kingsley in Akito the Exiled",
+   "show": "Code Geass: Lelouch of the Rebellion",
+   "trait": "wears an eyepatch",
+   "accepts": [
+    "wears an eyepatch"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears an eyepatch",
+   "kind": "character",
+   "action": "add",
+   "name": "Lavi",
+   "evidence": "https://www.fandomspot.com/anime-characters-with-eyepatches/",
+   "note": "",
+   "show": "D.Gray-man",
+   "trait": "wears an eyepatch",
+   "accepts": [
+    "wears an eyepatch"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears an eyepatch",
+   "kind": "character",
+   "action": "add",
+   "name": "Worick Arcangelo",
+   "evidence": "https://www.fandomspot.com/anime-characters-with-eyepatches/",
+   "note": "",
+   "show": "GANGSTA.",
+   "trait": "wears an eyepatch",
+   "accepts": [
+    "wears an eyepatch"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears an eyepatch",
+   "kind": "character",
+   "action": "add",
+   "name": "Nice Holystone",
+   "evidence": "https://www.fandomspot.com/anime-characters-with-eyepatches/",
+   "note": "",
+   "show": "Baccano! Bangai-hen",
+   "trait": "wears an eyepatch",
+   "accepts": [
+    "wears an eyepatch"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears an eyepatch",
+   "kind": "character",
+   "action": "add",
+   "name": "Badou Nails",
+   "evidence": "https://www.fandomspot.com/anime-characters-with-eyepatches/",
+   "note": "",
+   "show": "Dogs: Bullets & Carnage",
+   "trait": "wears an eyepatch",
+   "accepts": [
+    "wears an eyepatch"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears an eyepatch",
+   "kind": "character",
+   "action": "add",
+   "name": "Sofia Velmer",
+   "evidence": "https://www.fandomspot.com/anime-characters-with-eyepatches/",
+   "note": "Valmer",
+   "show": "Jormungand",
+   "trait": "wears an eyepatch",
+   "accepts": [
+    "wears an eyepatch"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears an eyepatch",
+   "kind": "character",
+   "action": "add",
+   "name": "Captain Harlock",
+   "evidence": "https://www.fandomspot.com/anime-characters-with-eyepatches/",
+   "note": "",
+   "show": "Galaxy Express 999",
+   "trait": "wears an eyepatch",
+   "accepts": [
+    "wears an eyepatch"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears an eyepatch",
+   "kind": "character",
+   "action": "add",
+   "name": "Kyuubei Yagyuu",
+   "evidence": "known canon",
+   "note": "Patch over left eye",
+   "show": "Gintama",
+   "trait": "wears an eyepatch",
+   "accepts": [
+    "wears an eyepatch"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears an eyepatch",
+   "kind": "character",
+   "action": "add",
+   "name": "Lockon Stratos",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/EyepatchOfDoom",
+   "note": "",
+   "show": "Mobile Suit Gundam 00",
+   "trait": "wears an eyepatch",
+   "accepts": [
+    "wears an eyepatch"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears an eyepatch",
+   "kind": "character",
+   "action": "add",
+   "name": "Hyouga Cygnus",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/EyepatchOfDoom",
+   "note": "After the Poseidon arc",
+   "show": "Saint Seiya: The Hades Chapter",
+   "trait": "wears an eyepatch",
+   "accepts": [
+    "wears an eyepatch"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears an eyepatch",
+   "kind": "character",
+   "action": "add",
+   "name": "Joker",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/EyepatchOfDoom",
+   "note": "",
+   "show": "Fire Force",
+   "trait": "wears an eyepatch",
+   "accepts": [
+    "wears an eyepatch"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears an eyepatch",
+   "kind": "character",
+   "action": "add",
+   "name": "Chihiro Shindou",
+   "evidence": "https://myanimelist.net/featured/1801",
+   "note": "",
+   "show": "ef ~ A Tale of Memories",
+   "trait": "wears an eyepatch",
+   "accepts": [
+    "wears an eyepatch"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears an eyepatch",
+   "kind": "character",
+   "action": "add",
+   "name": "André Grandier",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/EyepatchOfDoom",
+   "note": "",
+   "show": "Lady Oscar: The Rose of Versailles",
+   "trait": "wears an eyepatch",
+   "accepts": [
+    "wears an eyepatch"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears an eyepatch",
+   "kind": "character",
+   "action": "add",
+   "name": "Syaoran",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/EyepatchOfDoom",
+   "note": "",
+   "show": "Tsubasa RESERVoir CHRoNiCLE",
+   "trait": "wears an eyepatch",
+   "accepts": [
+    "wears an eyepatch"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears an eyepatch",
+   "kind": "character",
+   "action": "add",
+   "name": "K.K.",
+   "evidence": "https://www.fandomspot.com/anime-characters-with-eyepatches/",
+   "note": "",
+   "show": "Blood Blockade Battlefront",
+   "aliases": [
+    "KK",
+    "K K"
+   ],
+   "trait": "wears an eyepatch",
+   "accepts": [
+    "wears an eyepatch"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who wears an eyepatch",
+   "kind": "character",
+   "action": "add",
+   "name": "Marie Mjolnir",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/EyepatchOfDoom",
+   "note": "",
+   "show": "Soul Eater",
+   "aliases": [
+    "Marie Mjölnir",
+    "Marie"
+   ],
+   "trait": "wears an eyepatch",
+   "accepts": [
+    "wears an eyepatch"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who wears an eyepatch",
+   "kind": "character",
+   "action": "add",
+   "name": "Mio Sakamoto",
+   "evidence": "https://myanimelist.net/featured/1801",
+   "note": "",
+   "show": "Strike Witches",
+   "aliases": [],
+   "trait": "wears an eyepatch",
+   "accepts": [
+    "wears an eyepatch"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who wears an eyepatch",
+   "kind": "character",
+   "action": "add",
+   "name": "Adiane",
+   "evidence": "https://myanimelist.net/featured/1801",
+   "note": "",
+   "show": "Gurren Lagann",
+   "aliases": [],
+   "trait": "wears an eyepatch",
+   "accepts": [
+    "wears an eyepatch"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who wears an eyepatch",
+   "kind": "character",
+   "action": "add",
+   "name": "Kaede",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/EyepatchOfDoom",
+   "note": "",
+   "show": "InuYasha",
+   "aliases": [
+    "Lady Kaede",
+    "Elder Kaede"
+   ],
+   "trait": "wears an eyepatch",
+   "accepts": [
+    "wears an eyepatch"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who wears an eyepatch",
+   "kind": "character",
+   "action": "add",
+   "name": "Bel Peol",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/EyepatchOfDoom",
+   "note": "",
+   "show": "Shakugan no Shana",
+   "aliases": [
+    "Bel-Peol"
+   ],
+   "trait": "wears an eyepatch",
+   "accepts": [
+    "wears an eyepatch"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who wears an eyepatch",
+   "kind": "character",
+   "action": "add",
+   "name": "Fuu Inubouzaki",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/EyepatchOfDoom",
+   "note": "",
+   "show": "Yuki Yuna is a Hero",
+   "aliases": [
+    "Fu Inubozaki"
+   ],
+   "trait": "wears an eyepatch",
+   "accepts": [
+    "wears an eyepatch"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who wears an eyepatch",
+   "kind": "character",
+   "action": "add",
+   "name": "Gisen Yagyuu",
+   "evidence": "https://myanimelist.net/featured/1801",
+   "note": "",
+   "show": "Samurai Girls",
+   "aliases": [
+    "Gisen Yagyu"
+   ],
+   "trait": "wears an eyepatch",
+   "accepts": [
+    "wears an eyepatch"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who wears an eyepatch",
+   "kind": "character",
+   "action": "add",
+   "name": "Barasuishou",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/EyepatchOfDoom",
+   "note": "",
+   "show": "Rozen Maiden",
+   "aliases": [
+    "Barasuisho"
+   ],
+   "trait": "wears an eyepatch",
+   "accepts": [
+    "wears an eyepatch"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who wears an eyepatch",
+   "kind": "character",
+   "action": "add",
+   "name": "Don Zaloog",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/EyepatchOfDoom",
+   "note": "",
+   "show": "Yu-Gi-Oh! GX",
+   "aliases": [],
+   "trait": "wears an eyepatch",
+   "accepts": [
+    "wears an eyepatch"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who wears an eyepatch",
+   "kind": "character",
+   "action": "remove",
+   "name": "Henry Henderson",
+   "show": "SPY x FAMILY",
+   "trait": "wears an eyepatch",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/SpyXFamilyEdenCollege",
+   "note": "He wears a monocle, not an eyepatch",
+   "accepts": [
+    "wears an eyepatch"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character who wears an eyepatch",
+   "kind": "character",
+   "action": "remove",
+   "name": "Erwin Smith",
+   "show": "Attack on Titan",
+   "trait": "wears an eyepatch",
+   "evidence": "https://attackontitan.fandom.com/wiki/Erwin_Smith_(Anime)",
+   "note": "He lost his right arm, not an eye",
+   "accepts": [
+    "wears an eyepatch"
+   ],
+   "result": "will remove"
+  }
+ ]
+}
