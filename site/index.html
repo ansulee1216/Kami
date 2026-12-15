@@ -611,7 +611,7 @@ function answerList(sc){const box=document.createElement('div');box.className='a
     if(g.length>CAP){const r=document.createElement('div');r.className='moreN';r.textContent=`…and ${g.length-CAP} more`;box.appendChild(r)}});
   return box}
 /* how you stack up: anonymous daily score counter (only the score is sent, once per day).
-   Until 5+ players have finished today, an estimated typical-score curve is shown instead
+   Until 30+ players have finished today, an estimated typical-score curve is shown instead
    (its average sits somewhere between low B and upper A, fixed for the whole day). */
 function baseline(day){const[y,m,d]=day.split('-').map(Number),r=rng(Math.round(Date.UTC(y,m-1,d)/864e5)+17);r();
   const mean=120+r()*140,sd=58+r()*22,pdf=x=>Math.exp(-((x-mean)**2)/(2*sd*sd));
@@ -626,7 +626,7 @@ function compare(){const you=$('vsYou');you.style.left='0%';requestAnimationFram
   let sent=null;try{sent=localStorage.getItem('kami-sent')}catch(e){}
   const req=sent===today?fetch('api/day?d='+today,{cache:'no-store'}):fetch('api/day',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({d:today,p:power})});
   req.then(r=>{if(!r.ok)throw 0;return r.json()}).then(h=>{if(sent!==today)try{localStorage.setItem('kami-sent',today)}catch(e){}
-    if(h.n<5)return;
+    if(h.n<30)return;
     const bins=Array(25).fill(0);let below=0,eq=0;for(const[v,n]of Object.entries(h.c)){const p=+v;bins[Math.min(24,Math.floor(p/20))]+=n;if(p<power)below+=n;else if(p===power)eq+=n}
     drawVs(bins,(below+(eq-1)/2)/(h.n-1)*100,false)}).catch(()=>{})}
 /* Dive More: practice with questions that already appeared (doesn't count for streaks or the daily comparison) */
