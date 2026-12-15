@@ -300,18 +300,12 @@
    "q": "Name a character who uses magic",
    "trait": [
     "uses magic",
-    "magical girl"
+    "magical girl",
+    "witch"
    ],
    "show": [
     "Magic",
     "G:Mahou Shoujo"
-   ]
-  },
-  {
-   "q": "Name a character with a secret identity or alias",
-   "trait": [
-    "uses an alias",
-    "secret identity"
    ]
   },
   {
@@ -337,6 +331,305 @@
    "trait": [
     "teacher",
     "mentor"
+   ]
+  },
+  {
+   "q": "Name a brown-haired character",
+   "trait": [
+    "brown hair"
+   ]
+  },
+  {
+   "q": "Name a purple-haired character",
+   "trait": [
+    "purple hair"
+   ]
+  },
+  {
+   "q": "Name a green-haired character",
+   "trait": [
+    "green hair"
+   ]
+  },
+  {
+   "q": "Name an orange-haired character",
+   "trait": [
+    "orange hair"
+   ]
+  },
+  {
+   "q": "Name a character with two-tone hair",
+   "trait": [
+    "two-tone hair"
+   ]
+  },
+  {
+   "q": "Name a character who wears earrings",
+   "trait": [
+    "wears earrings"
+   ]
+  },
+  {
+   "q": "Name a character who wears an eyepatch",
+   "trait": [
+    "wears an eyepatch"
+   ]
+  },
+  {
+   "q": "Name a character who wears sunglasses",
+   "trait": [
+    "wears sunglasses"
+   ]
+  },
+  {
+   "q": "Name a character who wears a scarf",
+   "trait": [
+    "wears a scarf"
+   ]
+  },
+  {
+   "q": "Name a character who wears a suit",
+   "trait": [
+    "wears a suit"
+   ]
+  },
+  {
+   "q": "Name a character who wears armor",
+   "trait": [
+    "wears armor"
+   ]
+  },
+  {
+   "q": "Name a character in a school club",
+   "trait": [
+    "school club member"
+   ]
+  },
+  {
+   "q": "Name a student council member",
+   "trait": [
+    "student council member"
+   ]
+  },
+  {
+   "q": "Name a character with super strength",
+   "trait": [
+    "super strength"
+   ]
+  },
+  {
+   "q": "Name a character with super speed",
+   "trait": [
+    "super speed"
+   ]
+  },
+  {
+   "q": "Name a character with healing powers",
+   "trait": [
+    "healing powers"
+   ]
+  },
+  {
+   "q": "Name a character who can regenerate",
+   "trait": [
+    "can regenerate"
+   ]
+  },
+  {
+   "q": "Name a character who can teleport",
+   "trait": [
+    "teleportation"
+   ]
+  },
+  {
+   "q": "Name a psychic character",
+   "trait": [
+    "psychic",
+    "telekinesis"
+   ]
+  },
+  {
+   "q": "Name a character who travels through time",
+   "trait": [
+    "time travel"
+   ]
+  },
+  {
+   "q": "Name a vampire",
+   "trait": [
+    "vampire"
+   ]
+  },
+  {
+   "q": "Name a demon or devil",
+   "trait": [
+    "demon",
+    "devil"
+   ]
+  },
+  {
+   "q": "Name a character with wings",
+   "trait": [
+    "has wings"
+   ]
+  },
+  {
+   "q": "Name a character with horns",
+   "trait": [
+    "has horns"
+   ]
+  },
+  {
+   "q": "Name an android or robot character",
+   "trait": [
+    "android"
+   ]
+  },
+  {
+   "q": "Name an elf",
+   "trait": [
+    "elf"
+   ]
+  },
+  {
+   "q": "Name a Shinigami (Soul Reaper)",
+   "trait": [
+    "Soul Reaper",
+    "Shinigami"
+   ]
+  },
+  {
+   "q": "Name a character who was reincarnated or sent to another world",
+   "trait": [
+    "reincarnated",
+    "transported to another world"
+   ]
+  },
+  {
+   "q": "Name a ninja",
+   "trait": [
+    "ninja"
+   ]
+  },
+  {
+   "q": "Name a pirate",
+   "trait": [
+    "pirate"
+   ]
+  },
+  {
+   "q": "Name a superhero",
+   "trait": [
+    "superhero"
+   ]
+  },
+  {
+   "q": "Name a mecha pilot",
+   "trait": [
+    "mecha pilot"
+   ]
+  },
+  {
+   "q": "Name a maid",
+   "trait": [
+    "maid"
+   ]
+  },
+  {
+   "q": "Name a character who cooks",
+   "trait": [
+    "cook"
+   ]
+  },
+  {
+   "q": "Name a detective or police officer",
+   "trait": [
+    "detective",
+    "police officer"
+   ]
+  },
+  {
+   "q": "Name a doctor or scientist",
+   "trait": [
+    "doctor",
+    "scientist"
+   ]
+  },
+  {
+   "q": "Name a mercenary or bounty hunter",
+   "trait": [
+    "mercenary",
+    "bounty hunter"
+   ]
+  },
+  {
+   "q": "Name an adventurer or guild member",
+   "trait": [
+    "adventurer",
+    "guild member"
+   ]
+  },
+  {
+   "q": "Name a member of a gang or criminal organization",
+   "trait": [
+    "criminal organization member",
+    "gang member"
+   ]
+  },
+  {
+   "q": "Name a rich character",
+   "trait": [
+    "wealthy family"
+   ]
+  },
+  {
+   "q": "Name an orphaned or adopted character",
+   "trait": [
+    "orphan",
+    "adopted"
+   ]
+  },
+  {
+   "q": "Name a character who has a twin",
+   "trait": [
+    "has a twin"
+   ]
+  },
+  {
+   "q": "Name a character who makes music",
+   "trait": [
+    "band member",
+    "singer",
+    "plays guitar",
+    "plays piano"
+   ]
+  },
+  {
+   "q": "Name a character who plays a sport",
+   "trait": [
+    "plays basketball",
+    "plays soccer",
+    "plays volleyball",
+    "plays baseball",
+    "plays tennis"
+   ]
+  },
+  {
+   "q": "Name a character who loves video games",
+   "trait": [
+    "plays video games"
+   ]
+  },
+  {
+   "q": "Name a character who draws manga",
+   "trait": [
+    "draws manga"
+   ]
+  },
+  {
+   "q": "Name a character with a prosthetic limb",
+   "trait": [
+    "prosthetic limb"
    ]
   }
  ]
