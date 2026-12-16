@@ -612,9 +612,9 @@ function answerList(sc){const box=document.createElement('div');box.className='a
   return box}
 /* how you stack up: anonymous daily score counter (only the score is sent, once per day).
    Until 30+ players have finished today, an estimated typical-score curve is shown instead
-   (its average sits somewhere between high C and mid B, fixed for the whole day). */
+   (its average sits somewhere between low B and high B, fixed for the whole day). */
 function baseline(day){const[y,m,d]=day.split('-').map(Number),r=rng(Math.round(Date.UTC(y,m-1,d)/864e5)+17);r();
-  const mean=70+r()*80,sd=45+r()*20,pdf=x=>Math.exp(-((x-mean)**2)/(2*sd*sd));
+  const mean=105+r()*85,sd=50+r()*20,pdf=x=>Math.exp(-((x-mean)**2)/(2*sd*sd));
   const cdf=x=>{const z=(x-mean)/(sd*Math.SQRT2),t=1/(1+.3275911*Math.abs(z)),e=1-(((((1.061405429*t-1.453152027)*t)+1.421413741)*t-.284496736)*t+.254829592)*t*Math.exp(-z*z);return .5*(1+(z<0?-e:e))};
   return{bins:Array.from({length:25},(_,k)=>pdf(k*20+10)),beat:p=>cdf(p)*100,mean}}
 function drawVs(bins,beat,est){const mx=Math.max(1e-9,...bins),mine=Math.min(24,Math.floor(power/20));
