@@ -1,0 +1,2983 @@
+{
+ "date": "2026-12-16",
+ "items": [
+  {
+   "q": "Name an anime with ghosts",
+   "kind": "anime",
+   "action": "add",
+   "name": "Anohana: The Flower We Saw That Day",
+   "evidence": "https://fictionhorizon.com/best-ghost-anime/",
+   "note": "Menma is a ghost",
+   "tag": "Ghost",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ghosts",
+   "kind": "anime",
+   "action": "add",
+   "name": "Anohana the Movie: The Flower We Saw That Day",
+   "evidence": "known canon",
+   "note": "Menma is a ghost",
+   "tag": "Ghost",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ghosts",
+   "kind": "anime",
+   "action": "add",
+   "name": "Noragami",
+   "evidence": "https://fictionhorizon.com/best-ghost-anime/",
+   "note": "Yukine and other shinki are spirits of the dead; phantoms",
+   "tag": "Ghost",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ghosts",
+   "kind": "anime",
+   "action": "add",
+   "name": "Noragami Aragoto",
+   "evidence": "known canon",
+   "note": "Shinki are spirits of the dead",
+   "tag": "Ghost",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ghosts",
+   "kind": "anime",
+   "action": "add",
+   "name": "Another",
+   "evidence": "https://fictionhorizon.com/best-ghost-anime/",
+   "note": "One classmate is already dead",
+   "tag": "Ghost",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ghosts",
+   "kind": "anime",
+   "action": "add",
+   "name": "When Marnie Was There",
+   "evidence": "https://fictionhorizon.com/best-ghost-anime/",
+   "note": "Marnie is the spirit of a dead woman",
+   "tag": "Ghost",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ghosts",
+   "kind": "anime",
+   "action": "add",
+   "name": "Into the Forest of Fireflies' Light",
+   "evidence": "https://fictionhorizon.com/best-ghost-anime/",
+   "note": "Gin is a spirit kept in human form",
+   "tag": "Ghost",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ghosts",
+   "kind": "anime",
+   "action": "add",
+   "name": "JUJUTSU KAISEN 0",
+   "evidence": "known canon",
+   "note": "Rika haunts Yuta after her death",
+   "tag": "Ghost",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ghosts",
+   "kind": "anime",
+   "action": "add",
+   "name": "Bakemonogatari",
+   "evidence": "known canon",
+   "note": "Mayoi Hachikuji is a ghost",
+   "tag": "Ghost",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ghosts",
+   "kind": "anime",
+   "action": "add",
+   "name": "Charlotte",
+   "evidence": "known canon",
+   "note": "Misa is a dead girl's spirit who possesses her sister",
+   "tag": "Ghost",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ghosts",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Disastrous Life of Saiki K.",
+   "evidence": "https://fictionhorizon.com/best-ghost-anime/",
+   "note": "Toritsuka sees ghosts",
+   "tag": "Ghost",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ghosts",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Disastrous Life of Saiki K. Season 2",
+   "evidence": "known canon",
+   "note": "Toritsuka sees ghosts",
+   "tag": "Ghost",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ghosts",
+   "kind": "anime",
+   "action": "add",
+   "name": "Fairy Tail Series 2",
+   "evidence": "known canon",
+   "note": "First Master Mavis appears as a ghost",
+   "tag": "Ghost",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ghosts",
+   "kind": "anime",
+   "action": "add",
+   "name": "BLEACH: Thousand-Year Blood War",
+   "evidence": "known canon",
+   "note": "Spirits of the dead and Soul Society",
+   "tag": "Ghost",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ghosts",
+   "kind": "anime",
+   "action": "add",
+   "name": "BLEACH: Thousand-Year Blood War - The Separation",
+   "evidence": "known canon",
+   "note": "Spirits of the dead and Soul Society",
+   "tag": "Ghost",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ghosts",
+   "kind": "anime",
+   "action": "add",
+   "name": "Bleach the Movie: Memories of Nobody",
+   "evidence": "known canon",
+   "note": "Spirits of the dead",
+   "tag": "Ghost",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ghosts",
+   "kind": "anime",
+   "action": "add",
+   "name": "Bleach the Movie: Hell Verse",
+   "evidence": "known canon",
+   "note": "Spirits of the dead",
+   "tag": "Ghost",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ghosts",
+   "kind": "anime",
+   "action": "add",
+   "name": "Gintama",
+   "evidence": "known canon",
+   "note": "Haunted house stories and Gintoki's fear of ghosts",
+   "tag": "Ghost",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ghosts",
+   "kind": "anime",
+   "action": "add",
+   "name": "Gintama Season 2",
+   "evidence": "known canon",
+   "note": "Haunted inn arc with Stands (ghosts)",
+   "tag": "Ghost",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ghosts",
+   "kind": "anime",
+   "action": "add",
+   "name": "To Love Ru",
+   "evidence": "known canon",
+   "note": "Oshizu is a ghost",
+   "tag": "Ghost",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ghosts",
+   "kind": "anime",
+   "action": "add",
+   "name": "To Love Ru Darkness",
+   "evidence": "known canon",
+   "note": "Oshizu is a ghost",
+   "tag": "Ghost",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ghosts",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Summer Hikaru Died",
+   "evidence": "known canon",
+   "note": "Spirits haunt the village",
+   "tag": "Ghost",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ghosts",
+   "kind": "anime",
+   "action": "add",
+   "name": "Kekkaishi",
+   "evidence": "known canon",
+   "note": "Madarao is a ghost dog; ghosts appear at the school",
+   "tag": "Ghost",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ghosts",
+   "kind": "anime",
+   "action": "add",
+   "name": "Rin-ne",
+   "evidence": "https://fictionhorizon.com/best-ghost-anime/",
+   "note": "Rinne helps ghosts pass on",
+   "tag": "Ghost",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ghosts",
+   "kind": "anime",
+   "action": "add",
+   "name": "Hozuki's Coolheadedness",
+   "evidence": "known canon",
+   "note": "Set in hell among the dead",
+   "tag": "Ghost",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ghosts",
+   "kind": "anime",
+   "action": "add",
+   "name": "Junji Ito Collection",
+   "evidence": "known canon",
+   "note": "Horror anthology with ghost stories",
+   "tag": "Ghost",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ghosts",
+   "kind": "anime",
+   "action": "add",
+   "name": "Junji Ito Maniac: Japanese Tales of the Macabre",
+   "evidence": "known canon",
+   "note": "Horror anthology with ghost stories",
+   "tag": "Ghost",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ghosts",
+   "kind": "anime",
+   "action": "add",
+   "name": "Hell Teacher: Jigoku Sensei Nube (2025)",
+   "evidence": "known canon",
+   "note": "Teacher who exorcises ghosts",
+   "tag": "Ghost",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ghosts",
+   "kind": "anime",
+   "action": "add",
+   "name": "Yu Yu Hakusho: The Movie",
+   "evidence": "known canon",
+   "note": "Yusuke works for the spirit world",
+   "tag": "Ghost",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ghosts",
+   "kind": "anime",
+   "action": "add",
+   "name": "Yu Yu Hakusho: The Movie - Poltergeist Report",
+   "evidence": "known canon",
+   "note": "Spirit world story",
+   "tag": "Ghost",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ghosts",
+   "kind": "anime",
+   "action": "add",
+   "name": "Mokke",
+   "evidence": "https://fictionhorizon.com/best-ghost-anime/",
+   "note": "Shizuru can see ghosts",
+   "sub": "2007 · TV",
+   "aliases": [],
+   "tag": "Ghost",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with ghosts",
+   "kind": "anime",
+   "action": "add",
+   "name": "Ghost Sweeper Mikami",
+   "evidence": "known canon",
+   "note": "Ghost hunters for hire",
+   "sub": "1993 · TV",
+   "aliases": [
+    "GS Mikami",
+    "Ghost Sweeper"
+   ],
+   "tag": "Ghost",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with ghosts",
+   "kind": "anime",
+   "action": "add",
+   "name": "Hell Teacher Nube",
+   "evidence": "known canon",
+   "note": "Teacher who exorcises ghosts",
+   "sub": "1996 · TV",
+   "aliases": [
+    "Jigoku Sensei Nube",
+    "Hell Teacher Nūbē",
+    "Nube"
+   ],
+   "tag": "Ghost",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with ghosts",
+   "kind": "anime",
+   "action": "add",
+   "name": "Haunted Junction",
+   "evidence": "known canon",
+   "note": "School full of ghosts",
+   "sub": "1997 · TV",
+   "aliases": [],
+   "tag": "Ghost",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with ghosts",
+   "kind": "anime",
+   "action": "add",
+   "name": "Thriller Restaurant",
+   "evidence": "known canon",
+   "note": "Ghost stories for kids",
+   "sub": "2009 · TV",
+   "aliases": [
+    "Kaidan Restaurant"
+   ],
+   "tag": "Ghost",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with ghosts",
+   "kind": "anime",
+   "action": "add",
+   "name": "Ghost Concert: Missing Songs",
+   "evidence": "known canon",
+   "note": "Ghosts of historical figures",
+   "sub": "2019 · TV",
+   "aliases": [
+    "Ghost Concert"
+   ],
+   "tag": "Ghost",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with pirates",
+   "kind": "anime",
+   "action": "add",
+   "name": "EDENS ZERO",
+   "evidence": "known canon",
+   "note": "Space pirate Elsie Crimson",
+   "tag": "Pirates",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with pirates",
+   "kind": "anime",
+   "action": "add",
+   "name": "Gintama",
+   "evidence": "known canon",
+   "note": "The Harusame space pirates",
+   "tag": "Pirates",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with pirates",
+   "kind": "anime",
+   "action": "add",
+   "name": "Gintama Season 2",
+   "evidence": "known canon",
+   "note": "The Harusame space pirates",
+   "tag": "Pirates",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with pirates",
+   "kind": "anime",
+   "action": "add",
+   "name": "Gintama.: Silver Soul Arc",
+   "evidence": "known canon",
+   "note": "The Harusame space pirates",
+   "tag": "Pirates",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with pirates",
+   "kind": "anime",
+   "action": "add",
+   "name": "Vinland Saga Season 2",
+   "evidence": "known canon",
+   "note": "Viking raiders; season 1 already counts",
+   "tag": "Pirates",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with pirates",
+   "kind": "anime",
+   "action": "add",
+   "name": "Mobile Suit GUNDAM Iron Blooded Orphans",
+   "evidence": "known canon",
+   "note": "The Brewers space pirates",
+   "tag": "Pirates",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with pirates",
+   "kind": "anime",
+   "action": "add",
+   "name": "Mobile Suit GUNDAM Iron Blooded Orphans 2",
+   "evidence": "known canon",
+   "note": "Dawn Horizon Corps space pirates",
+   "tag": "Pirates",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with pirates",
+   "kind": "anime",
+   "action": "add",
+   "name": "Tenchi Muyo! Ryo-Ohki",
+   "evidence": "known canon",
+   "note": "Ryoko is a space pirate",
+   "tag": "Pirates",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with pirates",
+   "kind": "anime",
+   "action": "add",
+   "name": "Tenchi Muyo! Tenchi Universe",
+   "evidence": "known canon",
+   "note": "Ryoko is a space pirate",
+   "tag": "Pirates",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with pirates",
+   "kind": "anime",
+   "action": "add",
+   "name": "Galaxy Express 999",
+   "evidence": "known canon",
+   "note": "Harlock and Emeraldas are space pirates",
+   "tag": "Pirates",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with pirates",
+   "kind": "anime",
+   "action": "add",
+   "name": "Coyote Ragtime Show",
+   "evidence": "known canon",
+   "note": "Space pirates hunt a treasure",
+   "sub": "2006 · TV",
+   "aliases": [],
+   "tag": "Pirates",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with pirates",
+   "kind": "anime",
+   "action": "add",
+   "name": "Queen Emeraldas",
+   "evidence": "https://www.ranker.com/list/best-pirates-anime/reference",
+   "note": "Space pirate heroine",
+   "sub": "1998 · OVA",
+   "aliases": [
+    "Emeraldas"
+   ],
+   "tag": "Pirates",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with pirates",
+   "kind": "anime",
+   "action": "add",
+   "name": "Harlock Saga",
+   "evidence": "https://www.ranker.com/list/best-pirates-anime/reference",
+   "note": "Space pirate Harlock",
+   "sub": "1999 · OVA",
+   "aliases": [
+    "Harlock Saga: The Ring of the Nibelung"
+   ],
+   "tag": "Pirates",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with pirates",
+   "kind": "anime",
+   "action": "add",
+   "name": "Space Pirate Captain Herlock: The Endless Odyssey",
+   "evidence": "known canon",
+   "note": "Space pirate Harlock",
+   "sub": "2002 · OVA",
+   "aliases": [
+    "The Endless Odyssey",
+    "Endless Odyssey"
+   ],
+   "tag": "Pirates",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with pirates",
+   "kind": "anime",
+   "action": "add",
+   "name": "Arcadia of My Youth",
+   "evidence": "known canon",
+   "note": "Origin of Captain Harlock",
+   "sub": "1982 · MOVIE",
+   "aliases": [
+    "My Youth in Arcadia"
+   ],
+   "tag": "Pirates",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with pirates",
+   "kind": "anime",
+   "action": "add",
+   "name": "Arcadia of My Youth: Endless Orbit SSX",
+   "evidence": "known canon",
+   "note": "Captain Harlock series",
+   "sub": "1982 · TV",
+   "aliases": [
+    "Endless Orbit SSX"
+   ],
+   "tag": "Pirates",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with pirates",
+   "kind": "anime",
+   "action": "add",
+   "name": "Sol Bianca",
+   "evidence": "known canon",
+   "note": "All-female space pirate crew",
+   "sub": "1990 · OVA",
+   "aliases": [
+    "Sol Bianca: The Legacy"
+   ],
+   "tag": "Pirates",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with pirates",
+   "kind": "anime",
+   "action": "add",
+   "name": "Crusher Joe",
+   "evidence": "known canon",
+   "note": "Space pirates are the villains",
+   "sub": "1983 · MOVIE",
+   "aliases": [
+    "Crusher Joe: The Movie"
+   ],
+   "tag": "Pirates",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with pirates",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Adventures of Peter Pan",
+   "evidence": "known canon",
+   "note": "Captain Hook's pirates",
+   "sub": "1989 · TV",
+   "aliases": [
+    "Peter Pan",
+    "Peter Pan no Bouken"
+   ],
+   "tag": "Pirates",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with pirates",
+   "kind": "anime",
+   "action": "add",
+   "name": "Doraemon: Nobita's Treasure Island",
+   "evidence": "known canon",
+   "note": "Doraemon pirate adventure",
+   "sub": "2018 · MOVIE",
+   "aliases": [
+    "Nobita's Treasure Island"
+   ],
+   "tag": "Pirates",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with pirates",
+   "kind": "anime",
+   "action": "add",
+   "name": "Doraemon: Nobita's Great Adventure in the South Seas",
+   "evidence": "known canon",
+   "note": "Doraemon pirate adventure",
+   "sub": "1998 · MOVIE",
+   "aliases": [
+    "Nobita's Great Adventure in the South Seas"
+   ],
+   "tag": "Pirates",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with pirates",
+   "kind": "anime",
+   "action": "add",
+   "name": "Bodacious Space Pirates: Abyss of Hyperspace",
+   "evidence": "known canon",
+   "note": "Film sequel",
+   "sub": "2014 · MOVIE",
+   "aliases": [
+    "Mouretsu Pirates: Abyss of Hyperspace"
+   ],
+   "tag": "Pirates",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime about delinquents",
+   "kind": "anime",
+   "action": "add",
+   "name": "Akira",
+   "evidence": "known canon",
+   "note": "Kaneda and Tetsuo's teenage biker gang",
+   "tag": "Delinquents",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about delinquents",
+   "kind": "anime",
+   "action": "add",
+   "name": "Clannad",
+   "evidence": "known canon",
+   "note": "Tomoya and Sunohara are the school delinquents",
+   "tag": "Delinquents",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about delinquents",
+   "kind": "anime",
+   "action": "add",
+   "name": "Clannad: After Story",
+   "evidence": "known canon",
+   "note": "Sunohara and the street gang arc",
+   "tag": "Delinquents",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about delinquents",
+   "kind": "anime",
+   "action": "add",
+   "name": "Clannad: The Motion Picture",
+   "evidence": "known canon",
+   "note": "Tomoya is a school delinquent",
+   "tag": "Delinquents",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about delinquents",
+   "kind": "anime",
+   "action": "add",
+   "name": "My Little Monster",
+   "evidence": "known canon",
+   "note": "Haru is feared as a violent delinquent",
+   "tag": "Delinquents",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about delinquents",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Fragrant Flower Blooms With Dignity",
+   "evidence": "known canon",
+   "note": "Chidori High is known as a school of delinquents",
+   "tag": "Delinquents",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about delinquents",
+   "kind": "anime",
+   "action": "add",
+   "name": "JoJo's Bizarre Adventure: Stardust Crusaders - Battle in Egypt",
+   "evidence": "known canon",
+   "note": "Jotaro is a delinquent; first half already counts",
+   "tag": "Delinquents",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about delinquents",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Disastrous Life of Saiki K.",
+   "evidence": "known canon",
+   "note": "Kuboyasu is an ex-biker delinquent",
+   "tag": "Delinquents",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about delinquents",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Disastrous Life of Saiki K. Season 2",
+   "evidence": "known canon",
+   "note": "Kuboyasu is an ex-biker delinquent",
+   "tag": "Delinquents",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about delinquents",
+   "kind": "anime",
+   "action": "add",
+   "name": "Persona 4 the Animation",
+   "evidence": "known canon",
+   "note": "Kanji Tatsumi is the local delinquent",
+   "tag": "Delinquents",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about delinquents",
+   "kind": "anime",
+   "action": "add",
+   "name": "Danganronpa: The Animation",
+   "evidence": "known canon",
+   "note": "Mondo Owada leads a biker gang",
+   "tag": "Delinquents",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about delinquents",
+   "kind": "anime",
+   "action": "add",
+   "name": "Hinomaru Sumo",
+   "evidence": "known canon",
+   "note": "Yuma Gojo is a former delinquent",
+   "tag": "Delinquents",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about delinquents",
+   "kind": "anime",
+   "action": "add",
+   "name": "Hajime no Ippo: The Fighting!",
+   "evidence": "known canon",
+   "note": "Takamura is a former street delinquent; the Boxer's Fist special already counts",
+   "tag": "Delinquents",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about delinquents",
+   "kind": "anime",
+   "action": "add",
+   "name": "Shaman King",
+   "evidence": "known canon",
+   "note": "Wooden Sword Ryu and his gang",
+   "tag": "Delinquents",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about delinquents",
+   "kind": "anime",
+   "action": "add",
+   "name": "SHAMAN KING (2021)",
+   "evidence": "known canon",
+   "note": "Wooden Sword Ryu and his gang",
+   "tag": "Delinquents",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about delinquents",
+   "kind": "anime",
+   "action": "add",
+   "name": "Mob Psycho 100 II",
+   "evidence": "known canon",
+   "note": "Onigawara and the school gangs; season 1 already counts",
+   "tag": "Delinquents",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about delinquents",
+   "kind": "anime",
+   "action": "add",
+   "name": "Fruits Basket",
+   "evidence": "known canon",
+   "note": "Arisa Uotani is an ex-gang girl; the 2019 version already counts",
+   "tag": "Delinquents",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime about delinquents",
+   "kind": "anime",
+   "action": "add",
+   "name": "Fruits Basket Season 2",
+   "evidence": "known canon",
+   "note": "Arisa Uotani; season 1 already counts",
+   "tag": "Delinquents",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about delinquents",
+   "kind": "anime",
+   "action": "add",
+   "name": "Fruits Basket The Final Season",
+   "evidence": "known canon",
+   "note": "Kyoko and Arisa's gang past",
+   "tag": "Delinquents",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about delinquents",
+   "kind": "anime",
+   "action": "add",
+   "name": "Durarara!! X2 The Second Arc",
+   "evidence": "known canon",
+   "note": "Street gangs; the other arcs already count",
+   "tag": "Delinquents",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about delinquents",
+   "kind": "anime",
+   "action": "add",
+   "name": "THE FIRST SLAM DUNK",
+   "evidence": "known canon",
+   "note": "Sakuragi and Mitsui; the TV series already counts",
+   "tag": "Delinquents",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about delinquents",
+   "kind": "anime",
+   "action": "add",
+   "name": "Baki Hanma",
+   "evidence": "known canon",
+   "note": "Hanayama and street fighters; BAKI already counts",
+   "tag": "Delinquents",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about delinquents",
+   "kind": "anime",
+   "action": "add",
+   "name": "Be-Bop High School",
+   "evidence": "known canon",
+   "note": "Classic delinquent series",
+   "sub": "1990 · OVA",
+   "aliases": [
+    "Bebop High School"
+   ],
+   "tag": "Delinquents",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime about delinquents",
+   "kind": "anime",
+   "action": "add",
+   "name": "Crows",
+   "evidence": "known canon",
+   "note": "Classic delinquent series",
+   "sub": "1994 · OVA",
+   "aliases": [],
+   "tag": "Delinquents",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime about delinquents",
+   "kind": "anime",
+   "action": "add",
+   "name": "Bad Boys",
+   "evidence": "known canon",
+   "note": "Biker gang OVA",
+   "sub": "1993 · OVA",
+   "aliases": [],
+   "tag": "Delinquents",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime about delinquents",
+   "kind": "anime",
+   "action": "add",
+   "name": "Shonan Bakusozoku",
+   "evidence": "known canon",
+   "note": "Biker gang OVA",
+   "sub": "1986 · OVA",
+   "aliases": [
+    "Bomber Bikers of Shonan",
+    "Shounan Bakusouzoku"
+   ],
+   "tag": "Delinquents",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime about delinquents",
+   "kind": "anime",
+   "action": "add",
+   "name": "Sukeban Deka",
+   "evidence": "known canon",
+   "note": "Delinquent girl detective",
+   "sub": "1991 · OVA",
+   "aliases": [
+    "Delinquent Girl Detective"
+   ],
+   "tag": "Delinquents",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Zabuza Momochi",
+   "show": "Naruto",
+   "evidence": "https://otakukart.com/25-best-masked-characters-in-anime-ever/",
+   "note": "Bandages over his face",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Usopp",
+   "show": "ONE PIECE",
+   "evidence": "https://otakukart.com/25-best-masked-characters-in-anime-ever/",
+   "note": "Sogeking mask",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Yamato",
+   "show": "ONE PIECE",
+   "evidence": "known canon",
+   "note": "Wears an oni mask when introduced",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Izuku Midoriya",
+   "show": "My Hero Academia",
+   "evidence": "https://otakukart.com/25-best-masked-characters-in-anime-ever/",
+   "note": "Costume mask",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Katsuki Bakugou",
+   "show": "My Hero Academia",
+   "evidence": "known canon",
+   "note": "Costume eye mask",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Tomura Shigaraki",
+   "show": "My Hero Academia",
+   "evidence": "https://otakukart.com/25-best-masked-characters-in-anime-ever/",
+   "note": "Hand over his face",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Chizome Akaguro",
+   "show": "My Hero Academia Season 2",
+   "evidence": "known canon",
+   "note": "Stain's bandage mask",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Mamoru Chiba",
+   "show": "Sailor Moon",
+   "evidence": "https://otakukart.com/25-best-masked-characters-in-anime-ever/",
+   "note": "Tuxedo Mask",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Minako Aino",
+   "show": "Sailor Moon",
+   "evidence": "known canon",
+   "note": "Sailor V's red mask",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Suika",
+   "show": "Dr. STONE",
+   "evidence": "https://otakukart.com/25-best-masked-characters-in-anime-ever/",
+   "note": "Watermelon mask",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Gin",
+   "show": "Into the Forest of Fireflies' Light",
+   "evidence": "https://otakukart.com/25-best-masked-characters-in-anime-ever/",
+   "note": "Fox mask",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Zora Ideale",
+   "show": "Black Clover",
+   "evidence": "https://otakukart.com/25-best-masked-characters-in-anime-ever/",
+   "note": "Mouth mask",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "William Vangeance",
+   "show": "Black Clover",
+   "evidence": "known canon",
+   "note": "Golden Dawn captain's mask",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Rimuru Tempest",
+   "show": "That Time I Got Reincarnated as a Slime",
+   "evidence": "https://otakukart.com/25-best-masked-characters-in-anime-ever/",
+   "note": "Wears Shizu's mask",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Licht Bach",
+   "show": "Plunderer",
+   "evidence": "https://otakukart.com/25-best-masked-characters-in-anime-ever/",
+   "note": "Masked hero",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Kagetane Hiruko",
+   "show": "Black Bullet",
+   "evidence": "https://otakukart.com/25-best-masked-characters-in-anime-ever/",
+   "note": "Smiling mask",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Tanjirou Kamado",
+   "show": "Demon Slayer: Kimetsu no Yaiba",
+   "evidence": "known canon",
+   "note": "Fox mask at Final Selection",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Hotaru Haganezuka",
+   "show": "Demon Slayer: Kimetsu no Yaiba",
+   "evidence": "known canon",
+   "note": "Hyottoko mask",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Grimmjow Jaegerjaquez",
+   "show": "Bleach",
+   "evidence": "https://www.ranker.com/list/anime-characters-who-wear-masks/ranker-anime",
+   "note": "Hollow mask fragment",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Nelliel Tu Oderschvank",
+   "show": "Bleach",
+   "evidence": "https://www.ranker.com/list/anime-characters-who-wear-masks/ranker-anime",
+   "note": "Hollow mask fragment",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Shinji Hirako",
+   "show": "Bleach",
+   "evidence": "known canon",
+   "note": "Visored hollow mask",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Hiyori Sarugaki",
+   "show": "Bleach",
+   "evidence": "known canon",
+   "note": "Visored hollow mask",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Kensei Muguruma",
+   "show": "Bleach",
+   "evidence": "known canon",
+   "note": "Visored hollow mask",
+   "aliases": [
+    "Kensei"
+   ],
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Suzaku Kururugi",
+   "show": "Code Geass: Lelouch of the Rebellion",
+   "evidence": "known canon",
+   "note": "Takes over as Zero",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Uta",
+   "show": "Tokyo Ghoul",
+   "evidence": "known canon",
+   "note": "Mask maker who wears his own",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Shuu Tsukiyama",
+   "show": "Tokyo Ghoul",
+   "evidence": "known canon",
+   "note": "Crescent moon mask",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Nishiki Nishio",
+   "show": "Tokyo Ghoul",
+   "evidence": "known canon",
+   "note": "Ghoul mask",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Renji Yomo",
+   "show": "Tokyo Ghoul",
+   "evidence": "known canon",
+   "note": "Raven mask",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Momonga",
+   "show": "Overlord",
+   "evidence": "known canon",
+   "note": "Wears the Mask of Jealousy as Ainz",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Ren Amamiya",
+   "show": "PERSONA5 the Animation",
+   "evidence": "https://otakukart.com/25-best-masked-characters-in-anime-ever/",
+   "note": "Phantom Thief mask",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Gorou Akechi",
+   "show": "PERSONA5 the Animation",
+   "evidence": "known canon",
+   "note": "Phantom Thief mask",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Ryuuji Sakamoto",
+   "show": "PERSONA5 the Animation",
+   "evidence": "known canon",
+   "note": "Phantom Thief mask",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Makoto Niijima",
+   "show": "PERSONA5 the Animation",
+   "evidence": "known canon",
+   "note": "Phantom Thief mask",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Yuusuke Kitagawa",
+   "show": "PERSONA5 the Animation",
+   "evidence": "known canon",
+   "note": "Phantom Thief mask",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Ann Takamaki",
+   "show": "PERSONA5 the Animation",
+   "evidence": "known canon",
+   "note": "Phantom Thief mask",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Haru Okumura",
+   "show": "PERSONA5 the Animation",
+   "evidence": "known canon",
+   "note": "Phantom Thief mask",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Rudo",
+   "show": "Gachiakuta",
+   "evidence": "known canon",
+   "note": "Gas mask in the Pit",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Nausicaä",
+   "show": "Nausicaä of the Valley of the Wind",
+   "evidence": "known canon",
+   "note": "Breathing mask in the toxic jungle",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Sango",
+   "show": "InuYasha",
+   "evidence": "known canon",
+   "note": "Gas mask when fighting",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Kaoru Sakurayashiki",
+   "show": "SK8 the Infinity",
+   "evidence": "known canon",
+   "note": "Cherry Blossom covers his face",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Ainosuke Shindou",
+   "show": "SK8 the Infinity",
+   "evidence": "known canon",
+   "note": "Adam's masquerade mask",
+   "aliases": [
+    "Adam",
+    "Ainosuke Shindo"
+   ],
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Rakurou Hizutome",
+   "show": "Shangri-La Frontier",
+   "evidence": "known canon",
+   "note": "Sunraku's bird mask",
+   "aliases": [
+    "Sunraku"
+   ],
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Lian Xie",
+   "show": "Heaven Official's Blessing",
+   "evidence": "known canon",
+   "note": "Golden mask as the crown prince",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Lan Fan",
+   "show": "Fullmetal Alchemist: Brotherhood",
+   "evidence": "known canon",
+   "note": "Bodyguard's mask",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Fuu",
+   "show": "Fullmetal Alchemist: Brotherhood",
+   "evidence": "known canon",
+   "note": "Bodyguard's mask",
+   "aliases": [
+    "Fu"
+   ],
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Bickslow",
+   "show": "Fairy Tail",
+   "evidence": "known canon",
+   "note": "Visor mask",
+   "aliases": [
+    "Bixlow"
+   ],
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Sakiko Togawa",
+   "show": "BanG Dream! Ave Mujica",
+   "evidence": "known canon",
+   "note": "Ave Mujica stage mask",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Mutsumi Wakaba",
+   "show": "BanG Dream! Ave Mujica",
+   "evidence": "known canon",
+   "note": "Ave Mujica stage mask",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Umiri Yahata",
+   "show": "BanG Dream! Ave Mujica",
+   "evidence": "known canon",
+   "note": "Ave Mujica stage mask",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Nyamu Yuutenji",
+   "show": "BanG Dream! Ave Mujica",
+   "evidence": "known canon",
+   "note": "Ave Mujica stage mask",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Zechs Merquise",
+   "show": "Mobile Suit Gundam Wing",
+   "evidence": "known canon",
+   "note": "Masked pilot",
+   "aliases": [
+    "Zechs"
+   ],
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Rau Le Creuset",
+   "show": "Mobile Suit Gundam SEED",
+   "evidence": "known canon",
+   "note": "Masked commander",
+   "aliases": [
+    "Rau Le Klueze",
+    "Le Creuset"
+   ],
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Prospera Mercury",
+   "show": "Mobile Suit Gundam: The Witch from Mercury",
+   "evidence": "known canon",
+   "note": "Masked mother of Suletta",
+   "aliases": [
+    "Lady Prospera"
+   ],
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Full Frontal",
+   "show": "Mobile Suit Gundam Unicorn",
+   "evidence": "known canon",
+   "note": "Masked Char successor",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Mezou Shouji",
+   "show": "My Hero Academia",
+   "evidence": "known canon",
+   "note": "Covers his mouth with a mask",
+   "aliases": [
+    "Mezo Shoji"
+   ],
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Mr. Compress",
+   "show": "My Hero Academia",
+   "evidence": "known canon",
+   "note": "Masked League villain",
+   "aliases": [
+    "Atsuhiro Sako",
+    "Mr Compress"
+   ],
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Naoto Date",
+   "show": "Tiger Mask",
+   "evidence": "known canon",
+   "note": "Masked wrestler",
+   "aliases": [
+    "Tiger Mask"
+   ],
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Suguru Kinniku",
+   "show": "Kinnikuman",
+   "evidence": "known canon",
+   "note": "Masked wrestler",
+   "aliases": [
+    "Kinnikuman"
+   ],
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Robin Mask",
+   "show": "Kinnikuman",
+   "evidence": "known canon",
+   "note": "Masked wrestler",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "add",
+   "name": "Kiwi",
+   "show": "Cyberpunk: Edgerunners",
+   "evidence": "known canon",
+   "note": "Covers her lower face with a mask",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Tsunade Senju",
+   "show": "Naruto",
+   "evidence": "https://otakukart.com/15-strongest-healers-in-anime-ranked/",
+   "note": "Medical ninjutsu",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Ino Yamanaka",
+   "show": "Naruto",
+   "evidence": "known canon",
+   "note": "Medical ninja",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Karin Uzumaki",
+   "show": "Naruto: Shippuden",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/HealingHands",
+   "note": "Heals by bite",
+   "aliases": [
+    "Karin"
+   ],
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Shizune",
+   "show": "Naruto",
+   "evidence": "known canon",
+   "note": "Medical ninja",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Rin Nohara",
+   "show": "Naruto: Shippuden",
+   "evidence": "known canon",
+   "note": "Medical ninja",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Lady Chiyo",
+   "show": "Naruto: Shippuden",
+   "evidence": "known canon",
+   "note": "Medical and life-giving ninjutsu",
+   "aliases": [
+    "Chiyo",
+    "Granny Chiyo"
+   ],
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Hashirama Senju",
+   "show": "Naruto",
+   "evidence": "known canon",
+   "note": "Heals without hand signs",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Marco",
+   "show": "ONE PIECE",
+   "evidence": "https://otakukart.com/15-strongest-healers-in-anime-ranked/",
+   "note": "Phoenix flames heal",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Mansherry",
+   "show": "ONE PIECE",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/HealingHands",
+   "note": "Heal-Heal Fruit",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Law Trafalgar",
+   "show": "ONE PIECE",
+   "evidence": "known canon",
+   "note": "Op-Op Fruit surgery",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Retsu Unohana",
+   "show": "Bleach",
+   "evidence": "https://otakukart.com/15-strongest-healers-in-anime-ranked/",
+   "note": "Healing kido; Squad 4 captain",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Hanatarou Yamada",
+   "show": "Bleach",
+   "evidence": "known canon",
+   "note": "Squad 4 healer",
+   "aliases": [
+    "Hanataro Yamada",
+    "Hanataro"
+   ],
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Isane Kotetsu",
+   "show": "Bleach",
+   "evidence": "known canon",
+   "note": "Squad 4 healer",
+   "aliases": [
+    "Isane"
+   ],
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Hachigen Ushouda",
+   "show": "Bleach",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/HealingHands",
+   "note": "Healing barriers",
+   "aliases": [
+    "Hachigen Ushoda",
+    "Hachi"
+   ],
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Tessai Tsukabishi",
+   "show": "Bleach",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/HealingHands",
+   "note": "Healing kido",
+   "aliases": [
+    "Tessai"
+   ],
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Tenjirou Kirinji",
+   "show": "Bleach: Thousand-Year Blood War",
+   "evidence": "https://otakukart.com/15-strongest-healers-in-anime-ranked/",
+   "note": "Healing hot springs",
+   "aliases": [
+    "Tenjiro Kirinji",
+    "Kirinji"
+   ],
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Rukia Kuchiki",
+   "show": "Bleach",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/HealingHands",
+   "note": "Healing kido",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Kurapika",
+   "show": "Hunter x Hunter (2011)",
+   "evidence": "known canon",
+   "note": "Holy Chain heals",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Neferpitou",
+   "show": "Hunter x Hunter (2011)",
+   "evidence": "known canon",
+   "note": "Doctor Blythe",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Alluka Zoldyck",
+   "show": "Hunter x Hunter (2011)",
+   "evidence": "known canon",
+   "note": "Nanika heals by touch",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "May Chang",
+   "show": "Fullmetal Alchemist: Brotherhood",
+   "evidence": "known canon",
+   "note": "Healing alkahestry",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Tim Marcoh",
+   "show": "Fullmetal Alchemist: Brotherhood",
+   "evidence": "known canon",
+   "note": "Heals with a Philosopher's Stone",
+   "aliases": [
+    "Dr. Marcoh",
+    "Dr Marcoh",
+    "Marcoh"
+   ],
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Shouko Ieiri",
+   "show": "JUJUTSU KAISEN",
+   "evidence": "https://otakukart.com/15-strongest-healers-in-anime-ranked/",
+   "note": "Reverse cursed technique on others",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Yuuta Okkotsu",
+   "show": "JUJUTSU KAISEN",
+   "evidence": "known canon",
+   "note": "Reverse cursed technique on others",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Eri",
+   "show": "My Hero Academia Season 4",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/HealingHands",
+   "note": "Rewind restores people",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Recovery Girl",
+   "show": "My Hero Academia",
+   "evidence": "https://otakukart.com/15-strongest-healers-in-anime-ranked/",
+   "note": "Chiyo Shuzenji",
+   "aliases": [
+    "Chiyo Shuzenji",
+    "Chiyo Shuuzenji"
+   ],
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Heiter",
+   "show": "Frieren: Beyond Journey’s End",
+   "evidence": "known canon",
+   "note": "Priest's healing magic",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Sein",
+   "show": "Frieren: Beyond Journey’s End",
+   "evidence": "known canon",
+   "note": "Priest's healing magic",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Wendy Marvell",
+   "show": "Fairy Tail",
+   "evidence": "https://otakukart.com/15-strongest-healers-in-anime-ranked/",
+   "note": "Sky healing magic",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Chelia Blendy",
+   "show": "Fairy Tail",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/HealingHands",
+   "note": "Sky healing magic",
+   "aliases": [
+    "Sherria Blendy",
+    "Sheria Blendy",
+    "Chelia"
+   ],
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Felix Argyle",
+   "show": "Re:ZERO -Starting Life in Another World-",
+   "evidence": "known canon",
+   "note": "Best healer in Lugunica",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Beatrice",
+   "show": "Re:ZERO -Starting Life in Another World-",
+   "evidence": "known canon",
+   "note": "Healing magic",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Rem",
+   "show": "Re:ZERO -Starting Life in Another World-",
+   "evidence": "known canon",
+   "note": "Water healing magic",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Garfiel Tinsel",
+   "show": "Re:ZERO -Starting Life in Another World-",
+   "evidence": "known canon",
+   "note": "Healing magic",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Rimuru Tempest",
+   "show": "That Time I Got Reincarnated as a Slime",
+   "evidence": "known canon",
+   "note": "Makes healing potions and heals allies",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Alice Zuberg",
+   "show": "Sword Art Online: Alicization",
+   "evidence": "known canon",
+   "note": "Healing sacred arts",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Suguha Kirigaya",
+   "show": "Sword Art Online",
+   "evidence": "known canon",
+   "note": "Leafa's healing magic",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "King",
+   "show": "The Seven Deadly Sins",
+   "evidence": "known canon",
+   "note": "Pollen Garden heals allies",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Mimosa Vermillion",
+   "show": "Black Clover",
+   "evidence": "https://otakukart.com/15-strongest-healers-in-anime-ranked/",
+   "note": "Plant healing magic",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Dende",
+   "show": "Dragon Ball Z",
+   "evidence": "https://otakukart.com/15-strongest-healers-in-anime-ranked/",
+   "note": "Namekian healer",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Majin Boo",
+   "show": "Dragon Ball Z",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/HealingHands",
+   "note": "Heals people by touch",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Kibito",
+   "show": "Dragon Ball Z",
+   "evidence": "known canon",
+   "note": "Healing power",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Akiko Yosano",
+   "show": "Bungo Stray Dogs",
+   "evidence": "https://otakukart.com/15-strongest-healers-in-anime-ranked/",
+   "note": "Thou Shalt Not Die",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Irisviel von Einzbern",
+   "show": "Fate/Zero",
+   "evidence": "known canon",
+   "note": "Healing magecraft",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Kirei Kotomine",
+   "show": "Fate/Zero",
+   "evidence": "known canon",
+   "note": "Skilled in spiritual healing",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Usagi Tsukino",
+   "show": "Sailor Moon",
+   "evidence": "known canon",
+   "note": "Moon Healing Escalation",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Hotaru Tomoe",
+   "show": "Sailor Moon S",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/HealingHands",
+   "note": "Heals wounds by touch",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Onna Shinkan",
+   "show": "GOBLIN SLAYER",
+   "evidence": "known canon",
+   "note": "Priestess's Heal miracle",
+   "aliases": [
+    "Priestess"
+   ],
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Sylphiette",
+   "show": "Mushoku Tensei: Jobless Reincarnation",
+   "evidence": "known canon",
+   "note": "Healing magic",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Rudeus Greyrat",
+   "show": "Mushoku Tensei: Jobless Reincarnation",
+   "evidence": "known canon",
+   "note": "Healing magic",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Marcille Donato",
+   "show": "Delicious in Dungeon",
+   "evidence": "known canon",
+   "note": "Healing magic",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Foo Fighters",
+   "show": "JoJo's Bizarre Adventure: STONE OCEAN",
+   "evidence": "known canon",
+   "note": "Plugs wounds with plankton",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Miranda Lotto",
+   "show": "D.Gray-man",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/HealingHands",
+   "note": "Time Record undoes wounds",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Botan",
+   "show": "Yu Yu Hakusho: Ghostfiles",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/HealingHands",
+   "note": "Healing spirit power",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Genkai",
+   "show": "Yu Yu Hakusho: Ghostfiles",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/HealingHands",
+   "note": "Spirit wave healing",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Keyaru",
+   "show": "Redo of Healer",
+   "evidence": "known canon",
+   "note": "Healing hero",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Sei Takanashi",
+   "show": "The Saint's Magic Power is Omnipotent",
+   "evidence": "known canon",
+   "note": "The Saint's healing magic",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Kokkoro",
+   "show": "Princess Connect! Re:Dive",
+   "evidence": "known canon",
+   "note": "Healing support magic",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Rose",
+   "show": "The Wrong Way to Use Healing Magic",
+   "evidence": "https://www.Wikipedia.org/wiki/The_Wrong_Way_to_Use_Healing_Magic",
+   "note": "Leads the healing-magic rescue team",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Zenos",
+   "show": "The Brilliant Healer's New Life in the Shadows",
+   "evidence": "known canon",
+   "note": "Title healer",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Hakkai Cho",
+   "show": "Saiyuki",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/HealingHands",
+   "note": "Heals with chi",
+   "aliases": [
+    "Cho Hakkai"
+   ],
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Asa Shigure",
+   "show": "SHUFFLE!",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/HealingHands",
+   "note": "Healing magic",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Azmaria Hendrich",
+   "show": "Chrono Crusade",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/HealingHands",
+   "note": "Healing song",
+   "aliases": [
+    "Azmaria Hendric",
+    "Azmaria"
+   ],
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Shamal",
+   "show": "Magical Girl Lyrical Nanoha A's",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/HealingHands",
+   "note": "Healing knight",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Sylphiel Nels Lahda",
+   "show": "The Slayers",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/HealingHands",
+   "note": "White magic healer",
+   "aliases": [
+    "Sylphiel"
+   ],
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Amelia Wil Tesla Seyruun",
+   "show": "The Slayers",
+   "evidence": "known canon",
+   "note": "White magic",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "add",
+   "name": "Yuuno Scrya",
+   "show": "Magical Girl Lyrical Nanoha",
+   "evidence": "known canon",
+   "note": "Healing magic",
+   "aliases": [
+    "Yuno Scrya"
+   ],
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "remove",
+   "name": "Chrome Dokuro",
+   "show": "REBORN!",
+   "evidence": "https://static.wikia.nocookie.net/reborn/images/a/a3/Chrome_Farewell.PNG/revision/latest/scale-to-width-down/350?cb=20100925091921",
+   "note": "Wears an eyepatch, not a mask (workbook portrait check)",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "remove",
+   "name": "Galatea",
+   "show": "Claymore",
+   "evidence": "https://claymore.fandom.com/wiki/Galatea",
+   "note": "Source text is about masking energy, not a face mask",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "remove",
+   "name": "Justin Law",
+   "show": "Soul Eater",
+   "evidence": "https://kitsu.app/characters/24460",
+   "note": "Source text describes the Shinigami's mask",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "remove",
+   "name": "Ritsu",
+   "show": "Assassination Classroom",
+   "evidence": "https://kitsu.app/characters/18472",
+   "note": "Source text is a different Ritsu",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "remove",
+   "name": "Sebas Tian",
+   "show": "Overlord",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_Overlord_characters",
+   "note": "Source text describes Entoma",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "remove",
+   "name": "Rose",
+   "show": "The Wrong Way to Use Healing Magic",
+   "evidence": "https://kitsu.app/characters/14293",
+   "note": "Source text is a different Rose",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "remove",
+   "name": "Rose",
+   "show": "Combatants Will Be Dispatched!",
+   "evidence": "https://kitsu.app/characters/14293",
+   "note": "Source text is a different Rose",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character who wears a mask",
+   "kind": "character",
+   "action": "remove",
+   "name": "Takemichi Hanagaki",
+   "show": "Tokyo Revengers",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_Tokyo_Revengers_characters",
+   "note": "Source text describes another character (long hair, always masked)",
+   "trait": "wears a mask",
+   "accepts": [
+    "wears a mask"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "remove",
+   "name": "Eris Boreas Greyrat",
+   "show": "Mushoku Tensei: Jobless Reincarnation",
+   "evidence": "https://kitsu.app/characters/58180",
+   "note": "Source text is about Rudeus's healing magic",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "remove",
+   "name": "Ulquiorra Cifer",
+   "show": "Bleach",
+   "evidence": "https://kitsu.app/characters/5554",
+   "note": "Source text is about Orihime's power",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "remove",
+   "name": "Jade Curtiss",
+   "show": "Tales of the Abyss",
+   "evidence": "https://kitsu.app/characters/26706",
+   "note": "Source text is about Nebilim the healer",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character with healing powers",
+   "kind": "character",
+   "action": "remove",
+   "name": "Suzune Inukami",
+   "show": "The Wrong Way to Use Healing Magic",
+   "evidence": "https://the-wrong-way-to-use-healing-magic.fandom.com/wiki/Suzune_Inukami",
+   "note": "Uses lightning magic; matched only on the show's title",
+   "trait": "healing powers",
+   "accepts": [
+    "healing powers"
+   ],
+   "result": "will remove"
+  }
+ ]
+}
