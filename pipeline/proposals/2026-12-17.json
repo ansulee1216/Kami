@@ -1,0 +1,258 @@
+[
+ {
+  "q": "Name a mecha anime",
+  "anime": "G:Mecha",
+  "kami": [
+   "Mobile Suit Gundam: The 08th MS Team",
+   "1996 · OVA"
+  ],
+  "answers": [
+   [
+    "Mazinger Z",
+    4,
+    "",
+    []
+   ],
+   [
+    "Shin Mazinger Shougeki! Z-hen",
+    4,
+    "",
+    []
+   ],
+   [
+    "Great Mazinger",
+    4,
+    "",
+    []
+   ],
+   [
+    "UFO Robo Grendizer",
+    4,
+    "",
+    []
+   ],
+   [
+    "Grendizer U",
+    4,
+    "",
+    []
+   ],
+   [
+    "Getter Robo",
+    4,
+    "",
+    []
+   ],
+   [
+    "Shin Getter Robo",
+    4,
+    "",
+    []
+   ],
+   [
+    "Getter Robo Arc",
+    4,
+    "",
+    []
+   ],
+   [
+    "Mazinkaiser",
+    4,
+    "",
+    []
+   ],
+   [
+    "Steel Jeeg",
+    4,
+    "",
+    []
+   ],
+   [
+    "Combattler V",
+    4,
+    "",
+    []
+   ],
+   [
+    "Brave Raideen",
+    4,
+    "",
+    []
+   ],
+   [
+    "Tetsujin 28-go",
+    4,
+    "",
+    []
+   ],
+   [
+    "Cross Ange: Rondo of Angels and Dragons",
+    4,
+    "",
+    []
+   ],
+   [
+    "Fafner in the Azure",
+    4,
+    "",
+    []
+   ],
+   [
+    "Pacific Rim: The Black",
+    4,
+    "",
+    []
+   ],
+   [
+    "Brain Powerd",
+    4,
+    "",
+    []
+   ],
+   [
+    "Beast King GoLion",
+    4,
+    "",
+    []
+   ],
+   [
+    "Giant Robo",
+    4,
+    "",
+    []
+   ],
+   [
+    "Metal Armor Dragonar",
+    4,
+    "",
+    []
+   ],
+   [
+    "Gundam: Cucuruz Doan's Island",
+    4,
+    "",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name a detective anime",
+  "anime": "Detective",
+  "kami": [
+   "Case File nº221: Kabukicho",
+   "2019 · TV"
+  ],
+  "answers": [
+   [
+    "Sherlock Hound",
+    4,
+    "",
+    []
+   ],
+   [
+    "Spiral: The Bonds of Reasoning",
+    4,
+    "",
+    []
+   ],
+   [
+    "Q.E.D.",
+    4,
+    "",
+    []
+   ],
+   [
+    "Fantastic Detective Labyrinth",
+    4,
+    "",
+    []
+   ],
+   [
+    "Detective Conan: The Bride of Halloween",
+    4,
+    "",
+    []
+   ],
+   [
+    "Detective Conan: The Million-dollar Pentagram",
+    4,
+    "",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name an anime with dragons",
+  "anime": "Dragons",
+  "kami": [
+   "Dragonaut -THE RESONANCE-",
+   "2007 · TV"
+  ],
+  "answers": [
+   [
+    "Dragon Half",
+    4,
+    "",
+    []
+   ],
+   [
+    "Puzzle & Dragons X",
+    4,
+    "",
+    []
+   ],
+   [
+    "Dragon Pilot: Hisone and Masotan",
+    4,
+    "",
+    []
+   ],
+   [
+    "Monster Hunter Stories: Ride On",
+    4,
+    "",
+    []
+   ],
+   [
+    "Dragon Drive",
+    4,
+    "",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name a post-apocalyptic anime",
+  "anime": "Post-Apocalyptic",
+  "kami": [
+   "Blue Gender",
+   "1999 · TV"
+  ],
+  "answers": [
+   [
+    "Violence Jack",
+    4,
+    "",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name a character who wears glasses",
+  "trait": [
+   "wears glasses"
+  ],
+  "kami": [
+   "Yuugo Hachiken",
+   "Silver Spoon"
+  ],
+  "answers": [
+   [
+    "Hiroshi Agasa",
+    4,
+    "Detective Conan",
+    []
+   ]
+  ]
+ }
+]

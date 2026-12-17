@@ -1,0 +1,699 @@
+{
+ "date": "2026-12-17",
+ "items": [
+  {
+   "q": "Name a mecha anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Full Metal Panic? Fumoffu",
+   "evidence": "known canon",
+   "note": "Full Metal Panic! spin-off; Sousuke's mecha franchise",
+   "tag": "G:Mecha",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a mecha anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Mazinger Z",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_mecha_anime",
+   "note": "classic super robot series",
+   "tag": "G:Mecha",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a mecha anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Shin Mazinger Shougeki! Z-hen",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_mecha_anime",
+   "note": "classic super robot series",
+   "tag": "G:Mecha",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a mecha anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Great Mazinger",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_mecha_anime",
+   "note": "classic super robot series",
+   "tag": "G:Mecha",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a mecha anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "UFO Robo Grendizer",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_mecha_anime",
+   "note": "classic super robot series",
+   "tag": "G:Mecha",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a mecha anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Grendizer U",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_mecha_anime",
+   "note": "classic super robot series",
+   "tag": "G:Mecha",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a mecha anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Getter Robo",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_mecha_anime",
+   "note": "classic super robot series",
+   "tag": "G:Mecha",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a mecha anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Shin Getter Robo",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_mecha_anime",
+   "note": "classic super robot series",
+   "tag": "G:Mecha",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a mecha anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Getter Robo Arc",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_mecha_anime",
+   "note": "classic super robot series",
+   "tag": "G:Mecha",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a mecha anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Mazinkaiser",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_mecha_anime",
+   "note": "classic super robot series",
+   "tag": "G:Mecha",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a mecha anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Steel Jeeg",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_mecha_anime",
+   "note": "classic super robot series",
+   "tag": "G:Mecha",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a mecha anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Combattler V",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_mecha_anime",
+   "note": "classic super robot series",
+   "tag": "G:Mecha",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a mecha anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Brave Raideen",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_mecha_anime",
+   "note": "classic super robot series",
+   "tag": "G:Mecha",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a mecha anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Tetsujin 28-go",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_mecha_anime",
+   "note": "classic super robot series",
+   "tag": "G:Mecha",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a mecha anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Cross Ange: Rondo of Angels and Dragons",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_mecha_anime",
+   "note": "giant robot anime",
+   "tag": "G:Mecha",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a mecha anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Fafner in the Azure",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_mecha_anime",
+   "note": "giant robot anime",
+   "tag": "G:Mecha",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a mecha anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Pacific Rim: The Black",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_mecha_anime",
+   "note": "giant robot anime",
+   "tag": "G:Mecha",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a mecha anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Brain Powerd",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_mecha_anime",
+   "note": "giant robot anime",
+   "tag": "G:Mecha",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a mecha anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Beast King GoLion",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_mecha_anime",
+   "note": "giant robot anime",
+   "tag": "G:Mecha",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a mecha anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Giant Robo",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_mecha_anime",
+   "note": "giant robot anime",
+   "tag": "G:Mecha",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a mecha anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Metal Armor Dragonar",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_mecha_anime",
+   "note": "giant robot anime",
+   "tag": "G:Mecha",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a mecha anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Gundam: Cucuruz Doan's Island",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_mecha_anime",
+   "note": "giant robot anime",
+   "tag": "G:Mecha",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a detective anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Sherlock Hound",
+   "evidence": "https://www.fandomspot.com/detective-anime/",
+   "note": "detective series / Conan films",
+   "tag": "Detective",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a detective anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Spiral: The Bonds of Reasoning",
+   "evidence": "https://www.fandomspot.com/detective-anime/",
+   "note": "detective series / Conan films",
+   "tag": "Detective",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a detective anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Q.E.D.",
+   "evidence": "https://www.fandomspot.com/detective-anime/",
+   "note": "detective series / Conan films",
+   "tag": "Detective",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a detective anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Fantastic Detective Labyrinth",
+   "evidence": "https://www.fandomspot.com/detective-anime/",
+   "note": "detective series / Conan films",
+   "tag": "Detective",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a detective anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Detective Conan: The Bride of Halloween",
+   "evidence": "https://www.fandomspot.com/detective-anime/",
+   "note": "detective series / Conan films",
+   "tag": "Detective",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a detective anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Detective Conan: The Million-dollar Pentagram",
+   "evidence": "https://www.fandomspot.com/detective-anime/",
+   "note": "detective series / Conan films",
+   "tag": "Detective",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with dragons",
+   "kind": "anime",
+   "action": "add",
+   "name": "That Time I Got Reincarnated as a Slime Season 2",
+   "evidence": "known canon",
+   "note": "Veldora the Storm Dragon",
+   "tag": "Dragons",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with dragons",
+   "kind": "anime",
+   "action": "add",
+   "name": "Dragon Ball Z",
+   "evidence": "https://sportskeeda.com/anime/8-amazing-anime-dragons-ranked",
+   "note": "Shenron, the Eternal Dragon",
+   "tag": "Dragons",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with dragons",
+   "kind": "anime",
+   "action": "add",
+   "name": "Dragon Ball Super",
+   "evidence": "https://sportskeeda.com/anime/8-amazing-anime-dragons-ranked",
+   "note": "Shenron, the Eternal Dragon",
+   "tag": "Dragons",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with dragons",
+   "kind": "anime",
+   "action": "add",
+   "name": "Dragon Ball Super: Broly",
+   "evidence": "https://sportskeeda.com/anime/8-amazing-anime-dragons-ranked",
+   "note": "Shenron, the Eternal Dragon",
+   "tag": "Dragons",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with dragons",
+   "kind": "anime",
+   "action": "add",
+   "name": "Dragon Ball DAIMA",
+   "evidence": "https://sportskeeda.com/anime/8-amazing-anime-dragons-ranked",
+   "note": "Shenron, the Eternal Dragon",
+   "tag": "Dragons",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with dragons",
+   "kind": "anime",
+   "action": "add",
+   "name": "Frieren: Beyond Journey’s End",
+   "evidence": "known canon",
+   "note": "Stark and Frieren fight dragons (e.g. the Kraft/Stark village dragon)",
+   "tag": "Dragons",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with dragons",
+   "kind": "anime",
+   "action": "add",
+   "name": "Mushoku Tensei: Jobless Reincarnation",
+   "evidence": "known canon",
+   "note": "Red Dragons; Orsted the Dragon God",
+   "tag": "Dragons",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with dragons",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Rising of the Shield Hero",
+   "evidence": "known canon",
+   "note": "Dragon Zombie arc",
+   "tag": "Dragons",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with dragons",
+   "kind": "anime",
+   "action": "add",
+   "name": "Overlord III",
+   "evidence": "known canon",
+   "note": "Frost dragons (Hejinmal) in the dwarf arc",
+   "tag": "Dragons",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with dragons",
+   "kind": "anime",
+   "action": "add",
+   "name": "InuYasha",
+   "evidence": "https://sportskeeda.com/anime/8-amazing-anime-dragons-ranked",
+   "note": "Ryuukotsusei",
+   "tag": "Dragons",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with dragons",
+   "kind": "anime",
+   "action": "add",
+   "name": "In Another World With My Smartphone",
+   "evidence": "known canon",
+   "note": "Black dragon attack; dragon summons",
+   "tag": "Dragons",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with dragons",
+   "kind": "anime",
+   "action": "add",
+   "name": "Re:ZERO -Starting Life in Another World-",
+   "evidence": "known canon",
+   "note": "Patrasche the earth dragon; Volcanica",
+   "tag": "Dragons",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with dragons",
+   "kind": "anime",
+   "action": "add",
+   "name": "Dragon Half",
+   "evidence": "https://shop.japantruly.com/blogs/anime/best-dragon-anime",
+   "note": "dragon-centered series",
+   "tag": "Dragons",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with dragons",
+   "kind": "anime",
+   "action": "add",
+   "name": "Puzzle & Dragons X",
+   "evidence": "https://shop.japantruly.com/blogs/anime/best-dragon-anime",
+   "note": "dragon-centered series",
+   "tag": "Dragons",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with dragons",
+   "kind": "anime",
+   "action": "add",
+   "name": "Dragon Pilot: Hisone and Masotan",
+   "evidence": "https://shop.japantruly.com/blogs/anime/best-dragon-anime",
+   "note": "dragon-centered series",
+   "tag": "Dragons",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with dragons",
+   "kind": "anime",
+   "action": "add",
+   "name": "Monster Hunter Stories: Ride On",
+   "evidence": "https://shop.japantruly.com/blogs/anime/best-dragon-anime",
+   "note": "dragon-centered series",
+   "tag": "Dragons",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with dragons",
+   "kind": "anime",
+   "action": "add",
+   "name": "Dragon Drive",
+   "evidence": "https://shop.japantruly.com/blogs/anime/best-dragon-anime",
+   "note": "dragon-centered series",
+   "tag": "Dragons",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a post-apocalyptic anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "TRIGUN STAMPEDE",
+   "evidence": "known canon",
+   "note": "Desert planet No Man's Land after the ship crash",
+   "tag": "Post-Apocalyptic",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a post-apocalyptic anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "High School of the Dead",
+   "evidence": "https://sportskeeda.com/anime/10-post-apocalyptic-anime-watch",
+   "note": "zombie apocalypse",
+   "tag": "Post-Apocalyptic",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a post-apocalyptic anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "From the New World",
+   "evidence": "https://twinfinite.net/anime/best-anime-like-heavenly-delusion/",
+   "note": "1000 years after civilization's collapse",
+   "tag": "Post-Apocalyptic",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a post-apocalyptic anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Deadman Wonderland",
+   "evidence": "known canon",
+   "note": "Tokyo ruined by the Great Tokyo Earthquake",
+   "tag": "Post-Apocalyptic",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a post-apocalyptic anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Gurren Lagann",
+   "evidence": "known canon",
+   "note": "Humanity forced underground on a ravaged surface",
+   "tag": "Post-Apocalyptic",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a post-apocalyptic anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Black Bullet",
+   "evidence": "https://sportskeeda.com/anime/10-best-post-apocalyptic-anime-ranked",
+   "note": "Gastrea pandemic",
+   "tag": "Post-Apocalyptic",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a post-apocalyptic anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Kemono Friends",
+   "evidence": "known canon",
+   "note": "Japari Park after humans vanished",
+   "tag": "Post-Apocalyptic",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a post-apocalyptic anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Akudama Drive",
+   "evidence": "known canon",
+   "note": "Kansai after the war",
+   "tag": "Post-Apocalyptic",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a post-apocalyptic anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Violence Jack",
+   "evidence": "https://www.watchmojo.com/articles/top-10-apocalyptic-anime",
+   "note": "post-earthquake wasteland",
+   "tag": "Post-Apocalyptic",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who wears glasses",
+   "kind": "character",
+   "action": "add",
+   "name": "Kensuke Aida",
+   "show": "Neon Genesis Evangelion",
+   "evidence": "known canon",
+   "note": "Shinji's glasses-wearing friend",
+   "trait": "wears glasses",
+   "accepts": [
+    "wears glasses"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who wears glasses",
+   "kind": "character",
+   "action": "add",
+   "name": "Kiyoko Shimizu",
+   "show": "HAIKYU!!",
+   "evidence": "known canon",
+   "note": "Karasuno manager",
+   "trait": "wears glasses",
+   "accepts": [
+    "wears glasses"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who wears glasses",
+   "kind": "character",
+   "action": "add",
+   "name": "Ittetsu Takeda",
+   "show": "HAIKYU!!",
+   "evidence": "known canon",
+   "note": "Karasuno adviser",
+   "trait": "wears glasses",
+   "accepts": [
+    "wears glasses"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who wears glasses",
+   "kind": "character",
+   "action": "add",
+   "name": "Nanao Ise",
+   "show": "Bleach",
+   "evidence": "known canon",
+   "note": "Kyouraku's lieutenant",
+   "trait": "wears glasses",
+   "accepts": [
+    "wears glasses"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who wears glasses",
+   "kind": "character",
+   "action": "add",
+   "name": "Ayame Sarutobi",
+   "show": "Gintama",
+   "evidence": "known canon",
+   "note": "Sa-chan",
+   "trait": "wears glasses",
+   "accepts": [
+    "wears glasses"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who wears glasses",
+   "kind": "character",
+   "action": "add",
+   "name": "Mirai Sasaki",
+   "show": "My Hero Academia Season 3",
+   "evidence": "known canon",
+   "note": "Sir Nighteye",
+   "trait": "wears glasses",
+   "accepts": [
+    "wears glasses"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who wears glasses",
+   "kind": "character",
+   "action": "add",
+   "name": "Anri Sonohara",
+   "show": "Durarara!!",
+   "evidence": "known canon",
+   "note": "",
+   "trait": "wears glasses",
+   "accepts": [
+    "wears glasses"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who wears glasses",
+   "kind": "character",
+   "action": "add",
+   "name": "Shinra Kishitani",
+   "show": "Durarara!!",
+   "evidence": "known canon",
+   "note": "",
+   "trait": "wears glasses",
+   "accepts": [
+    "wears glasses"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who wears glasses",
+   "kind": "character",
+   "action": "add",
+   "name": "Nodoka Manabe",
+   "show": "K-ON!",
+   "evidence": "known canon",
+   "note": "Yui's friend, student council",
+   "trait": "wears glasses",
+   "accepts": [
+    "wears glasses"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who wears glasses",
+   "kind": "character",
+   "action": "add",
+   "name": "Benny",
+   "show": "Black Lagoon",
+   "evidence": "known canon",
+   "note": "Lagoon Company's tech",
+   "trait": "wears glasses",
+   "accepts": [
+    "wears glasses"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who wears glasses",
+   "kind": "character",
+   "action": "add",
+   "name": "Hiroshi Agasa",
+   "show": "Detective Conan",
+   "evidence": "known canon",
+   "note": "Professor Agasa",
+   "trait": "wears glasses",
+   "accepts": [
+    "wears glasses"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  }
+ ]
+}
