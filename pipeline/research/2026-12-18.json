@@ -1,0 +1,2083 @@
+{
+ "date": "2026-12-18",
+ "items": [
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "Hunter x Hunter (2011)",
+   "evidence": "known canon",
+   "note": "Hanzo is a ninja",
+   "tag": "Ninja",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "Hunter x Hunter",
+   "evidence": "known canon",
+   "note": "Hanzo is a ninja",
+   "tag": "Ninja",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "Yu Yu Hakusho: Ghostfiles",
+   "evidence": "known canon",
+   "note": "Team Masho are shinobi",
+   "tag": "Ninja",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "Dragon Ball",
+   "evidence": "known canon",
+   "note": "Ninja Murasaki of the Red Ribbon Army",
+   "tag": "Ninja",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "Rurouni Kenshin",
+   "evidence": "known canon",
+   "note": "Oniwabanshu ninja (Aoshi, Misao)",
+   "tag": "Ninja",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "Rurouni Kenshin (2023)",
+   "evidence": "known canon",
+   "note": "Oniwabanshu ninja (Aoshi, Misao)",
+   "tag": "Ninja",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Elusive Samurai",
+   "evidence": "known canon",
+   "note": "Genba is a ninja; season 2 already tagged",
+   "tag": "Ninja",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "That Time I Got Reincarnated as a Slime",
+   "evidence": "known canon",
+   "note": "Souei and Soka's team are ninja-style spies; later season already tagged",
+   "tag": "Ninja",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "That Time I Got Reincarnated as a Slime Season 2",
+   "evidence": "known canon",
+   "note": "Souei and Soka's team are ninja-style spies; later season already tagged",
+   "tag": "Ninja",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "That Time I Got Reincarnated as a Slime Season 3",
+   "evidence": "known canon",
+   "note": "Souei and Soka's team are ninja-style spies; later season already tagged",
+   "tag": "Ninja",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "Gintama Season 2 Part 2",
+   "evidence": "known canon",
+   "note": "Sarutobi Ayame, Zenzou; earlier seasons already tagged",
+   "tag": "Ninja",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "Gintama Season 4",
+   "evidence": "known canon",
+   "note": "Sarutobi Ayame, Zenzou; earlier seasons already tagged",
+   "tag": "Ninja",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "Gintama.: Silver Soul Arc",
+   "evidence": "known canon",
+   "note": "Sarutobi Ayame, Zenzou; earlier seasons already tagged",
+   "tag": "Ninja",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "Gintama.: Slip Arc",
+   "evidence": "known canon",
+   "note": "Sarutobi Ayame, Zenzou; earlier seasons already tagged",
+   "tag": "Ninja",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "Boruto: Naruto the Movie - The Day Naruto Became Hokage",
+   "evidence": "known canon",
+   "note": "Naruto franchise",
+   "tag": "Ninja",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "Sengoku Basara: Samurai Kings",
+   "evidence": "known canon",
+   "note": "Sarutobi Sasuke and Kasuga are ninja",
+   "tag": "Ninja",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "Sengoku Basara: Samurai Kings 2",
+   "evidence": "known canon",
+   "note": "Sarutobi Sasuke and Kasuga are ninja",
+   "tag": "Ninja",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "Negima!",
+   "evidence": "known canon",
+   "note": "Kaede Nagase is a ninja",
+   "tag": "Ninja",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "Negima!? Magister Negi Magi",
+   "evidence": "known canon",
+   "note": "Kaede Nagase is a ninja",
+   "tag": "Ninja",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "Mushibugyo",
+   "evidence": "known canon",
+   "note": "Hibachi is a kunoichi",
+   "tag": "Ninja",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Dagger of Kamui",
+   "evidence": "https://myanimelist.net/stacks/29809",
+   "note": "classic ninja anime",
+   "sub": "1985 · MOVIE",
+   "aliases": [
+    "Dagger of Kamui",
+    "Kamui no Ken"
+   ],
+   "tag": "Ninja",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "Ninja Gaiden",
+   "evidence": "https://myanimelist.net/stacks/29809",
+   "note": "classic ninja anime",
+   "sub": "1991 · OVA",
+   "aliases": [
+    "Ninja Ryukenden"
+   ],
+   "tag": "Ninja",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Hakkenden",
+   "evidence": "https://myanimelist.net/stacks/29809",
+   "note": "classic ninja anime",
+   "sub": "1990 · OVA",
+   "aliases": [
+    "Hakkenden"
+   ],
+   "tag": "Ninja",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "Karakuri no Kimi",
+   "evidence": "https://myanimelist.net/stacks/29809",
+   "note": "classic ninja anime",
+   "sub": "2000 · OVA",
+   "aliases": [
+    "Puppet Princess"
+   ],
+   "tag": "Ninja",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "Ninja Resurrection",
+   "evidence": "https://myanimelist.net/stacks/29809",
+   "note": "classic ninja anime",
+   "sub": "1997 · OVA",
+   "aliases": [
+    "Makai Tensho"
+   ],
+   "tag": "Ninja",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "Sengoku Kitan Youtouden",
+   "evidence": "https://myanimelist.net/stacks/29809",
+   "note": "classic ninja anime",
+   "sub": "1987 · OVA",
+   "aliases": [
+    "Wrath of the Ninja",
+    "Youtouden"
+   ],
+   "tag": "Ninja",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "Ninja Hattori-kun",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_ninja_television_programs",
+   "note": "listed ninja anime",
+   "sub": "1981 · TV",
+   "aliases": [
+    "Ninja Hattori",
+    "Hattori-kun"
+   ],
+   "tag": "Ninja",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "Nintama Rantarou",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_ninja_television_programs",
+   "note": "listed ninja anime",
+   "sub": "1993 · TV",
+   "aliases": [
+    "Nintama Rantaro"
+   ],
+   "tag": "Ninja",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "Science Ninja Team Gatchaman",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_ninja_television_programs",
+   "note": "listed ninja anime",
+   "sub": "1972 · TV",
+   "aliases": [
+    "Gatchaman",
+    "Battle of the Planets"
+   ],
+   "tag": "Ninja",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "Samurai Pizza Cats",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_ninja_television_programs",
+   "note": "listed ninja anime",
+   "sub": "1990 · TV",
+   "aliases": [
+    "Legendary Ninja Cats",
+    "Kyatto Ninden Teyandee"
+   ],
+   "tag": "Ninja",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "Ninja Robots",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_ninja_television_programs",
+   "note": "listed ninja anime",
+   "sub": "1985 · TV",
+   "aliases": [
+    "Ninja Senshi Tobikage",
+    "Tobikage"
+   ],
+   "tag": "Ninja",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "Sasuke",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_ninja_television_programs",
+   "note": "listed ninja anime",
+   "sub": "1968 · TV",
+   "tag": "Ninja",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Legend of Kamui",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_ninja_television_programs",
+   "note": "listed ninja anime",
+   "sub": "1969 · TV",
+   "aliases": [
+    "Ninpu Kamui Gaiden"
+   ],
+   "tag": "Ninja",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "Raven Tengu Kabuto",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_ninja_television_programs",
+   "note": "listed ninja anime",
+   "sub": "1990 · TV",
+   "aliases": [
+    "Karasu Tengu Kabuto"
+   ],
+   "tag": "Ninja",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "Igano Kabamaru",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_ninja_television_programs",
+   "note": "listed ninja anime",
+   "sub": "1983 · TV",
+   "aliases": [
+    "Iga no Kabamaru"
+   ],
+   "tag": "Ninja",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "Legend of the Mystical Ninja",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_ninja_television_programs",
+   "note": "listed ninja anime",
+   "sub": "1997 · TV",
+   "aliases": [
+    "Ganbare Goemon"
+   ],
+   "tag": "Ninja",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "Jubei-chan: The Ninja Girl",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_ninja_television_programs",
+   "note": "listed ninja anime",
+   "sub": "1999 · TV",
+   "aliases": [
+    "Jubei-chan"
+   ],
+   "tag": "Ninja",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "Himawari!",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_ninja_television_programs",
+   "note": "listed ninja anime",
+   "sub": "2006 · TV",
+   "aliases": [
+    "Himawari"
+   ],
+   "tag": "Ninja",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "Ninja Collection",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_ninja_television_programs",
+   "note": "listed ninja anime",
+   "sub": "2020 · TV",
+   "tag": "Ninja",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with ninjas",
+   "kind": "anime",
+   "action": "add",
+   "name": "Guardian Ninja Mamoru",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_ninja_television_programs",
+   "note": "listed ninja anime",
+   "sub": "2006 · TV",
+   "aliases": [
+    "Kage Kara Mamoru",
+    "Mamoru-kun"
+   ],
+   "tag": "Ninja",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with zombies",
+   "kind": "anime",
+   "action": "add",
+   "name": "ONE PIECE",
+   "evidence": "known canon",
+   "note": "Thriller Bark arc",
+   "tag": "Zombie",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with zombies",
+   "kind": "anime",
+   "action": "add",
+   "name": "JoJo's Bizarre Adventure (TV)",
+   "evidence": "known canon",
+   "note": "Phantom Blood: Dio's zombies",
+   "tag": "Zombie",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with zombies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Soul Eater",
+   "evidence": "known canon",
+   "note": "Sid Barrett is a zombie",
+   "tag": "Zombie",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with zombies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Chainsaw Man",
+   "evidence": "known canon",
+   "note": "Zombie Devil, episode 1",
+   "tag": "Zombie",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with zombies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Samurai Champloo",
+   "evidence": "known canon",
+   "note": "Episode 22, Cosmic Collisions",
+   "tag": "Zombie",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with zombies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Space Dandy",
+   "evidence": "known canon",
+   "note": "Episode 4 zombie outbreak",
+   "tag": "Zombie",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with zombies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Dorohedoro",
+   "evidence": "known canon",
+   "note": "Living Dead Day episode",
+   "tag": "Zombie",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with zombies",
+   "kind": "anime",
+   "action": "add",
+   "name": "KONOSUBA -God's blessing on this wonderful world!",
+   "evidence": "known canon",
+   "note": "Zombie Maker quest",
+   "tag": "Zombie",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with zombies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Overlord II",
+   "evidence": "known canon",
+   "note": "undead armies; season 1 already tagged",
+   "tag": "Zombie",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with zombies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Overlord III",
+   "evidence": "known canon",
+   "note": "undead armies; season 1 already tagged",
+   "tag": "Zombie",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with zombies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Overlord IV",
+   "evidence": "known canon",
+   "note": "undead armies; season 1 already tagged",
+   "tag": "Zombie",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with zombies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Hellsing",
+   "evidence": "https://www.fandomspot.com/best-zombie-anime/",
+   "note": "in zombie anime list",
+   "tag": "Zombie",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with zombies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Hellsing Ultimate",
+   "evidence": "https://www.fandomspot.com/best-zombie-anime/",
+   "note": "in zombie anime list",
+   "tag": "Zombie",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with zombies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Black Butler: Book of the Atlantic",
+   "evidence": "https://www.fandomspot.com/best-zombie-anime/",
+   "note": "in zombie anime list",
+   "tag": "Zombie",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with zombies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Corpse Princess: Aka",
+   "evidence": "https://www.fandomspot.com/best-zombie-anime/",
+   "note": "in zombie anime list",
+   "tag": "Zombie",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with zombies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Corpse Princess: Kuro",
+   "evidence": "https://www.fandomspot.com/best-zombie-anime/",
+   "note": "in zombie anime list",
+   "tag": "Zombie",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with zombies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Gungrave",
+   "evidence": "https://www.fandomspot.com/best-zombie-anime/",
+   "note": "in zombie anime list",
+   "tag": "Zombie",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with zombies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Tokko",
+   "evidence": "https://www.fandomspot.com/best-zombie-anime/",
+   "note": "in zombie anime list",
+   "tag": "Zombie",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with zombies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Blood Lad",
+   "evidence": "https://myanimelist.net/stacks/47468",
+   "note": "in zombie anime stack",
+   "tag": "Zombie",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with zombies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Train to the End of the World",
+   "evidence": "https://myanimelist.net/stacks/47468",
+   "note": "in zombie anime stack",
+   "tag": "Zombie",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with zombies",
+   "kind": "anime",
+   "action": "add",
+   "name": "First Squad: The Moment of Truth",
+   "evidence": "https://myanimelist.net/stacks/47468",
+   "note": "in zombie anime stack",
+   "tag": "Zombie",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with zombies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Hitori no Shita - The Outcast 2",
+   "evidence": "https://www.fandomspot.com/best-zombie-anime/",
+   "note": "sequel of a tagged zombie title",
+   "tag": "Zombie",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with zombies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Yi Ren Zhi Xia 3",
+   "evidence": "https://www.fandomspot.com/best-zombie-anime/",
+   "note": "sequel of a tagged zombie title",
+   "tag": "Zombie",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with zombies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Undead Unluck: Winter Arc",
+   "evidence": "known canon",
+   "note": "sequel of a tagged zombie title",
+   "tag": "Zombie",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with zombies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Gyo: Tokyo Fish Attack",
+   "evidence": "https://www.fandomspot.com/best-zombie-anime/",
+   "note": "undead fish",
+   "sub": "2012 · OVA",
+   "aliases": [
+    "Gyo"
+   ],
+   "tag": "Zombie",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with zombies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Seoul Station",
+   "evidence": "https://www.fandomspot.com/best-zombie-anime/",
+   "note": "Train to Busan prequel",
+   "sub": "2016 · MOVIE",
+   "aliases": [
+    "Seoul-yeok"
+   ],
+   "tag": "Zombie",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with zombies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Shi Xiong",
+   "evidence": "https://www.fandomspot.com/best-zombie-anime/",
+   "note": "zombie apocalypse series",
+   "sub": "2013 · ONA",
+   "aliases": [
+    "Corpse Brother"
+   ],
+   "tag": "Zombie",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with zombies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Resident Evil: Damnation",
+   "evidence": "known canon",
+   "note": "CG zombie franchise; Degeneration already accepted",
+   "sub": "2012 · MOVIE",
+   "aliases": [
+    "Biohazard: Damnation"
+   ],
+   "tag": "Zombie",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with zombies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Resident Evil: Vendetta",
+   "evidence": "known canon",
+   "note": "CG zombie franchise; Degeneration already accepted",
+   "sub": "2017 · MOVIE",
+   "aliases": [
+    "Biohazard: Vendetta"
+   ],
+   "tag": "Zombie",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with zombies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Resident Evil: Infinite Darkness",
+   "evidence": "known canon",
+   "note": "CG zombie franchise; Degeneration already accepted",
+   "sub": "2021 · Netflix",
+   "aliases": [
+    "Biohazard: Infinite Darkness"
+   ],
+   "tag": "Zombie",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with zombies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Resident Evil: Death Island",
+   "evidence": "known canon",
+   "note": "CG zombie franchise; Degeneration already accepted",
+   "sub": "2023 · MOVIE",
+   "aliases": [
+    "Biohazard: Death Island"
+   ],
+   "tag": "Zombie",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a music anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "OSHI NO KO",
+   "evidence": "known canon",
+   "note": "B-Komachi idol performances are central",
+   "tag": "G:Music",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a music anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "OSHI NO KO Season 2",
+   "evidence": "known canon",
+   "note": "B-Komachi idol performances are central",
+   "tag": "G:Music",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a music anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "OSHI NO KO Season 3",
+   "evidence": "known canon",
+   "note": "B-Komachi idol performances are central",
+   "tag": "G:Music",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a music anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Kageki Shojo!!",
+   "evidence": "known canon",
+   "note": "musical theatre school",
+   "tag": "G:Music",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a music anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Macross Zero",
+   "evidence": "known canon",
+   "note": "part of the music-driven Macross franchise",
+   "tag": "G:Music",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a music anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Argonavis from BanG Dream!",
+   "evidence": "https://myanimelist.net/stacks/58200",
+   "note": "in music anime stack",
+   "sub": "2020 · TV",
+   "aliases": [
+    "Argonavis"
+   ],
+   "tag": "G:Music",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a music anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Kaikan Phrase",
+   "evidence": "https://myanimelist.net/stacks/58200",
+   "note": "in music anime stack",
+   "sub": "1999 · TV",
+   "aliases": [
+    "Sensual Phrase"
+   ],
+   "tag": "G:Music",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a music anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Aishite Knight",
+   "evidence": "https://myanimelist.net/stacks/58200",
+   "note": "in music anime stack",
+   "sub": "1983 · TV",
+   "aliases": [
+    "Love Me, My Knight"
+   ],
+   "tag": "G:Music",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a music anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "TO-Y",
+   "evidence": "https://myanimelist.net/stacks/58200",
+   "note": "in music anime stack",
+   "sub": "1987 · OVA",
+   "tag": "G:Music",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a music anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Tonkatsu DJ Agetarou",
+   "evidence": "https://myanimelist.net/stacks/58200",
+   "note": "in music anime stack",
+   "sub": "2016 · TV",
+   "aliases": [
+    "Tonkatsu DJ"
+   ],
+   "tag": "G:Music",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a music anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Nitaboh",
+   "evidence": "https://myanimelist.net/stacks/58200",
+   "note": "in music anime stack",
+   "sub": "2004 · MOVIE",
+   "aliases": [
+    "Nitaboh, the Shamisen Master"
+   ],
+   "tag": "G:Music",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a music anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Aki no Kanade",
+   "evidence": "https://myanimelist.net/stacks/58200",
+   "note": "in music anime stack",
+   "sub": "2015 · MOVIE",
+   "tag": "G:Music",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a music anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "La Corda d'Oro: Blue Sky",
+   "evidence": "https://myanimelist.net/stacks/58200",
+   "note": "in music anime stack",
+   "sub": "2014 · TV",
+   "aliases": [
+    "Kiniro no Corda: Blue Sky"
+   ],
+   "tag": "G:Music",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a music anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Gauche the Cellist",
+   "evidence": "https://myanimelist.net/stacks/58200",
+   "note": "in music anime stack",
+   "sub": "1982 · MOVIE",
+   "aliases": [
+    "Cello Hiki no Gauche"
+   ],
+   "tag": "G:Music",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a music anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Kawagoe Boys Sing",
+   "evidence": "https://myanimelist.net/stacks/58200",
+   "note": "in music anime stack",
+   "sub": "2023 · TV",
+   "tag": "G:Music",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a music anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "THE IDOLM@STER MILLION LIVE!",
+   "evidence": "known canon",
+   "note": "music franchise",
+   "sub": "2023 · TV",
+   "aliases": [
+    "Idolmaster Million Live",
+    "Million Live"
+   ],
+   "tag": "G:Music",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a music anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "THE IDOLM@STER SHINY COLORS",
+   "evidence": "known canon",
+   "note": "music franchise",
+   "sub": "2024 · TV",
+   "aliases": [
+    "Idolmaster Shiny Colors",
+    "Shiny Colors"
+   ],
+   "tag": "G:Music",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a music anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Show By Rock!! Mashumairesh!!",
+   "evidence": "known canon",
+   "note": "music franchise",
+   "sub": "2020 · TV",
+   "aliases": [
+    "Mashumairesh"
+   ],
+   "tag": "G:Music",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a music anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Samurai Jam -Bakumatsu Rock-",
+   "evidence": "known canon",
+   "note": "music franchise",
+   "sub": "2014 · TV",
+   "aliases": [
+    "Bakumatsu Rock"
+   ],
+   "tag": "G:Music",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who wears a scarf",
+   "kind": "character",
+   "action": "add",
+   "name": "Onsoku no Sonic",
+   "show": "One-Punch Man",
+   "evidence": "https://otakusnotes.com/anime-characters-with-scarf/",
+   "note": "scarf is part of the usual outfit",
+   "trait": "wears a scarf",
+   "accepts": [
+    "wears a scarf"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a scarf",
+   "kind": "character",
+   "action": "add",
+   "name": "Youko Littner",
+   "show": "Gurren Lagann",
+   "evidence": "https://otakusnotes.com/anime-characters-with-scarf/",
+   "note": "scarf is part of the usual outfit",
+   "trait": "wears a scarf",
+   "accepts": [
+    "wears a scarf"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a scarf",
+   "kind": "character",
+   "action": "add",
+   "name": "Chizome Akaguro",
+   "show": "My Hero Academia Season 2",
+   "evidence": "https://otakusnotes.com/anime-characters-with-scarf/",
+   "note": "scarf is part of the usual outfit",
+   "trait": "wears a scarf",
+   "accepts": [
+    "wears a scarf"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a scarf",
+   "kind": "character",
+   "action": "add",
+   "name": "Killer Bee",
+   "show": "Naruto: Shippuden",
+   "evidence": "https://otakusnotes.com/anime-characters-with-scarf/",
+   "note": "scarf is part of the usual outfit",
+   "trait": "wears a scarf",
+   "accepts": [
+    "wears a scarf"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a scarf",
+   "kind": "character",
+   "action": "add",
+   "name": "Kayo Hinazuki",
+   "show": "ERASED",
+   "evidence": "https://otakusnotes.com/anime-characters-with-scarf/",
+   "note": "scarf is part of the usual outfit",
+   "trait": "wears a scarf",
+   "accepts": [
+    "wears a scarf"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a scarf",
+   "kind": "character",
+   "action": "add",
+   "name": "Shino Asada",
+   "show": "Sword Art Online II",
+   "evidence": "https://www.ranker.com/list/best-anime-characters-who-wear-a-scarf/ranker-anime?page=2",
+   "note": "scarf is part of the usual outfit",
+   "trait": "wears a scarf",
+   "accepts": [
+    "wears a scarf"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a scarf",
+   "kind": "character",
+   "action": "add",
+   "name": "KAITO",
+   "show": "COLORFUL STAGE! The Movie: A Miku Who Can't Sing",
+   "evidence": "https://www.ranker.com/list/best-anime-characters-who-wear-a-scarf/ranker-anime?page=2",
+   "note": "scarf is part of the usual outfit",
+   "trait": "wears a scarf",
+   "accepts": [
+    "wears a scarf"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a scarf",
+   "kind": "character",
+   "action": "add",
+   "name": "Hikari",
+   "show": "Pokémon the Series: Diamond and Pearl",
+   "evidence": "https://www.ranker.com/list/best-anime-characters-who-wear-a-scarf/ranker-anime?page=2",
+   "note": "scarf is part of the usual outfit",
+   "trait": "wears a scarf",
+   "accepts": [
+    "wears a scarf"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a scarf",
+   "kind": "character",
+   "action": "add",
+   "name": "Kino",
+   "show": "Kino's Journey",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/ScarfOfAssKicking",
+   "note": "scarf is part of the usual outfit",
+   "trait": "wears a scarf",
+   "accepts": [
+    "wears a scarf"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a scarf",
+   "kind": "character",
+   "action": "add",
+   "name": "Kai Hiwatari",
+   "show": "Beyblade",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/ScarfOfAssKicking",
+   "note": "scarf is part of the usual outfit",
+   "trait": "wears a scarf",
+   "accepts": [
+    "wears a scarf"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a scarf",
+   "kind": "character",
+   "action": "add",
+   "name": "Caesar Zeppeli",
+   "show": "JoJo's Bizarre Adventure (TV)",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/ScarfOfAssKicking",
+   "note": "scarf is part of the usual outfit",
+   "trait": "wears a scarf",
+   "accepts": [
+    "wears a scarf"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a scarf",
+   "kind": "character",
+   "action": "add",
+   "name": "Joseph Joestar",
+   "show": "JoJo's Bizarre Adventure (TV)",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/ScarfOfAssKicking",
+   "note": "scarf is part of the usual outfit",
+   "trait": "wears a scarf",
+   "accepts": [
+    "wears a scarf"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a scarf",
+   "kind": "character",
+   "action": "add",
+   "name": "Russia",
+   "show": "Hetalia Axis Powers",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/ScarfOfAssKicking",
+   "note": "scarf is part of the usual outfit",
+   "trait": "wears a scarf",
+   "accepts": [
+    "wears a scarf"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a scarf",
+   "kind": "character",
+   "action": "add",
+   "name": "Satone Shichimiya",
+   "show": "Love, Chunibyo & Other Delusions",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/ScarfOfAssKicking",
+   "note": "scarf is part of the usual outfit",
+   "trait": "wears a scarf",
+   "accepts": [
+    "wears a scarf"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a scarf",
+   "kind": "character",
+   "action": "add",
+   "name": "Hibiki Tachibana",
+   "show": "Symphogear",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/ScarfOfAssKicking",
+   "note": "scarf is part of the usual outfit",
+   "trait": "wears a scarf",
+   "accepts": [
+    "wears a scarf"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a scarf",
+   "kind": "character",
+   "action": "add",
+   "name": "Rangiku Matsumoto",
+   "show": "Bleach",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/ScarfOfAssKicking",
+   "note": "scarf is part of the usual outfit",
+   "trait": "wears a scarf",
+   "accepts": [
+    "wears a scarf"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a scarf",
+   "kind": "character",
+   "action": "add",
+   "name": "Yogi",
+   "show": "Karneval (TV)",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/ScarfOfAssKicking",
+   "note": "scarf is part of the usual outfit",
+   "trait": "wears a scarf",
+   "accepts": [
+    "wears a scarf"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a scarf",
+   "kind": "character",
+   "action": "add",
+   "name": "Ryouma Nagare",
+   "show": "Getter Robo: Armageddon",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/ScarfOfAssKicking",
+   "note": "scarf is part of the usual outfit",
+   "trait": "wears a scarf",
+   "accepts": [
+    "wears a scarf"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a scarf",
+   "kind": "character",
+   "action": "add",
+   "name": "Haruko Haruhara",
+   "show": "FLCL",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/ScarfOfAssKicking",
+   "note": "scarf is part of the usual outfit",
+   "trait": "wears a scarf",
+   "accepts": [
+    "wears a scarf"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a scarf",
+   "kind": "character",
+   "action": "add",
+   "name": "Bai Ji-Shin Chang",
+   "show": "Black Lagoon",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/ScarfOfAssKicking",
+   "note": "scarf is part of the usual outfit",
+   "trait": "wears a scarf",
+   "accepts": [
+    "wears a scarf"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a scarf",
+   "kind": "character",
+   "action": "add",
+   "name": "Saichi Sugimoto",
+   "show": "Golden Kamuy",
+   "evidence": "https://goldenkamuy.fandom.com/wiki/Saichi_Sugimoto",
+   "note": "always wears his scarf with the army cap",
+   "trait": "wears a scarf",
+   "accepts": [
+    "wears a scarf"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a scarf",
+   "kind": "character",
+   "action": "add",
+   "name": "Mashiro Kuna",
+   "show": "Bleach",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/ScarfOfAssKicking",
+   "note": "wears a scarf",
+   "aliases": [
+    "Mashiro"
+   ],
+   "trait": "wears a scarf",
+   "accepts": [
+    "wears a scarf"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who wears a scarf",
+   "kind": "character",
+   "action": "add",
+   "name": "Straizo",
+   "show": "JoJo's Bizarre Adventure",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/ScarfOfAssKicking",
+   "note": "wears a scarf",
+   "aliases": [
+    "Straits"
+   ],
+   "trait": "wears a scarf",
+   "accepts": [
+    "wears a scarf"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who wears a scarf",
+   "kind": "character",
+   "action": "add",
+   "name": "Kazuki Muto",
+   "show": "Buso Renkin",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/ScarfOfAssKicking",
+   "note": "wears a scarf",
+   "aliases": [
+    "Kazuki Mutou"
+   ],
+   "trait": "wears a scarf",
+   "accepts": [
+    "wears a scarf"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who wears a scarf",
+   "kind": "character",
+   "action": "add",
+   "name": "Joe Shimamura",
+   "show": "Cyborg 009",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/ScarfOfAssKicking",
+   "note": "wears a scarf",
+   "aliases": [
+    "009",
+    "Cyborg 009"
+   ],
+   "trait": "wears a scarf",
+   "accepts": [
+    "wears a scarf"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who wears a scarf",
+   "kind": "character",
+   "action": "add",
+   "name": "Reiji Akaba",
+   "show": "Yu-Gi-Oh! ARC-V",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/ScarfOfAssKicking",
+   "note": "wears a scarf",
+   "aliases": [
+    "Declan Akaba"
+   ],
+   "trait": "wears a scarf",
+   "accepts": [
+    "wears a scarf"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who wears a scarf",
+   "kind": "character",
+   "action": "add",
+   "name": "Shun Kurosaki",
+   "show": "Yu-Gi-Oh! ARC-V",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/ScarfOfAssKicking",
+   "note": "wears a scarf",
+   "aliases": [
+    "Shay Obsidian"
+   ],
+   "trait": "wears a scarf",
+   "accepts": [
+    "wears a scarf"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who wears a scarf",
+   "kind": "character",
+   "action": "add",
+   "name": "Yuu Matsumi",
+   "show": "Saki: Achiga-hen",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/ScarfOfAssKicking",
+   "note": "wears a scarf",
+   "aliases": [
+    "Yu Matsumi"
+   ],
+   "trait": "wears a scarf",
+   "accepts": [
+    "wears a scarf"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who wears a scarf",
+   "kind": "character",
+   "action": "add",
+   "name": "Tetsuya Tsurugi",
+   "show": "Great Mazinger",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/ScarfOfAssKicking",
+   "note": "wears a scarf",
+   "trait": "wears a scarf",
+   "accepts": [
+    "wears a scarf"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Gokuu Son",
+   "show": "Dragon Ball Z",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/Teleportation",
+   "note": "Instant Transmission",
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Goku Black",
+   "show": "Dragon Ball Super",
+   "evidence": "known canon",
+   "note": "Instant Transmission",
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Cell",
+   "show": "Dragon Ball Z",
+   "evidence": "known canon",
+   "note": "Instant Transmission after returning perfect",
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Majin Boo",
+   "show": "Dragon Ball Z",
+   "evidence": "known canon",
+   "note": "copies Instant Transmission / Kai Kai",
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Zamasu",
+   "show": "Dragon Ball Super",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/Teleportation",
+   "note": "Kai Kai",
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Finral Roulacase",
+   "show": "Black Clover",
+   "evidence": "known canon",
+   "note": "spatial magic portals",
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Merlin",
+   "show": "The Seven Deadly Sins",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/Teleportation",
+   "note": "teleport magic",
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Tobirama Senju",
+   "show": "Naruto",
+   "evidence": "known canon",
+   "note": "created Flying Raijin",
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Sasuke Uchiha",
+   "show": "Naruto",
+   "evidence": "known canon",
+   "note": "Amenotejikara",
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Obito Uchiha",
+   "show": "Naruto: Shippuden",
+   "evidence": "known canon",
+   "note": "Kamui",
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Tobi",
+   "show": "Naruto: Shippuden",
+   "evidence": "known canon",
+   "note": "Kamui",
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Rimuru Tempest",
+   "show": "That Time I Got Reincarnated as a Slime",
+   "evidence": "known canon",
+   "note": "Spatial Movement",
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Diablo",
+   "show": "That Time I Got Reincarnated as a Slime",
+   "evidence": "known canon",
+   "note": "Spatial Movement",
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Momonga",
+   "show": "Overlord",
+   "evidence": "known canon",
+   "note": "Greater Teleportation / Gate",
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Shalltear Bloodfallen",
+   "show": "Overlord",
+   "evidence": "known canon",
+   "note": "Gate",
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Law Trafalgar",
+   "show": "ONE PIECE",
+   "evidence": "known canon",
+   "note": "Shambles",
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Knov",
+   "show": "Hunter x Hunter (2011)",
+   "evidence": "known canon",
+   "note": "Hide and Seek portals",
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Anos Voldigoad",
+   "show": "The Misfit of Demon King Academy: History’s Strongest Demon King Reincarnates and Goes to School with His Descendants",
+   "evidence": "known canon",
+   "note": "Gatom",
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Naofumi Iwatani",
+   "show": "The Rising of the Shield Hero",
+   "evidence": "known canon",
+   "note": "Portal Shield",
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Yue",
+   "show": "Arifureta: From Commonplace to World's Strongest",
+   "evidence": "known canon",
+   "note": "gate magic",
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Medea",
+   "show": "Fate/stay night: Unlimited Blade Works",
+   "evidence": "known canon",
+   "note": "teleport magecraft",
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Doraemon",
+   "show": "Doraemon",
+   "evidence": "known canon",
+   "note": "Anywhere Door",
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Mewtwo",
+   "show": "Pokémon: The First Movie",
+   "evidence": "known canon",
+   "note": "teleports",
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Usagi Tsukino",
+   "show": "Sailor Moon",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/Teleportation",
+   "note": "Sailor Teleport",
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Ami Mizuno",
+   "show": "Sailor Moon",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/Teleportation",
+   "note": "Sailor Teleport",
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Rei Hino",
+   "show": "Sailor Moon",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/Teleportation",
+   "note": "Sailor Teleport",
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Makoto Kino",
+   "show": "Sailor Moon",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/Teleportation",
+   "note": "Sailor Teleport",
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Minako Aino",
+   "show": "Sailor Moon",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/Teleportation",
+   "note": "Sailor Teleport",
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Kibito",
+   "show": "Dragon Ball Z",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/Teleportation",
+   "note": "Kai Kai",
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Supreme Kai",
+   "show": "Dragon Ball Z",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/Teleportation",
+   "note": "Kai Kai",
+   "aliases": [
+    "Shin",
+    "Kaioshin"
+   ],
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Van Augur",
+   "show": "ONE PIECE",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/Teleportation",
+   "note": "Warp-Warp Fruit",
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Doranbalt",
+   "show": "Fairy Tail",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/Teleportation",
+   "note": "Direct Line",
+   "aliases": [
+    "Mest Gryder",
+    "Mest"
+   ],
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Ryou Shimazaki",
+   "show": "Mob Psycho 100",
+   "evidence": "https://myanimelist.net/character/172141/Ryou_Shimazaki",
+   "note": "Claw's teleporter",
+   "aliases": [
+    "Ryo Shimazaki",
+    "Shimazaki"
+   ],
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Awaki Musujime",
+   "show": "A Certain Magical Index",
+   "evidence": "https://myanimelist.net/character/36988",
+   "note": "Move Point",
+   "aliases": [
+    "Awaki"
+   ],
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Aoi Nogami",
+   "show": "Psychic Squad",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/Teleportation",
+   "note": "teleporter",
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Kaori Takanashi",
+   "show": "Talentless Nana",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/Main/Teleportation",
+   "note": "teleporter",
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Goreinu",
+   "show": "Hunter x Hunter (2011)",
+   "evidence": "known canon",
+   "note": "swaps places with his gorillas",
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Nakime",
+   "show": "Demon Slayer: Kimetsu no Yaiba",
+   "evidence": "known canon",
+   "note": "moves people through the Infinity Castle",
+   "aliases": [
+    "Biwa Demon"
+   ],
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "add",
+   "name": "Abra",
+   "show": "Pokémon",
+   "evidence": "known canon",
+   "note": "knows Teleport",
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "remove",
+   "name": "Sawako Kuronuma",
+   "show": "Kimi ni Todoke: From Me to You",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_Kimi_ni_Todoke_characters",
+   "note": "only rumoured: people think she teleports because she is fast",
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character who can teleport",
+   "kind": "character",
+   "action": "remove",
+   "name": "Jack Hammer",
+   "show": "BAKI",
+   "evidence": "https://myanimelist.net/character/16875",
+   "note": "a pit fighter with no such power",
+   "trait": "teleportation",
+   "accepts": [
+    "teleportation"
+   ],
+   "result": "will remove"
+  }
+ ]
+}

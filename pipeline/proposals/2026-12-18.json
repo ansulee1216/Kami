@@ -1,0 +1,509 @@
+[
+ {
+  "q": "Name an anime with ninjas",
+  "anime": "Ninja",
+  "kami": [
+   "Flame of Recca",
+   "1997 · TV"
+  ],
+  "answers": [
+   [
+    "The Dagger of Kamui",
+    4,
+    "1985 · MOVIE",
+    [
+     "Dagger of Kamui",
+     "Kamui no Ken"
+    ]
+   ],
+   [
+    "Ninja Gaiden",
+    4,
+    "1991 · OVA",
+    [
+     "Ninja Ryukenden"
+    ]
+   ],
+   [
+    "The Hakkenden",
+    4,
+    "1990 · OVA",
+    [
+     "Hakkenden"
+    ]
+   ],
+   [
+    "Karakuri no Kimi",
+    4,
+    "2000 · OVA",
+    [
+     "Puppet Princess"
+    ]
+   ],
+   [
+    "Ninja Resurrection",
+    4,
+    "1997 · OVA",
+    [
+     "Makai Tensho"
+    ]
+   ],
+   [
+    "Sengoku Kitan Youtouden",
+    4,
+    "1987 · OVA",
+    [
+     "Wrath of the Ninja",
+     "Youtouden"
+    ]
+   ],
+   [
+    "Ninja Hattori-kun",
+    4,
+    "1981 · TV",
+    [
+     "Ninja Hattori",
+     "Hattori-kun"
+    ]
+   ],
+   [
+    "Nintama Rantarou",
+    4,
+    "1993 · TV",
+    [
+     "Nintama Rantaro"
+    ]
+   ],
+   [
+    "Science Ninja Team Gatchaman",
+    4,
+    "1972 · TV",
+    [
+     "Gatchaman",
+     "Battle of the Planets"
+    ]
+   ],
+   [
+    "Samurai Pizza Cats",
+    4,
+    "1990 · TV",
+    [
+     "Legendary Ninja Cats",
+     "Kyatto Ninden Teyandee"
+    ]
+   ],
+   [
+    "Ninja Robots",
+    4,
+    "1985 · TV",
+    [
+     "Ninja Senshi Tobikage",
+     "Tobikage"
+    ]
+   ],
+   [
+    "Sasuke",
+    4,
+    "1968 · TV",
+    []
+   ],
+   [
+    "The Legend of Kamui",
+    4,
+    "1969 · TV",
+    [
+     "Ninpu Kamui Gaiden"
+    ]
+   ],
+   [
+    "Raven Tengu Kabuto",
+    4,
+    "1990 · TV",
+    [
+     "Karasu Tengu Kabuto"
+    ]
+   ],
+   [
+    "Igano Kabamaru",
+    4,
+    "1983 · TV",
+    [
+     "Iga no Kabamaru"
+    ]
+   ],
+   [
+    "Legend of the Mystical Ninja",
+    4,
+    "1997 · TV",
+    [
+     "Ganbare Goemon"
+    ]
+   ],
+   [
+    "Jubei-chan: The Ninja Girl",
+    4,
+    "1999 · TV",
+    [
+     "Jubei-chan"
+    ]
+   ],
+   [
+    "Himawari!",
+    4,
+    "2006 · TV",
+    [
+     "Himawari"
+    ]
+   ],
+   [
+    "Ninja Collection",
+    4,
+    "2020 · TV",
+    []
+   ],
+   [
+    "Guardian Ninja Mamoru",
+    4,
+    "2006 · TV",
+    [
+     "Kage Kara Mamoru",
+     "Mamoru-kun"
+    ]
+   ]
+  ]
+ },
+ {
+  "q": "Name a character who wears a scarf",
+  "trait": [
+   "wears a scarf"
+  ],
+  "kami": [
+   "Eri Shiina",
+   "Angel Beats!"
+  ],
+  "answers": [
+   [
+    "Mashiro Kuna",
+    4,
+    "Bleach",
+    [
+     "Mashiro"
+    ]
+   ],
+   [
+    "Straizo",
+    4,
+    "JoJo's Bizarre Adventure",
+    [
+     "Straits"
+    ]
+   ],
+   [
+    "Joe Shimamura",
+    4,
+    "Cyborg 009",
+    [
+     "009",
+     "Cyborg 009"
+    ]
+   ],
+   [
+    "Reiji Akaba",
+    4,
+    "Yu-Gi-Oh! ARC-V",
+    [
+     "Declan Akaba"
+    ]
+   ],
+   [
+    "Shun Kurosaki",
+    4,
+    "Yu-Gi-Oh! ARC-V",
+    [
+     "Shay Obsidian"
+    ]
+   ],
+   [
+    "Yuu Matsumi",
+    4,
+    "Saki: Achiga-hen",
+    [
+     "Yu Matsumi"
+    ]
+   ],
+   [
+    "Tetsuya Tsurugi",
+    4,
+    "Great Mazinger",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name a music anime",
+  "anime": "G:Music",
+  "kami": [
+   "Blue Giant",
+   "2023 · MOVIE"
+  ],
+  "answers": [
+   [
+    "Argonavis from BanG Dream!",
+    4,
+    "2020 · TV",
+    [
+     "Argonavis"
+    ]
+   ],
+   [
+    "Kaikan Phrase",
+    4,
+    "1999 · TV",
+    [
+     "Sensual Phrase"
+    ]
+   ],
+   [
+    "Aishite Knight",
+    4,
+    "1983 · TV",
+    [
+     "Love Me, My Knight"
+    ]
+   ],
+   [
+    "TO-Y",
+    4,
+    "1987 · OVA",
+    []
+   ],
+   [
+    "Tonkatsu DJ Agetarou",
+    4,
+    "2016 · TV",
+    [
+     "Tonkatsu DJ"
+    ]
+   ],
+   [
+    "Nitaboh",
+    4,
+    "2004 · MOVIE",
+    [
+     "Nitaboh, the Shamisen Master"
+    ]
+   ],
+   [
+    "Aki no Kanade",
+    4,
+    "2015 · MOVIE",
+    []
+   ],
+   [
+    "La Corda d'Oro: Blue Sky",
+    4,
+    "2014 · TV",
+    [
+     "Kiniro no Corda: Blue Sky"
+    ]
+   ],
+   [
+    "Gauche the Cellist",
+    4,
+    "1982 · MOVIE",
+    [
+     "Cello Hiki no Gauche"
+    ]
+   ],
+   [
+    "Kawagoe Boys Sing",
+    4,
+    "2023 · TV",
+    []
+   ],
+   [
+    "THE IDOLM@STER MILLION LIVE!",
+    4,
+    "2023 · TV",
+    [
+     "Idolmaster Million Live",
+     "Million Live"
+    ]
+   ],
+   [
+    "THE IDOLM@STER SHINY COLORS",
+    4,
+    "2024 · TV",
+    [
+     "Idolmaster Shiny Colors",
+     "Shiny Colors"
+    ]
+   ],
+   [
+    "Show By Rock!! Mashumairesh!!",
+    4,
+    "2020 · TV",
+    [
+     "Mashumairesh"
+    ]
+   ],
+   [
+    "Samurai Jam -Bakumatsu Rock-",
+    4,
+    "2014 · TV",
+    [
+     "Bakumatsu Rock"
+    ]
+   ]
+  ]
+ },
+ {
+  "q": "Name a character who can teleport",
+  "trait": [
+   "teleportation"
+  ],
+  "kami": [
+   "Ryouko Hakubi",
+   "Tenchi Muyo! Tenchi Universe"
+  ],
+  "answers": [
+   [
+    "Kibito",
+    4,
+    "Dragon Ball Z",
+    []
+   ],
+   [
+    "Supreme Kai",
+    4,
+    "Dragon Ball Z",
+    [
+     "Shin",
+     "Kaioshin"
+    ]
+   ],
+   [
+    "Van Augur",
+    4,
+    "ONE PIECE",
+    []
+   ],
+   [
+    "Doranbalt",
+    4,
+    "Fairy Tail",
+    [
+     "Mest Gryder",
+     "Mest"
+    ]
+   ],
+   [
+    "Ryou Shimazaki",
+    4,
+    "Mob Psycho 100",
+    [
+     "Ryo Shimazaki",
+     "Shimazaki"
+    ]
+   ],
+   [
+    "Awaki Musujime",
+    4,
+    "A Certain Magical Index",
+    [
+     "Awaki"
+    ]
+   ],
+   [
+    "Aoi Nogami",
+    4,
+    "Psychic Squad",
+    []
+   ],
+   [
+    "Kaori Takanashi",
+    4,
+    "Talentless Nana",
+    []
+   ],
+   [
+    "Goreinu",
+    4,
+    "Hunter x Hunter (2011)",
+    []
+   ],
+   [
+    "Nakime",
+    4,
+    "Demon Slayer: Kimetsu no Yaiba",
+    [
+     "Biwa Demon"
+    ]
+   ],
+   [
+    "Abra",
+    4,
+    "Pokémon",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name an anime with zombies",
+  "anime": "Zombie",
+  "kami": [
+   "The Empire of Corpses",
+   "2015 · MOVIE"
+  ],
+  "answers": [
+   [
+    "Seoul Station",
+    4,
+    "2016 · MOVIE",
+    [
+     "Seoul-yeok"
+    ]
+   ],
+   [
+    "Shi Xiong",
+    4,
+    "2013 · ONA",
+    [
+     "Corpse Brother"
+    ]
+   ],
+   [
+    "Resident Evil: Damnation",
+    4,
+    "2012 · MOVIE",
+    [
+     "Biohazard: Damnation"
+    ]
+   ],
+   [
+    "Resident Evil: Vendetta",
+    4,
+    "2017 · MOVIE",
+    [
+     "Biohazard: Vendetta"
+    ]
+   ],
+   [
+    "Resident Evil: Infinite Darkness",
+    4,
+    "2021 · Netflix",
+    [
+     "Biohazard: Infinite Darkness"
+    ]
+   ],
+   [
+    "Resident Evil: Death Island",
+    4,
+    "2023 · MOVIE",
+    [
+     "Biohazard: Death Island"
+    ]
+   ]
+  ]
+ }
+]
