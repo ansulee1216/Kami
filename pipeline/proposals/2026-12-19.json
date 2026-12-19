@@ -1,0 +1,571 @@
+[
+ {
+  "q": "Name an anime with witches",
+  "anime": "Witch",
+  "kami": [
+   "Magical DoReMi",
+   "1999 · TV"
+  ],
+  "answers": [
+   [
+    "Majokko Megu-chan",
+    4,
+    "1974 · TV",
+    [
+     "Little Meg the Witch Girl",
+     "Megu-chan",
+     "Meg the Little Witch"
+    ]
+   ],
+   [
+    "Sally the Witch",
+    4,
+    "1966 · TV",
+    [
+     "Mahoutsukai Sally",
+     "Mahou Tsukai Sally",
+     "Sally the Magician"
+    ]
+   ],
+   [
+    "Majokko Shimai no Yoyo to Nene",
+    4,
+    "2013 · MOVIE",
+    [
+     "Yoyo and Nene",
+     "Magical Sisters Yoyo and Nene"
+    ]
+   ],
+   [
+    "Ultra Maniac",
+    4,
+    "2003 · TV",
+    []
+   ],
+   [
+    "Akazukin Chacha",
+    4,
+    "1994 · TV",
+    [
+     "Red Riding Hood Chacha"
+    ]
+   ],
+   [
+    "Magikano",
+    4,
+    "2006 · TV",
+    []
+   ],
+   [
+    "Yadamon",
+    4,
+    "1992 · TV",
+    []
+   ],
+   [
+    "World Witches Take Off!",
+    4,
+    "2021 · TV",
+    [
+     "World Witches Hasshin Shimasu",
+     "World Witches"
+    ]
+   ],
+   [
+    "The Wonderful Wizard of Oz",
+    4,
+    "1986 · TV",
+    [
+     "Oz no Mahoutsukai",
+     "Wizard of Oz"
+    ]
+   ]
+  ]
+ },
+ {
+  "q": "Name a character who wears sunglasses",
+  "trait": [
+   "wears sunglasses"
+  ],
+  "kami": [
+   "Ban Midou",
+   "GetBackers"
+  ],
+  "answers": [
+   [
+    "Queen the Plague",
+    4,
+    "ONE PIECE",
+    [
+     "Queen"
+    ]
+   ],
+   [
+    "Vergo",
+    4,
+    "ONE PIECE",
+    []
+   ],
+   [
+    "Jango",
+    4,
+    "ONE PIECE",
+    [
+     "Django"
+    ]
+   ],
+   [
+    "Scratchmen Apoo",
+    4,
+    "ONE PIECE",
+    [
+     "Apoo"
+    ]
+   ],
+   [
+    "Mr. 5",
+    4,
+    "ONE PIECE",
+    [
+     "Mister 5"
+    ]
+   ],
+   [
+    "Ebisu-sensei",
+    4,
+    "Naruto",
+    [
+     "Ebisu"
+    ]
+   ],
+   [
+    "Aoba Yamashiro",
+    4,
+    "Naruto: Shippuden",
+    [
+     "Aoba"
+    ]
+   ],
+   [
+    "Shibi Aburame",
+    4,
+    "Naruto",
+    []
+   ],
+   [
+    "Love Aikawa",
+    4,
+    "Bleach",
+    [
+     "Rabu Aikawa"
+    ]
+   ],
+   [
+    "Tetsuzaemon Iba",
+    4,
+    "Bleach",
+    [
+     "Iba"
+    ]
+   ],
+   [
+    "Vodka",
+    4,
+    "Detective Conan",
+    []
+   ],
+   [
+    "Umibouzu",
+    4,
+    "City Hunter",
+    [
+     "Umibozu",
+     "Falcon",
+     "Hayato Ijuuin"
+    ]
+   ],
+   [
+    "Rikio Kamamoto",
+    4,
+    "K",
+    [
+     "Kamamoto"
+    ]
+   ],
+   [
+    "Izumo Kusanagi",
+    4,
+    "K",
+    [
+     "Kusanagi"
+    ]
+   ],
+   [
+    "Tesshin Kataoka",
+    4,
+    "Ace of the Diamond",
+    [
+     "Coach Kataoka",
+     "Kataoka"
+    ]
+   ],
+   [
+    "Kintoki Sakata",
+    4,
+    "Fate/Grand Order",
+    [
+     "Golden",
+     "Sakata Kintoki"
+    ]
+   ],
+   [
+    "Enishi Yukishiro",
+    4,
+    "Rurouni Kenshin",
+    [
+     "Enishi"
+    ]
+   ],
+   [
+    "Major Miles",
+    4,
+    "Fullmetal Alchemist: Brotherhood",
+    [
+     "Miles"
+    ]
+   ],
+   [
+    "Bandit Keith",
+    4,
+    "Yu-Gi-Oh!",
+    [
+     "Keith Howard"
+    ]
+   ],
+   [
+    "Roland Isono",
+    4,
+    "Yu-Gi-Oh!",
+    [
+     "Roland",
+     "Isono"
+    ]
+   ],
+   [
+    "Kagato",
+    4,
+    "Tenchi Muyo! Ryo-Ohki",
+    []
+   ],
+   [
+    "Mitsuo Yamaki",
+    4,
+    "Digimon Tamers",
+    [
+     "Yamaki"
+    ]
+   ],
+   [
+    "Squirtle",
+    4,
+    "Pokémon",
+    [
+     "Zenigame",
+     "Squirtle Squad"
+    ]
+   ],
+   [
+    "Krookodile",
+    4,
+    "Pokémon",
+    [
+     "Sandile",
+     "Krokorok"
+    ]
+   ],
+   [
+    "Blaine",
+    4,
+    "Pokémon",
+    [
+     "Katsura"
+    ]
+   ],
+   [
+    "Android 15",
+    4,
+    "Dragon Ball Z",
+    []
+   ],
+   [
+    "Mizuki Akabayashi",
+    4,
+    "Durarara!!",
+    [
+     "Akabayashi"
+    ]
+   ],
+   [
+    "Rude",
+    4,
+    "Final Fantasy VII: Advent Children",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name an anime set in space",
+  "anime": "Space",
+  "kami": [
+   "Infinite Ryvius",
+   "1999 · TV"
+  ],
+  "answers": [
+   [
+    "Gall Force: Eternal Story",
+    4,
+    "1986 · MOVIE",
+    [
+     "Gall Force"
+    ]
+   ],
+   [
+    "Tytania",
+    4,
+    "2008 · TV",
+    [
+     "Titania"
+    ]
+   ],
+   [
+    "They Were Eleven",
+    4,
+    "1986 · MOVIE",
+    [
+     "They Were 11",
+     "Juuichinin Iru"
+    ]
+   ],
+   [
+    "Lensman",
+    4,
+    "1984 · MOVIE",
+    [
+     "Lensman: Secret of The Lens",
+     "Galactic Patrol Lensman",
+     "SF Shinseiki Lensman"
+    ]
+   ],
+   [
+    "Starship Operators",
+    4,
+    "2005 · TV",
+    []
+   ],
+   [
+    "Moonlight Mile",
+    4,
+    "2007 · TV",
+    []
+   ],
+   [
+    "Stellvia",
+    4,
+    "2003 · TV",
+    [
+     "Uchuu no Stellvia",
+     "Stellvia of the Universe"
+    ]
+   ],
+   [
+    "Glass Fleet",
+    4,
+    "2006 · TV",
+    [
+     "Glass no Kantai"
+    ]
+   ],
+   [
+    "Lost Universe",
+    4,
+    "1998 · TV",
+    []
+   ],
+   [
+    "Sol Bianca",
+    4,
+    "1990 · OVA",
+    [
+     "Sol Bianca: The Legacy"
+    ]
+   ],
+   [
+    "Divergence Eve",
+    4,
+    "2003 · TV",
+    [
+     "Misaki Chronicles"
+    ]
+   ],
+   [
+    "Geneshaft",
+    4,
+    "2001 · TV",
+    []
+   ],
+   [
+    "Queen Emeraldas",
+    4,
+    "1998 · OVA",
+    [
+     "Emeraldas"
+    ]
+   ],
+   [
+    "Space Symphony Maetel",
+    4,
+    "2004 · TV",
+    [
+     "Maetel Legend"
+    ]
+   ],
+   [
+    "Tenchi Muyo! GXP",
+    4,
+    "2002 · TV",
+    [
+     "Tenchi Muyo GXP"
+    ]
+   ],
+   [
+    "Zone of the Enders",
+    4,
+    "2001 · TV",
+    [
+     "Zone of the Enders: Dolores, I",
+     "Z.O.E.",
+     "Zone of the Enders: Idolo"
+    ]
+   ],
+   [
+    "Starship Troopers",
+    4,
+    "1988 · OVA",
+    [
+     "Uchuu no Senshi"
+    ]
+   ],
+   [
+    "Lily C.A.T.",
+    4,
+    "1987 · OVA",
+    [
+     "Lily CAT"
+    ]
+   ],
+   [
+    "Star Ocean EX",
+    4,
+    "2001 · TV",
+    [
+     "Star Ocean"
+    ]
+   ],
+   [
+    "Round Vernian Vifam",
+    4,
+    "1983 · TV",
+    [
+     "Vifam",
+     "Ginga Hyouryuu Vifam"
+    ]
+   ],
+   [
+    "Blue Comet SPT Layzner",
+    4,
+    "1985 · TV",
+    [
+     "Layzner"
+    ]
+   ],
+   [
+    "Voltron",
+    4,
+    "1984 · TV",
+    [
+     "GoLion",
+     "Beast King GoLion",
+     "Voltron: Defender of the Universe"
+    ]
+   ],
+   [
+    "Pilot Candidate",
+    4,
+    "2000 · TV",
+    [
+     "The Candidate for Goddess",
+     "Megami Kouhosei"
+    ]
+   ],
+   [
+    "Captain Future",
+    4,
+    "1978 · TV",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name an anime with assassins",
+  "anime": "Assassins",
+  "kami": [
+   "Madlax",
+   "2004 · TV"
+  ],
+  "answers": [
+   [
+    "Kite",
+    4,
+    "1998 · OVA",
+    [
+     "A Kite"
+    ]
+   ],
+   [
+    "Crying Freeman",
+    4,
+    "1988 · OVA",
+    []
+   ],
+   [
+    "Weiss Kreuz",
+    4,
+    "1998 · TV",
+    [
+     "Weiß Kreuz",
+     "Knight Hunters",
+     "Weiss Kreuz Gluhen"
+    ]
+   ]
+  ]
+ },
+ {
+  "q": "Name an anime where someone loses their memory",
+  "anime": "Amnesia",
+  "kami": [
+   "Battle Angel Alita",
+   "1993 · OVA"
+  ],
+  "answers": [
+   [
+    "Tekkaman Blade",
+    4,
+    "1992 · TV",
+    [
+     "Uchuu no Kishi Tekkaman Blade",
+     "Teknoman"
+    ]
+   ]
+  ]
+ }
+]
