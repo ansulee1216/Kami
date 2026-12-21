@@ -1,0 +1,985 @@
+{
+ "date": "2026-12-21",
+ "items": [
+  {
+   "q": "Name an idol anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Show By Rock!!",
+   "evidence": "known canon",
+   "note": "Band-idol units of Midicity; sequel #s already accepted",
+   "tag": "Idol",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an idol anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Magical Angel Creamy Mami",
+   "evidence": "known canon",
+   "note": "Yu becomes pop idol Creamy Mami",
+   "sub": "1983 · TV",
+   "aliases": [
+    "Creamy Mami",
+    "Mahou no Tenshi Creamy Mami"
+   ],
+   "tag": "Idol",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an idol anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Pretty Rhythm: Aurora Dream",
+   "evidence": "known canon",
+   "note": "Prism Star idol performers",
+   "sub": "2011 · TV",
+   "aliases": [
+    "Pretty Rhythm"
+   ],
+   "tag": "Idol",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an idol anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "King of Prism by PrettyRhythm",
+   "evidence": "known canon",
+   "note": "Male Prism Star idols",
+   "sub": "2016 · MOVIE",
+   "aliases": [
+    "King of Prism",
+    "KING OF PRISM"
+   ],
+   "tag": "Idol",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an idol anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Idol Time PriPara",
+   "evidence": "known canon",
+   "note": "PriPara sequel series about idols",
+   "sub": "2017 · TV",
+   "tag": "Idol",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an idol anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Idol Densetsu Eriko",
+   "evidence": "known canon",
+   "note": "Eriko pursues an idol career",
+   "sub": "1989 · TV",
+   "aliases": [
+    "Legend of Idol Eriko"
+   ],
+   "tag": "Idol",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an idol anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Tokyo 7th Sisters: Bokura wa Aozora ni Naru",
+   "evidence": "known canon",
+   "note": "Idol group 777☆SISTERS",
+   "sub": "2018 · MOVIE",
+   "aliases": [
+    "Tokyo 7th Sisters"
+   ],
+   "tag": "Idol",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an idol anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Re:Stage! Dream Days♪",
+   "evidence": "known canon",
+   "note": "Middle-school idol unit KiRaRe",
+   "sub": "2019 · TV",
+   "aliases": [
+    "Re:Stage! Dream Days",
+    "Re:Stage"
+   ],
+   "tag": "Idol",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an idol anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Kiratto Pri☆Chan",
+   "evidence": "known canon",
+   "note": "Idol livestream show franchise",
+   "sub": "2018 · TV",
+   "aliases": [
+    "Kiratto Pri Chan",
+    "Pri Chan"
+   ],
+   "tag": "Idol",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a martial arts anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Sengoku Basara: Samurai Kings",
+   "evidence": "https://myanimelist.net/featured/1782/Fifteen_of_the_Best_Martial_Arts_Anime",
+   "note": "Listed among best martial arts anime",
+   "tag": "Martial Arts",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a martial arts anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Sengoku Basara: Samurai Kings 2",
+   "evidence": "https://myanimelist.net/featured/1782/Fifteen_of_the_Best_Martial_Arts_Anime",
+   "note": "Sequel of a listed series",
+   "tag": "Martial Arts",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a martial arts anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Afro Samurai",
+   "evidence": "https://www.fandomspot.com/martial-arts-karate-anime/",
+   "note": "Listed martial arts anime",
+   "tag": "Martial Arts",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a martial arts anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Ninja Scroll",
+   "evidence": "https://www.fandomspot.com/martial-arts-karate-anime/",
+   "note": "Listed martial arts anime (Juubee Ninpuuchou)",
+   "tag": "Martial Arts",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a martial arts anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Kurozuka",
+   "evidence": "https://www.fandomspot.com/martial-arts-karate-anime/",
+   "note": "Listed martial arts anime",
+   "tag": "Martial Arts",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a martial arts anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Hajime no Ippo: The Fighting! New Challenger",
+   "evidence": "known canon",
+   "note": "Boxing sequel; first season already accepted",
+   "tag": "Martial Arts",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a martial arts anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Hajime No Ippo: The Fighting! - Rising -",
+   "evidence": "known canon",
+   "note": "Boxing sequel; first season already accepted",
+   "tag": "Martial Arts",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a martial arts anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "MEGALOBOX 2: NOMAD",
+   "evidence": "known canon",
+   "note": "Boxing sequel; first season already accepted",
+   "tag": "Martial Arts",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a martial arts anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Yu Yu Hakusho: The Movie - Poltergeist Report",
+   "evidence": "known canon",
+   "note": "Spirit-gun and martial-arts fights; series accepted",
+   "tag": "Martial Arts",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a martial arts anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Rurouni Kenshin OVA: Trust & Betrayal (Tsuioku-hen)",
+   "evidence": "known canon",
+   "note": "Kenshin's swordsmanship origin; series accepted",
+   "tag": "Martial Arts",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a martial arts anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Tiger Mask W",
+   "evidence": "https://www.fandomspot.com/martial-arts-karate-anime/",
+   "note": "Listed martial arts anime (masked wrestling)",
+   "sub": "2016 · TV",
+   "tag": "Martial Arts",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a martial arts anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Yawara!",
+   "evidence": "https://www.fandomspot.com/martial-arts-karate-anime/",
+   "note": "Judo prodigy Yawara Inokuma",
+   "sub": "1989 · TV",
+   "aliases": [
+    "Yawara",
+    "Yawara! A Fashionable Judo Girl"
+   ],
+   "tag": "Martial Arts",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a martial arts anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Fist of the Blue Sky",
+   "evidence": "known canon",
+   "note": "Hokuto Shinken master Kenshiro Kasumi",
+   "sub": "2006 · TV",
+   "aliases": [
+    "Souten no Ken",
+    "Soten no Ken"
+   ],
+   "tag": "Martial Arts",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a martial arts anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Fatal Fury: The Motion Picture",
+   "evidence": "known canon",
+   "note": "Based on the fighting game; Terry Bogard",
+   "sub": "1994 · MOVIE",
+   "aliases": [
+    "Fatal Fury",
+    "Garou Densetsu"
+   ],
+   "tag": "Martial Arts",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a survival anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Sword Art Online",
+   "evidence": "https://myanimelist.net/featured/1727/Top_15_Best_Survival_Anime_of_All_Time",
+   "note": "Players must survive the death game",
+   "tag": "Survival",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a survival anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Promised Neverland",
+   "evidence": "known canon",
+   "note": "Children escape and survive; Season 2 already accepted",
+   "tag": "Survival",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a survival anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Kabaneri of the Iron Fortress",
+   "evidence": "known canon",
+   "note": "Survivors fight Kabane from armored trains",
+   "tag": "Survival",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a survival anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Kabaneri of the Iron Fortress: The Battle of Unato",
+   "evidence": "known canon",
+   "note": "Sequel movie, same survival premise",
+   "tag": "Survival",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a survival anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Angels of Death",
+   "evidence": "known canon",
+   "note": "Rachel and Zack escape a killer-filled building; ONA already accepted",
+   "tag": "Survival",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a survival anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Danganronpa 3: The End of Hope’s Peak High School - Future Arc",
+   "evidence": "known canon",
+   "note": "Killing game sequel; first series accepted",
+   "tag": "Survival",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a survival anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Danganronpa 3: The End of Hope’s Peak High School - Despair Arc",
+   "evidence": "known canon",
+   "note": "Killing game sequel; first series accepted",
+   "tag": "Survival",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a survival anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "JUNI TAISEN：ZODIAC WAR",
+   "evidence": "known canon",
+   "note": "12 warriors fight to survive",
+   "tag": "Survival",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a survival anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "MAGICAL GIRL SITE",
+   "evidence": "known canon",
+   "note": "Magical girls hunted in a survival game",
+   "tag": "Survival",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a survival anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Magical Girl Raising Project",
+   "evidence": "known canon",
+   "note": "Magical girls forced to fight to survive",
+   "tag": "Survival",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a survival anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Classroom of the Elite Season 2",
+   "evidence": "known canon",
+   "note": "Other seasons already accepted",
+   "tag": "Survival",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a survival anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Drifting Home",
+   "evidence": "known canon",
+   "note": "Kids stranded on a drifting apartment block",
+   "tag": "Survival",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a survival anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Eden of the East",
+   "evidence": "https://myanimelist.net/featured/1727/Top_15_Best_Survival_Anime_of_All_Time",
+   "note": "Listed among top survival anime (Selecao game)",
+   "tag": "Survival",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a survival anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Tokyo Magnitude 8.0",
+   "evidence": "https://myanimelist.net/featured/1727/Top_15_Best_Survival_Anime_of_All_Time",
+   "note": "Siblings survive a Tokyo earthquake",
+   "sub": "2009 · TV",
+   "tag": "Survival",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a survival anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Mujin Wakusei Survive",
+   "evidence": "https://myanimelist.net/featured/1727/Top_15_Best_Survival_Anime_of_All_Time",
+   "note": "Kids stranded on a deserted planet",
+   "sub": "2003 · TV",
+   "aliases": [
+    "Uninhabited Planet Survive!",
+    "Survive!"
+   ],
+   "tag": "Survival",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime about reincarnation",
+   "kind": "anime",
+   "action": "add",
+   "name": "KONOSUBA -God's blessing on this wonderful world! 2",
+   "evidence": "https://www.livechart.me/tags/93",
+   "note": "Tagged Reincarnation on LiveChart",
+   "tag": "Reincarnation",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about reincarnation",
+   "kind": "anime",
+   "action": "add",
+   "name": "KONOSUBA -God's blessing on this wonderful world! 3",
+   "evidence": "https://www.livechart.me/tags/93",
+   "note": "Tagged Reincarnation on LiveChart",
+   "tag": "Reincarnation",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about reincarnation",
+   "kind": "anime",
+   "action": "add",
+   "name": "KONOSUBA -God's blessing on this wonderful world!- Legend of Crimson",
+   "evidence": "https://www.livechart.me/tags/93",
+   "note": "Tagged Reincarnation on LiveChart",
+   "tag": "Reincarnation",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about reincarnation",
+   "kind": "anime",
+   "action": "add",
+   "name": "In Another World With My Smartphone",
+   "evidence": "https://www.livechart.me/tags/93",
+   "note": "Touya dies and is reborn in another world by God",
+   "tag": "Reincarnation",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about reincarnation",
+   "kind": "anime",
+   "action": "add",
+   "name": "In Another World With My Smartphone 2",
+   "evidence": "https://www.livechart.me/tags/93",
+   "note": "Sequel",
+   "tag": "Reincarnation",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about reincarnation",
+   "kind": "anime",
+   "action": "add",
+   "name": "Seirei Gensouki: Spirit Chronicles Season 2",
+   "evidence": "https://www.livechart.me/tags/93",
+   "note": "Sequel; Rio is a reincarnated Haruto",
+   "tag": "Reincarnation",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about reincarnation",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Eminence in Shadow Season 2",
+   "evidence": "https://www.livechart.me/tags/93",
+   "note": "Cid is reincarnated; season 1 accepted",
+   "tag": "Reincarnation",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about reincarnation",
+   "kind": "anime",
+   "action": "add",
+   "name": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 2",
+   "evidence": "known canon",
+   "note": "Sequel; season 1 accepted",
+   "tag": "Reincarnation",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about reincarnation",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Beginning After the End Season 2",
+   "evidence": "known canon",
+   "note": "Sequel; Arthur is a reincarnated king",
+   "tag": "Reincarnation",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about reincarnation",
+   "kind": "anime",
+   "action": "add",
+   "name": "Reborn as a Vending Machine, I Now Wander the Dungeon Season 3",
+   "evidence": "known canon",
+   "note": "Sequel; seasons 1-2 accepted",
+   "tag": "Reincarnation",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about reincarnation",
+   "kind": "anime",
+   "action": "add",
+   "name": "InuYasha",
+   "evidence": "known canon",
+   "note": "Kagome is the reincarnation of the priestess Kikyo",
+   "tag": "Reincarnation",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about reincarnation",
+   "kind": "anime",
+   "action": "add",
+   "name": "InuYasha: The Final Act",
+   "evidence": "known canon",
+   "note": "Kagome is Kikyo's reincarnation",
+   "tag": "Reincarnation",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about reincarnation",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Seven Deadly Sins",
+   "evidence": "known canon",
+   "note": "Elizabeth is cursed to reincarnate again and again",
+   "tag": "Reincarnation",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about reincarnation",
+   "kind": "anime",
+   "action": "add",
+   "name": "Angel Beats!",
+   "evidence": "known canon",
+   "note": "Souls in the afterlife pass on to be reborn",
+   "tag": "Reincarnation",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about reincarnation",
+   "kind": "anime",
+   "action": "add",
+   "name": "Death Parade",
+   "evidence": "known canon",
+   "note": "Souls are judged for reincarnation or the void",
+   "tag": "Reincarnation",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about reincarnation",
+   "kind": "anime",
+   "action": "add",
+   "name": "Yu Yu Hakusho: Ghostfiles",
+   "evidence": "known canon",
+   "note": "Kurama, a fox demon reborn as a human",
+   "tag": "Reincarnation",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about reincarnation",
+   "kind": "anime",
+   "action": "add",
+   "name": "Naruto: Shippuden",
+   "evidence": "known canon",
+   "note": "Naruto and Sasuke are reincarnations of Ashura and Indra",
+   "tag": "Reincarnation",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about reincarnation",
+   "kind": "anime",
+   "action": "add",
+   "name": "JUJUTSU KAISEN Season 3: The Culling Game Part 1",
+   "evidence": "known canon",
+   "note": "Ancient sorcerers reincarnated (incarnated) in modern bodies",
+   "tag": "Reincarnation",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about reincarnation",
+   "kind": "anime",
+   "action": "add",
+   "name": "Sailor Moon",
+   "evidence": "known canon",
+   "note": "Usagi is the reborn Princess Serenity; Crystal already accepted",
+   "tag": "Reincarnation",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about reincarnation",
+   "kind": "anime",
+   "action": "add",
+   "name": "Sailor Moon R",
+   "evidence": "known canon",
+   "note": "Moon Kingdom reincarnations",
+   "tag": "Reincarnation",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about reincarnation",
+   "kind": "anime",
+   "action": "add",
+   "name": "Please Save My Earth",
+   "evidence": "known canon",
+   "note": "Teens share dreams of past lives as alien scientists",
+   "tag": "Reincarnation",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about reincarnation",
+   "kind": "anime",
+   "action": "add",
+   "name": "Saint Seiya: Knights of the Zodiac",
+   "evidence": "known canon",
+   "note": "Athena and the Saints are reborn every era",
+   "tag": "Reincarnation",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about reincarnation",
+   "kind": "anime",
+   "action": "add",
+   "name": "Saint Seiya: The Lost Canvas",
+   "evidence": "known canon",
+   "note": "Previous Holy War of reincarnated Athena and Hades",
+   "tag": "Reincarnation",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about reincarnation",
+   "kind": "anime",
+   "action": "add",
+   "name": "Kyo Kara Maoh! - God (?) Save Our King!",
+   "evidence": "known canon",
+   "note": "Yuri's soul is Julia's reincarnation",
+   "tag": "Reincarnation",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about reincarnation",
+   "kind": "anime",
+   "action": "add",
+   "name": "Fruits Basket (2019)",
+   "evidence": "known canon",
+   "note": "Zodiac spirits reborn each generation; final season accepted",
+   "tag": "Reincarnation",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about reincarnation",
+   "kind": "anime",
+   "action": "add",
+   "name": "Phoenix (2004)",
+   "evidence": "known canon",
+   "note": "Hi no Tori: souls reborn across eras",
+   "sub": "2004 · TV",
+   "aliases": [
+    "Hi no Tori",
+    "Phoenix"
+   ],
+   "tag": "Reincarnation",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a red-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Battler Ushiromiya",
+   "show": "Umineko: When They Cry",
+   "evidence": "known canon",
+   "note": "Red-haired protagonist",
+   "trait": "red hair",
+   "accepts": [
+    "red hair"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a red-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Kasumi",
+   "show": "Pokémon",
+   "evidence": "known canon",
+   "note": "Misty, orange-red hair",
+   "trait": "red hair",
+   "accepts": [
+    "red hair"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a red-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Musashi",
+   "show": "Pokémon",
+   "evidence": "known canon",
+   "note": "Jessie of Team Rocket, long red hair",
+   "trait": "red hair",
+   "accepts": [
+    "red hair"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a red-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Erza Knightwalker",
+   "show": "Fairy Tail",
+   "evidence": "known canon",
+   "note": "Edolas Erza, red hair",
+   "trait": "red hair",
+   "accepts": [
+    "red hair"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a red-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Kamui",
+   "show": "Gintama",
+   "evidence": "known canon",
+   "note": "Kagura's brother, same vermilion hair",
+   "trait": "red hair",
+   "accepts": [
+    "red hair"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a red-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Lina Inverse",
+   "show": "Slayers",
+   "evidence": "known canon",
+   "note": "Red-haired sorceress",
+   "trait": "red hair",
+   "accepts": [
+    "red hair"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a red-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Mila Babicheva",
+   "show": "Yuri!!! on ICE",
+   "evidence": "https://fictionhorizon.com/red-haired-anime-characters/",
+   "note": "Red-haired skater",
+   "trait": "red hair",
+   "accepts": [
+    "red hair"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a red-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Shou Hinakawa",
+   "show": "PSYCHO-PASS 2",
+   "evidence": "https://fictionhorizon.com/red-haired-anime-characters/",
+   "note": "Red-haired enforcer",
+   "trait": "red hair",
+   "accepts": [
+    "red hair"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a red-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Karin",
+   "show": "Naruto: Shippuden",
+   "evidence": "https://fictionhorizon.com/red-haired-anime-characters/",
+   "note": "Red-haired Uzumaki",
+   "trait": "red hair",
+   "accepts": [
+    "red hair"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a red-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Daisuke Motomiya",
+   "show": "Digimon Adventure 02",
+   "evidence": "https://fictionhorizon.com/red-haired-anime-characters/",
+   "note": "Spiky reddish hair",
+   "trait": "red hair",
+   "accepts": [
+    "red hair"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a red-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Tayuya",
+   "show": "Naruto",
+   "evidence": "known canon",
+   "note": "Red-haired Sound Four member",
+   "trait": "red hair",
+   "accepts": [
+    "red hair"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a red-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Nagato",
+   "show": "Naruto: Shippuden",
+   "evidence": "known canon",
+   "note": "Red-haired Uzumaki, the real Pain",
+   "trait": "red hair",
+   "accepts": [
+    "red hair"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a red-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Pyrrha Nikos",
+   "show": "RWBY",
+   "evidence": "known canon",
+   "note": "Red-haired huntress",
+   "trait": "red hair",
+   "accepts": [
+    "red hair"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a red-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Flare Corona",
+   "show": "Fairy Tail",
+   "evidence": "known canon",
+   "note": "Long red hair",
+   "trait": "red hair",
+   "accepts": [
+    "red hair"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a red-haired character",
+   "kind": "character",
+   "action": "remove",
+   "name": "Ino Yamanaka",
+   "show": "Naruto",
+   "evidence": "known canon",
+   "note": "Ino has blonde hair",
+   "trait": "red hair",
+   "accepts": [
+    "red hair"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a red-haired character",
+   "kind": "character",
+   "action": "remove",
+   "name": "Konata Izumi",
+   "show": "Lucky☆Star",
+   "evidence": "known canon",
+   "note": "Konata has blue hair",
+   "trait": "red hair",
+   "accepts": [
+    "red hair"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a red-haired character",
+   "kind": "character",
+   "action": "remove",
+   "name": "Darkness",
+   "show": "KONOSUBA -God's blessing on this wonderful world!",
+   "evidence": "known canon",
+   "note": "Darkness has blonde hair",
+   "trait": "red hair",
+   "accepts": [
+    "red hair"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a red-haired character",
+   "kind": "character",
+   "action": "remove",
+   "name": "Kite",
+   "show": "Hunter x Hunter (2011)",
+   "evidence": "known canon",
+   "note": "Kite has long white hair",
+   "trait": "red hair",
+   "accepts": [
+    "red hair"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a red-haired character",
+   "kind": "character",
+   "action": "remove",
+   "name": "Rean Schwarzer",
+   "show": "The Legend of Heroes",
+   "evidence": "known canon",
+   "note": "Rean has black hair",
+   "trait": "red hair",
+   "accepts": [
+    "red hair"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a red-haired character",
+   "kind": "character",
+   "action": "remove",
+   "name": "Celty Sturluson",
+   "show": "Durarara!!",
+   "evidence": "known canon",
+   "note": "Celty is headless (no hair)",
+   "trait": "red hair",
+   "accepts": [
+    "red hair"
+   ],
+   "result": "will remove"
+  }
+ ]
+}

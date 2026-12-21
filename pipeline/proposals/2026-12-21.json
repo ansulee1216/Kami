@@ -1,0 +1,208 @@
+[
+ {
+  "q": "Name an idol anime",
+  "anime": "Idol",
+  "kami": [
+   "Macross Delta",
+   "2016 · TV"
+  ],
+  "answers": [
+   [
+    "Magical Angel Creamy Mami",
+    4,
+    "1983 · TV",
+    [
+     "Creamy Mami",
+     "Mahou no Tenshi Creamy Mami"
+    ]
+   ],
+   [
+    "Pretty Rhythm: Aurora Dream",
+    4,
+    "2011 · TV",
+    [
+     "Pretty Rhythm"
+    ]
+   ],
+   [
+    "King of Prism by PrettyRhythm",
+    4,
+    "2016 · MOVIE",
+    [
+     "King of Prism",
+     "KING OF PRISM"
+    ]
+   ],
+   [
+    "Idol Time PriPara",
+    4,
+    "2017 · TV",
+    []
+   ],
+   [
+    "Idol Densetsu Eriko",
+    4,
+    "1989 · TV",
+    [
+     "Legend of Idol Eriko"
+    ]
+   ],
+   [
+    "Tokyo 7th Sisters: Bokura wa Aozora ni Naru",
+    4,
+    "2018 · MOVIE",
+    [
+     "Tokyo 7th Sisters"
+    ]
+   ],
+   [
+    "Re:Stage! Dream Days♪",
+    4,
+    "2019 · TV",
+    [
+     "Re:Stage! Dream Days",
+     "Re:Stage"
+    ]
+   ],
+   [
+    "Kiratto Pri☆Chan",
+    4,
+    "2018 · TV",
+    [
+     "Kiratto Pri Chan",
+     "Pri Chan"
+    ]
+   ]
+  ]
+ },
+ {
+  "q": "Name a martial arts anime",
+  "anime": "Martial Arts",
+  "kami": [
+   "ViVid Strike!",
+   "2016 · TV"
+  ],
+  "answers": [
+   [
+    "Tiger Mask W",
+    4,
+    "2016 · TV",
+    []
+   ],
+   [
+    "Yawara!",
+    4,
+    "1989 · TV",
+    [
+     "Yawara",
+     "Yawara! A Fashionable Judo Girl"
+    ]
+   ],
+   [
+    "Fist of the Blue Sky",
+    4,
+    "2006 · TV",
+    [
+     "Souten no Ken",
+     "Soten no Ken"
+    ]
+   ],
+   [
+    "Fatal Fury: The Motion Picture",
+    4,
+    "1994 · MOVIE",
+    [
+     "Fatal Fury",
+     "Garou Densetsu"
+    ]
+   ]
+  ]
+ },
+ {
+  "q": "Name a red-haired character",
+  "trait": [
+   "red hair"
+  ],
+  "kami": [
+   "Welf Crozzo",
+   "Is It Wrong to Try to Pick Up Girls in a Dungeon?"
+  ],
+  "answers": [
+   [
+    "Mila Babicheva",
+    4,
+    "Yuri!!! on ICE",
+    []
+   ],
+   [
+    "Shou Hinakawa",
+    4,
+    "PSYCHO-PASS 2",
+    []
+   ],
+   [
+    "Karin",
+    4,
+    "Naruto: Shippuden",
+    []
+   ],
+   [
+    "Daisuke Motomiya",
+    4,
+    "Digimon Adventure 02",
+    []
+   ],
+   [
+    "Tayuya",
+    4,
+    "Naruto",
+    []
+   ],
+   [
+    "Nagato",
+    4,
+    "Naruto: Shippuden",
+    []
+   ],
+   [
+    "Pyrrha Nikos",
+    4,
+    "RWBY",
+    []
+   ],
+   [
+    "Flare Corona",
+    4,
+    "Fairy Tail",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name a survival anime",
+  "anime": "Survival",
+  "kami": [
+   "King of Thorn",
+   "2009 · MOVIE"
+  ]
+ },
+ {
+  "q": "Name an anime about reincarnation",
+  "anime": "Reincarnation",
+  "kami": [
+   "Aquarion",
+   "2005 · TV"
+  ],
+  "answers": [
+   [
+    "Phoenix (2004)",
+    4,
+    "2004 · TV",
+    [
+     "Hi no Tori",
+     "Phoenix"
+    ]
+   ]
+  ]
+ }
+]
