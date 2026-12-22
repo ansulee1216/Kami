@@ -1,0 +1,1747 @@
+{
+ "date": "2026-12-22",
+ "items": [
+  {
+   "q": "Name an anime set in a virtual world",
+   "kind": "anime",
+   "action": "add",
+   "name": "Overlord III",
+   "evidence": "known canon",
+   "note": "Ainz trapped in the VRMMO YGGDRASIL's world; earlier seasons already accepted",
+   "tag": "Virtual World",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime set in a virtual world",
+   "kind": "anime",
+   "action": "add",
+   "name": "OVERLORD: The Sacred Kingdom",
+   "evidence": "known canon",
+   "note": "Overlord movie, same YGGDRASIL-born world",
+   "tag": "Virtual World",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime set in a virtual world",
+   "kind": "anime",
+   "action": "add",
+   "name": "Overlord: The Undead King",
+   "evidence": "known canon",
+   "note": "Overlord recap movie",
+   "tag": "Virtual World",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime set in a virtual world",
+   "kind": "anime",
+   "action": "add",
+   "name": "Serial Experiments Lain",
+   "evidence": "known canon",
+   "note": "Lain and the Wired, a virtual network world",
+   "tag": "Virtual World",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime set in a virtual world",
+   "kind": "anime",
+   "action": "add",
+   "name": "My Next Life as a Villainess: All Routes Lead to Doom!",
+   "evidence": "https://myanimelist.net/stacks/1804",
+   "note": "Katarina reborn inside an otome game world; sequel already accepted",
+   "tag": "Virtual World",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a revenge anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Hunter x Hunter (2011)",
+   "evidence": "known canon",
+   "note": "Kurapika hunts the Phantom Troupe to avenge his clan",
+   "tag": "Revenge",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a revenge anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Naruto",
+   "evidence": "known canon",
+   "note": "Sasuke's goal is avenging the Uchiha clan by killing Itachi",
+   "tag": "Revenge",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a revenge anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Blue Exorcist",
+   "evidence": "known canon",
+   "note": "Rin vows to defeat Satan after Shiro's death",
+   "tag": "Revenge",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a revenge anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Seraph of the End: Vampire Reign",
+   "evidence": "https://myanimelist.net/stacks/31753",
+   "note": "Yuu vows revenge on the vampires who killed his family",
+   "tag": "Revenge",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a revenge anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Fullmetal Alchemist",
+   "evidence": "known canon",
+   "note": "Scar's vengeance against State Alchemists (2003 series; Brotherhood accepted)",
+   "tag": "Revenge",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a revenge anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Deadman Wonderland",
+   "evidence": "known canon",
+   "note": "Ganta seeks revenge on the Red Man who massacred his class",
+   "tag": "Revenge",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a revenge anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Kabaneri of the Iron Fortress",
+   "evidence": "known canon",
+   "note": "Ikoma fights Kabane to avenge his sister",
+   "tag": "Revenge",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a revenge anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Claymore",
+   "evidence": "https://myanimelist.net/stacks/31753",
+   "note": "Clare hunts Priscilla to avenge Teresa",
+   "tag": "Revenge",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a revenge anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Gankutsuou: The Count of Monte Cristo",
+   "evidence": "https://myanimelist.net/stacks/31753",
+   "note": "The Count of Monte Cristo's revenge plot",
+   "tag": "Revenge",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a revenge anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Engage Kiss",
+   "evidence": "https://myanimelist.net/stacks/31753",
+   "note": "Shu hunts the demon that killed his family",
+   "tag": "Revenge",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a revenge anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Hakata Tonkotsu Ramens",
+   "evidence": "https://myanimelist.net/stacks/31753",
+   "note": "Revenge-for-hire killers in Hakata",
+   "tag": "Revenge",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a revenge anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Peacemaker",
+   "evidence": "https://myanimelist.net/stacks/31753",
+   "note": "Tetsunosuke joins the Shinsengumi to avenge his parents",
+   "tag": "Revenge",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a revenge anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Redo of Healer",
+   "evidence": "https://myanimelist.net/stacks/31753",
+   "note": "Keyaru rewinds time to take revenge on those who abused him",
+   "sub": "2021 · TV",
+   "aliases": [
+    "Kaifuku Jutsushi no Yarinaoshi"
+   ],
+   "tag": "Revenge",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a magical girl anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Panty & Stocking with Garterbelt",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_magical_girl_works",
+   "note": "Listed as a magical girl work; angel sisters transform",
+   "tag": "G:Mahou Shoujo",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a magical girl anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "New PANTY & STOCKING with GARTERBELT",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_magical_girl_works",
+   "note": "Sequel of a listed magical girl work",
+   "tag": "G:Mahou Shoujo",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a magical girl anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Is this a Zombie?",
+   "evidence": "known canon",
+   "note": "Ayumu becomes a (male) Masou Shoujo magical girl",
+   "tag": "G:Mahou Shoujo",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a magical girl anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Is this A Zombie? of the Dead",
+   "evidence": "known canon",
+   "note": "Sequel; magical girl parody",
+   "tag": "G:Mahou Shoujo",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a magical girl anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Penguindrum",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_magical_girl_works",
+   "note": "Listed as a magical girl work (Princess of the Crystal)",
+   "tag": "G:Mahou Shoujo",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a magical girl anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Lapis Re:LiGHTs",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_magical_girl_works",
+   "note": "Listed as a magical girl work",
+   "tag": "G:Mahou Shoujo",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a magical girl anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Tweeny Witches",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_magical_girl_works",
+   "note": "Listed as a magical girl work",
+   "tag": "G:Mahou Shoujo",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a magical girl anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Fate/kaleid liner Prisma☆Illya: Vow in the Snow",
+   "evidence": "known canon",
+   "note": "Prisma Illya movie; series already accepted",
+   "tag": "G:Mahou Shoujo",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a magical girl anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Saint Tail",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_magical_girl_works",
+   "note": "Magical girl series",
+   "sub": "1995 · TV",
+   "aliases": [
+    "Kaitou Saint Tail"
+   ],
+   "tag": "G:Mahou Shoujo",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a magical girl anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Wedding Peach",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_magical_girl_works",
+   "note": "Magical girl series",
+   "sub": "1995 · TV",
+   "aliases": [
+    "Ai Tenshi Densetsu Wedding Peach"
+   ],
+   "tag": "G:Mahou Shoujo",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a magical girl anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Magical Princess Minky Momo",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_magical_girl_works",
+   "note": "Magical girl series",
+   "sub": "1982 · TV",
+   "aliases": [
+    "Minky Momo",
+    "Mahou no Princess Minky Momo"
+   ],
+   "tag": "G:Mahou Shoujo",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a magical girl anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Magical Angel Creamy Mami",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_magical_girl_works",
+   "note": "Magical girl series",
+   "sub": "1983 · TV",
+   "aliases": [
+    "Creamy Mami",
+    "Mahou no Tenshi Creamy Mami"
+   ],
+   "tag": "G:Mahou Shoujo",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a magical girl anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Fancy Lala",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_magical_girl_works",
+   "note": "Magical girl series",
+   "sub": "1998 · TV",
+   "aliases": [
+    "Mahou no Stage Fancy Lala"
+   ],
+   "tag": "G:Mahou Shoujo",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a magical girl anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Corrector Yui",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_magical_girl_works",
+   "note": "Magical girl series",
+   "sub": "1999 · TV",
+   "aliases": [],
+   "tag": "G:Mahou Shoujo",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a magical girl anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Akazukin Chacha",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_magical_girl_works",
+   "note": "Magical girl series",
+   "sub": "1994 · TV",
+   "aliases": [
+    "Red Riding Hood Chacha"
+   ],
+   "tag": "G:Mahou Shoujo",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a magical girl anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Pretty Sammy",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_magical_girl_works",
+   "note": "Magical girl series",
+   "sub": "1996 · TV",
+   "aliases": [
+    "Magical Project S",
+    "Mahou Shoujo Pretty Sammy"
+   ],
+   "tag": "G:Mahou Shoujo",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a magical girl anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Sally the Witch",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_magical_girl_works",
+   "note": "Magical girl series",
+   "sub": "1966 · TV",
+   "aliases": [
+    "Mahoutsukai Sally"
+   ],
+   "tag": "G:Mahou Shoujo",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a magical girl anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Himitsu no Akko-chan",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_magical_girl_works",
+   "note": "Magical girl series",
+   "sub": "1969 · TV",
+   "aliases": [
+    "Secret Akko-chan"
+   ],
+   "tag": "G:Mahou Shoujo",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a magical girl anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Twin Princess of Wonder Planet",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_magical_girl_works",
+   "note": "Magical girl series",
+   "sub": "2005 · TV",
+   "aliases": [
+    "Fushigiboshi no Futagohime"
+   ],
+   "tag": "G:Mahou Shoujo",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a magical girl anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Suite PreCure",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_magical_girl_works",
+   "note": "Magical girl series",
+   "sub": "2011 · TV",
+   "aliases": [
+    "Suite Precure"
+   ],
+   "tag": "G:Mahou Shoujo",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a magical girl anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Happiness Charge PreCure!",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_magical_girl_works",
+   "note": "Magical girl series",
+   "sub": "2014 · TV",
+   "aliases": [
+    "Happiness Charge Precure"
+   ],
+   "tag": "G:Mahou Shoujo",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a magical girl anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Kirakira PreCure a la Mode",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_magical_girl_works",
+   "note": "Magical girl series",
+   "sub": "2017 · TV",
+   "aliases": [
+    "KiraKira Precure A La Mode"
+   ],
+   "tag": "G:Mahou Shoujo",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a magical girl anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Healin' Good PreCure",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_magical_girl_works",
+   "note": "Magical girl series",
+   "sub": "2020 · TV",
+   "aliases": [
+    "Healin Good Precure"
+   ],
+   "tag": "G:Mahou Shoujo",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a magical girl anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Delicious Party PreCure",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_magical_girl_works",
+   "note": "Magical girl series",
+   "sub": "2022 · TV",
+   "aliases": [
+    "Delicious Party Precure"
+   ],
+   "tag": "G:Mahou Shoujo",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a magical girl anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Wonderful PreCure!",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_magical_girl_works",
+   "note": "Magical girl series",
+   "sub": "2024 · TV",
+   "aliases": [
+    "Wonderful Precure"
+   ],
+   "tag": "G:Mahou Shoujo",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a magical girl anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Futari wa Pretty Cure Splash Star",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_magical_girl_works",
+   "note": "Magical girl series",
+   "sub": "2006 · TV",
+   "aliases": [
+    "Pretty Cure Splash Star"
+   ],
+   "tag": "G:Mahou Shoujo",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a magical girl anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Cutie Honey Flash",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_magical_girl_works",
+   "note": "Magical girl series",
+   "sub": "1997 · TV",
+   "aliases": [],
+   "tag": "G:Mahou Shoujo",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a magical girl anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Magical Emi",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_magical_girl_works",
+   "note": "Magical girl series",
+   "sub": "1985 · TV",
+   "aliases": [
+    "Magical Emi, the Magic Star",
+    "Mahou no Star Magical Emi"
+   ],
+   "tag": "G:Mahou Shoujo",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a magical girl anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Flower Witch Mary Bell",
+   "evidence": "https://en.wikipedia.org/wiki/List_of_magical_girl_works",
+   "note": "Magical girl series",
+   "sub": "1992 · TV",
+   "aliases": [
+    "Mary Bell"
+   ],
+   "tag": "G:Mahou Shoujo",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Minato Namikaze",
+   "show": "Naruto",
+   "evidence": "known canon",
+   "note": "Kakashi's sensei",
+   "trait": "mentor",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Yoruichi Shihouin",
+   "show": "Bleach",
+   "evidence": "known canon",
+   "note": "Trained Ichigo and Soi Fon",
+   "trait": "mentor",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Kamina",
+   "show": "Gurren Lagann",
+   "evidence": "known canon",
+   "note": "Simon's big-brother mentor",
+   "trait": "mentor",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Isaac Netero",
+   "show": "Hunter x Hunter (2011)",
+   "evidence": "known canon",
+   "note": "Martial arts master and Hunter Chairman",
+   "trait": "mentor",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Guy Might",
+   "show": "Naruto",
+   "evidence": "known canon",
+   "note": "Team Guy's jonin sensei",
+   "trait": "teacher",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Asuma Sarutobi",
+   "show": "Naruto",
+   "evidence": "known canon",
+   "note": "Team 10's sensei",
+   "trait": "teacher",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Kurenai Yuuhi",
+   "show": "Naruto",
+   "evidence": "known canon",
+   "note": "Team 8's sensei",
+   "trait": "teacher",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Tsunade Senju",
+   "show": "Naruto",
+   "evidence": "known canon",
+   "note": "Sakura's master",
+   "trait": "mentor",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Wing",
+   "show": "Hunter x Hunter (2011)",
+   "evidence": "https://www.ranker.com/list/best-anime-mentors/anna-lindwasser",
+   "note": "Taught Gon and Killua Nen",
+   "trait": "teacher",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Izumi Curtis",
+   "show": "Fullmetal Alchemist: Brotherhood",
+   "evidence": "https://www.ranker.com/list/best-anime-mentors/anna-lindwasser",
+   "note": "The Elric brothers' alchemy teacher",
+   "trait": "teacher",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Genkai",
+   "show": "Yu Yu Hakusho: Ghostfiles",
+   "evidence": "https://www.ranker.com/list/best-anime-mentors/anna-lindwasser",
+   "note": "Yusuke's master",
+   "trait": "mentor",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Rayleigh Silvers",
+   "show": "ONE PIECE",
+   "evidence": "https://www.ranker.com/list/best-anime-mentors/anna-lindwasser",
+   "note": "Trained Luffy in Haki",
+   "trait": "mentor",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Whis",
+   "show": "Dragon Ball Super",
+   "evidence": "known canon",
+   "note": "Trains Goku and Vegeta",
+   "trait": "mentor",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Sorahiko Torino",
+   "show": "My Hero Academia Season 2",
+   "evidence": "known canon",
+   "note": "Gran Torino, taught All Might and Deku",
+   "trait": "teacher",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Ittetsu Takeda",
+   "show": "HAIKYU!!",
+   "evidence": "known canon",
+   "note": "Karasuno's faculty advisor",
+   "trait": "teacher",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Keishin Ukai",
+   "show": "HAIKYU!!",
+   "evidence": "known canon",
+   "note": "Karasuno's coach",
+   "trait": "mentor",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Negi Springfield",
+   "show": "Negima!",
+   "evidence": "known canon",
+   "note": "10-year-old teacher of class 2-A",
+   "trait": "teacher",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Will A. Zeppeli",
+   "show": "JoJo's Bizarre Adventure (TV)",
+   "evidence": "known canon",
+   "note": "Taught Jonathan Hamon",
+   "trait": "mentor",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Lisa Lisa",
+   "show": "JoJo's Bizarre Adventure (TV)",
+   "evidence": "known canon",
+   "note": "Taught Joseph Hamon",
+   "trait": "mentor",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Gyro Zeppeli",
+   "show": "STEEL BALL RUN JoJo's Bizarre Adventure 1st STAGE",
+   "evidence": "known canon",
+   "note": "Teaches Johnny the Spin",
+   "trait": "mentor",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Mami Tomoe",
+   "show": "Puella Magi Madoka Magica",
+   "evidence": "known canon",
+   "note": "Senior magical girl guiding Madoka",
+   "trait": "mentor",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Orochimaru",
+   "show": "Naruto",
+   "evidence": "known canon",
+   "note": "Sasuke's teacher; Anko's former sensei",
+   "trait": "teacher",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Killer Bee",
+   "show": "Naruto: Shippuden",
+   "evidence": "known canon",
+   "note": "Taught Naruto to control Kurama",
+   "trait": "mentor",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Garp",
+   "show": "ONE PIECE",
+   "evidence": "known canon",
+   "note": "Trained Luffy and Coby",
+   "trait": "mentor",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Nemuri Kayama",
+   "show": "My Hero Academia",
+   "evidence": "known canon",
+   "note": "Midnight, U.A. teacher",
+   "trait": "teacher",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Hizashi Yamada",
+   "show": "My Hero Academia",
+   "evidence": "known canon",
+   "note": "Present Mic, U.A. English teacher",
+   "trait": "teacher",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Yami Sukehiro",
+   "show": "Black Clover",
+   "evidence": "known canon",
+   "note": "Black Bulls captain who mentors Asta",
+   "trait": "mentor",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Shirou Fujimoto",
+   "show": "Blue Exorcist",
+   "evidence": "known canon",
+   "note": "Rin and Yukio's guardian and exorcist mentor",
+   "trait": "mentor",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Makarov Dreyar",
+   "show": "Fairy Tail",
+   "evidence": "known canon",
+   "note": "Fairy Tail's guild master and father figure",
+   "trait": "mentor",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Seijuurou Hiko",
+   "show": "Rurouni Kenshin OVA: Trust & Betrayal (Tsuioku-hen)",
+   "evidence": "known canon",
+   "note": "Kenshin's sword master",
+   "trait": "mentor",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Flamme",
+   "show": "Frieren: Beyond Journey’s End",
+   "evidence": "known canon",
+   "note": "Frieren's magic teacher",
+   "trait": "teacher",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Eisen",
+   "show": "Frieren: Beyond Journey’s End",
+   "evidence": "known canon",
+   "note": "Stark's master",
+   "trait": "mentor",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Ghislaine Dedoldia",
+   "show": "Mushoku Tensei: Jobless Reincarnation",
+   "evidence": "known canon",
+   "note": "Eris's swordsmanship teacher",
+   "trait": "teacher",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Kishibe",
+   "show": "Chainsaw Man",
+   "evidence": "known canon",
+   "note": "Trained Aki, Denji and Power",
+   "trait": "mentor",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Guren Ichinose",
+   "show": "Seraph of the End: Vampire Reign",
+   "evidence": "known canon",
+   "note": "Yuu's guardian and commander",
+   "trait": "mentor",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Kite",
+   "show": "Hunter x Hunter (2011)",
+   "evidence": "known canon",
+   "note": "Ging's student who mentors Gon",
+   "trait": "mentor",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Morel Mackernasey",
+   "show": "Hunter x Hunter (2011)",
+   "evidence": "known canon",
+   "note": "Knuckle and Shoot's master",
+   "trait": "mentor",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Jigorou Kuwajima",
+   "show": "Demon Slayer: Kimetsu no Yaiba",
+   "evidence": "known canon",
+   "note": "Teacher/master in the series",
+   "aliases": [
+    "Jigoro Kuwajima",
+    "Kuwajima"
+   ],
+   "trait": "teacher",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Masamichi Yaga",
+   "show": "JUJUTSU KAISEN",
+   "evidence": "known canon",
+   "note": "Teacher/master in the series",
+   "aliases": [
+    "Yaga"
+   ],
+   "trait": "teacher",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Minamo Kurosawa",
+   "show": "Azumanga Daioh",
+   "evidence": "known canon",
+   "note": "Teacher/master in the series",
+   "aliases": [
+    "Nyamo",
+    "Kurosawa-sensei"
+   ],
+   "trait": "teacher",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "add",
+   "name": "Nanako Kuroi",
+   "show": "Lucky☆Star",
+   "evidence": "known canon",
+   "note": "Teacher/master in the series",
+   "aliases": [
+    "Kuroi-sensei"
+   ],
+   "trait": "teacher",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "remove",
+   "name": "Karma Akabane",
+   "show": "Assassination Classroom",
+   "trait": "teacher",
+   "evidence": "known canon",
+   "note": "A student/child, never a teacher in the series",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "remove",
+   "name": "Mio Akiyama",
+   "show": "K-ON!",
+   "trait": "teacher",
+   "evidence": "known canon",
+   "note": "A student/child, never a teacher in the series",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "remove",
+   "name": "Konata Izumi",
+   "show": "Lucky☆Star",
+   "trait": "teacher",
+   "evidence": "known canon",
+   "note": "A student/child, never a teacher in the series",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "remove",
+   "name": "Marco Bott",
+   "show": "Attack on Titan",
+   "trait": "teacher",
+   "evidence": "known canon",
+   "note": "A student/child, never a teacher in the series",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "remove",
+   "name": "Entoma Vasilissa Zeta",
+   "show": "Overlord",
+   "trait": "teacher",
+   "evidence": "known canon",
+   "note": "A student/child, never a teacher in the series",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "remove",
+   "name": "Nodoka Miyazaki",
+   "show": "Negima!",
+   "trait": "teacher",
+   "evidence": "known canon",
+   "note": "A student/child, never a teacher in the series",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "remove",
+   "name": "Kousuke Ueki",
+   "show": "The Law of Ueki",
+   "trait": "teacher",
+   "evidence": "known canon",
+   "note": "A student/child, never a teacher in the series",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "remove",
+   "name": "Chio Miyamo",
+   "show": "Chio's School Road",
+   "trait": "teacher",
+   "evidence": "known canon",
+   "note": "A student/child, never a teacher in the series",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "remove",
+   "name": "Taka Kamitani",
+   "show": "School Babysitters",
+   "trait": "teacher",
+   "evidence": "known canon",
+   "note": "A student/child, never a teacher in the series",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "remove",
+   "name": "Zorome",
+   "show": "DARLING in the FRANXX",
+   "trait": "teacher",
+   "evidence": "known canon",
+   "note": "A student/child, never a teacher in the series",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "remove",
+   "name": "Miku",
+   "show": "DARLING in the FRANXX",
+   "trait": "teacher",
+   "evidence": "known canon",
+   "note": "A student/child, never a teacher in the series",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "remove",
+   "name": "Trowa Barton",
+   "show": "Mobile Suit Gundam Wing",
+   "trait": "teacher",
+   "evidence": "known canon",
+   "note": "A student/child, never a teacher in the series",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "remove",
+   "name": "Touma Kamijou",
+   "show": "A Certain Magical Index",
+   "trait": "teacher",
+   "evidence": "known canon",
+   "note": "A student/child, never a teacher in the series",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "remove",
+   "name": "Goten Son",
+   "show": "Dragon Ball Z",
+   "trait": "teacher",
+   "evidence": "known canon",
+   "note": "A student/child, never a teacher in the series",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "remove",
+   "name": "Iruma Suzuki",
+   "show": "Welcome to Demon School! Iruma-kun",
+   "trait": "teacher",
+   "evidence": "known canon",
+   "note": "A student/child, never a teacher in the series",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character who’s a teacher or mentor",
+   "kind": "character",
+   "action": "remove",
+   "name": "Mei Tachibana",
+   "show": "Say \"I love you\".",
+   "trait": "teacher",
+   "evidence": "known canon",
+   "note": "A student/child, never a teacher in the series",
+   "accepts": [
+    "teacher",
+    "mentor"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a blue-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Hinata Hyuuga",
+   "show": "Naruto",
+   "evidence": "https://www.ranker.com/list/anime-characters-with-blue-hair/ranker-anime",
+   "note": "Dark blue (indigo) hair",
+   "trait": "blue hair",
+   "accepts": [
+    "blue hair"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a blue-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Kamina",
+   "show": "Gurren Lagann",
+   "evidence": "https://www.ranker.com/list/anime-characters-with-blue-hair/ranker-anime",
+   "note": "Spiky blue hair",
+   "trait": "blue hair",
+   "accepts": [
+    "blue hair"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a blue-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Suigetsu Houzuki",
+   "show": "Naruto: Shippuden",
+   "evidence": "known canon",
+   "note": "Pale blue-white hair",
+   "trait": "blue hair",
+   "accepts": [
+    "blue hair"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a blue-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Ciel Phantomhive",
+   "show": "Black Butler",
+   "evidence": "https://www.ranker.com/list/anime-characters-with-blue-hair/ranker-anime",
+   "note": "Slate-blue hair",
+   "trait": "blue hair",
+   "accepts": [
+    "blue hair"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a blue-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Tashigi",
+   "show": "ONE PIECE",
+   "evidence": "known canon",
+   "note": "Dark blue hair",
+   "trait": "blue hair",
+   "accepts": [
+    "blue hair"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a blue-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Naoto Shirogane",
+   "show": "Persona 4 the Animation",
+   "evidence": "known canon",
+   "note": "Dark blue hair",
+   "trait": "blue hair",
+   "accepts": [
+    "blue hair"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a blue-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Yuusuke Kitagawa",
+   "show": "PERSONA5 the Animation",
+   "evidence": "known canon",
+   "note": "Dark blue hair",
+   "trait": "blue hair",
+   "accepts": [
+    "blue hair"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a blue-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Ayato Kirishima",
+   "show": "Tokyo Ghoul",
+   "evidence": "known canon",
+   "note": "Dark blue hair like Touka",
+   "trait": "blue hair",
+   "accepts": [
+    "blue hair"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a blue-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Athrun Zala",
+   "show": "Mobile Suit Gundam Seed",
+   "evidence": "known canon",
+   "note": "Dark blue hair",
+   "trait": "blue hair",
+   "accepts": [
+    "blue hair"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a blue-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Ryouko Asakura",
+   "show": "The Melancholy of Haruhi Suzumiya",
+   "evidence": "known canon",
+   "note": "Long blue hair",
+   "trait": "blue hair",
+   "accepts": [
+    "blue hair"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a blue-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Hikari",
+   "show": "Pokémon the Series: Diamond and Pearl",
+   "evidence": "known canon",
+   "note": "Dawn, blue hair",
+   "trait": "blue hair",
+   "accepts": [
+    "blue hair"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a blue-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Michiru Kaiou",
+   "show": "Sailor Moon S",
+   "evidence": "known canon",
+   "note": "Sailor Neptune, aqua hair",
+   "trait": "blue hair",
+   "accepts": [
+    "blue hair"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a blue-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Mukuro Rokudo",
+   "show": "REBORN!",
+   "evidence": "known canon",
+   "note": "Indigo hair",
+   "trait": "blue hair",
+   "accepts": [
+    "blue hair"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a blue-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Yuu Kanda",
+   "show": "D.Gray-man",
+   "evidence": "known canon",
+   "note": "Long dark blue hair",
+   "trait": "blue hair",
+   "accepts": [
+    "blue hair"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a blue-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Hak Son",
+   "show": "Yona of the Dawn",
+   "evidence": "known canon",
+   "note": "Dark blue hair",
+   "trait": "blue hair",
+   "accepts": [
+    "blue hair"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a blue-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Shinji Matou",
+   "show": "Fate/stay night",
+   "evidence": "known canon",
+   "note": "Wavy blue hair",
+   "aliases": [
+    "Shinji Matō"
+   ],
+   "trait": "blue hair",
+   "accepts": [
+    "blue hair"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a blue-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Umi Ryuuzaki",
+   "show": "Magic Knight Rayearth",
+   "evidence": "known canon",
+   "note": "Long blue hair",
+   "aliases": [
+    "Umi Ryuzaki",
+    "Umi"
+   ],
+   "trait": "blue hair",
+   "accepts": [
+    "blue hair"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a blue-haired character",
+   "kind": "character",
+   "action": "remove",
+   "name": "Rudeus Greyrat",
+   "show": "Mushoku Tensei: Jobless Reincarnation",
+   "trait": "blue hair",
+   "evidence": "known canon",
+   "note": "Rudeus has brown hair",
+   "accepts": [
+    "blue hair"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a blue-haired character",
+   "kind": "character",
+   "action": "remove",
+   "name": "Emma",
+   "show": "The Promised Neverland",
+   "trait": "blue hair",
+   "evidence": "known canon",
+   "note": "Emma has orange hair",
+   "accepts": [
+    "blue hair"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a blue-haired character",
+   "kind": "character",
+   "action": "remove",
+   "name": "Kishou Arima",
+   "show": "Tokyo Ghoul",
+   "trait": "blue hair",
+   "evidence": "known canon",
+   "note": "Arima has white hair",
+   "accepts": [
+    "blue hair"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a blue-haired character",
+   "kind": "character",
+   "action": "remove",
+   "name": "Mei Mei",
+   "show": "JUJUTSU KAISEN",
+   "trait": "blue hair",
+   "evidence": "known canon",
+   "note": "Mei Mei has white/silver hair",
+   "accepts": [
+    "blue hair"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a blue-haired character",
+   "kind": "character",
+   "action": "remove",
+   "name": "Sena Kashiwazaki",
+   "show": "Haganai",
+   "trait": "blue hair",
+   "evidence": "known canon",
+   "note": "Sena is blonde",
+   "accepts": [
+    "blue hair"
+   ],
+   "result": "will remove"
+  }
+ ]
+}

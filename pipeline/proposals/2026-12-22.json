@@ -1,0 +1,282 @@
+[
+ {
+  "q": "Name an anime set in a virtual world",
+  "anime": "Virtual World",
+  "kami": [
+   ".hack//Legend Of The Twilight",
+   "2003 · TV"
+  ]
+ },
+ {
+  "q": "Name a revenge anime",
+  "anime": "Revenge",
+  "kami": [
+   "Gun x Sword",
+   "2005 · TV"
+  ],
+  "answers": [
+   [
+    "Redo of Healer",
+    4,
+    "2021 · TV",
+    [
+     "Kaifuku Jutsushi no Yarinaoshi"
+    ]
+   ]
+  ]
+ },
+ {
+  "q": "Name a magical girl anime",
+  "anime": "G:Mahou Shoujo",
+  "kami": [
+   "Magic Knight Rayearth",
+   "1994 · TV"
+  ],
+  "answers": [
+   [
+    "Saint Tail",
+    4,
+    "1995 · TV",
+    [
+     "Kaitou Saint Tail"
+    ]
+   ],
+   [
+    "Wedding Peach",
+    4,
+    "1995 · TV",
+    [
+     "Ai Tenshi Densetsu Wedding Peach"
+    ]
+   ],
+   [
+    "Magical Princess Minky Momo",
+    4,
+    "1982 · TV",
+    [
+     "Minky Momo",
+     "Mahou no Princess Minky Momo"
+    ]
+   ],
+   [
+    "Magical Angel Creamy Mami",
+    4,
+    "1983 · TV",
+    [
+     "Creamy Mami",
+     "Mahou no Tenshi Creamy Mami"
+    ]
+   ],
+   [
+    "Fancy Lala",
+    4,
+    "1998 · TV",
+    [
+     "Mahou no Stage Fancy Lala"
+    ]
+   ],
+   [
+    "Corrector Yui",
+    4,
+    "1999 · TV",
+    []
+   ],
+   [
+    "Akazukin Chacha",
+    4,
+    "1994 · TV",
+    [
+     "Red Riding Hood Chacha"
+    ]
+   ],
+   [
+    "Pretty Sammy",
+    4,
+    "1996 · TV",
+    [
+     "Magical Project S",
+     "Mahou Shoujo Pretty Sammy"
+    ]
+   ],
+   [
+    "Sally the Witch",
+    4,
+    "1966 · TV",
+    [
+     "Mahoutsukai Sally"
+    ]
+   ],
+   [
+    "Himitsu no Akko-chan",
+    4,
+    "1969 · TV",
+    [
+     "Secret Akko-chan"
+    ]
+   ],
+   [
+    "Twin Princess of Wonder Planet",
+    4,
+    "2005 · TV",
+    [
+     "Fushigiboshi no Futagohime"
+    ]
+   ],
+   [
+    "Suite PreCure",
+    4,
+    "2011 · TV",
+    [
+     "Suite Precure"
+    ]
+   ],
+   [
+    "Happiness Charge PreCure!",
+    4,
+    "2014 · TV",
+    [
+     "Happiness Charge Precure"
+    ]
+   ],
+   [
+    "Kirakira PreCure a la Mode",
+    4,
+    "2017 · TV",
+    [
+     "KiraKira Precure A La Mode"
+    ]
+   ],
+   [
+    "Healin' Good PreCure",
+    4,
+    "2020 · TV",
+    [
+     "Healin Good Precure"
+    ]
+   ],
+   [
+    "Delicious Party PreCure",
+    4,
+    "2022 · TV",
+    [
+     "Delicious Party Precure"
+    ]
+   ],
+   [
+    "Wonderful PreCure!",
+    4,
+    "2024 · TV",
+    [
+     "Wonderful Precure"
+    ]
+   ],
+   [
+    "Futari wa Pretty Cure Splash Star",
+    4,
+    "2006 · TV",
+    [
+     "Pretty Cure Splash Star"
+    ]
+   ],
+   [
+    "Cutie Honey Flash",
+    4,
+    "1997 · TV",
+    []
+   ],
+   [
+    "Magical Emi",
+    4,
+    "1985 · TV",
+    [
+     "Magical Emi, the Magic Star",
+     "Mahou no Star Magical Emi"
+    ]
+   ],
+   [
+    "Flower Witch Mary Bell",
+    4,
+    "1992 · TV",
+    [
+     "Mary Bell"
+    ]
+   ]
+  ]
+ },
+ {
+  "q": "Name a character who’s a teacher or mentor",
+  "trait": [
+   "teacher",
+   "mentor"
+  ],
+  "kami": [
+   "Yukari Tanizaki",
+   "Azumanga Daioh"
+  ],
+  "answers": [
+   [
+    "Jigorou Kuwajima",
+    4,
+    "Demon Slayer: Kimetsu no Yaiba",
+    [
+     "Jigoro Kuwajima",
+     "Kuwajima"
+    ]
+   ],
+   [
+    "Masamichi Yaga",
+    4,
+    "JUJUTSU KAISEN",
+    [
+     "Yaga"
+    ]
+   ],
+   [
+    "Minamo Kurosawa",
+    4,
+    "Azumanga Daioh",
+    [
+     "Nyamo",
+     "Kurosawa-sensei"
+    ]
+   ],
+   [
+    "Nanako Kuroi",
+    4,
+    "Lucky☆Star",
+    [
+     "Kuroi-sensei"
+    ]
+   ]
+  ]
+ },
+ {
+  "q": "Name a blue-haired character",
+  "trait": [
+   "blue hair"
+  ],
+  "kami": [
+   "Mystogan",
+   "Fairy Tail"
+  ],
+  "answers": [
+   [
+    "Shinji Matou",
+    4,
+    "Fate/stay night",
+    [
+     "Shinji Matō"
+    ]
+   ],
+   [
+    "Umi Ryuuzaki",
+    4,
+    "Magic Knight Rayearth",
+    [
+     "Umi Ryuzaki",
+     "Umi"
+    ]
+   ]
+  ]
+ }
+]
