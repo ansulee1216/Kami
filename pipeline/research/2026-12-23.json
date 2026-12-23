@@ -1,0 +1,1203 @@
+{
+ "date": "2026-12-23",
+ "items": [
+  {
+   "q": "Name a horror anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Attack on Titan",
+   "evidence": "https://culturedvultures.com/best-horror-anime/",
+   "note": "Man-eating Titans; listed among the best horror anime",
+   "tag": "G:Horror",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a horror anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Attack on Titan Season 2",
+   "evidence": "https://culturedvultures.com/best-horror-anime/",
+   "note": "Man-eating Titans; listed among the best horror anime",
+   "tag": "G:Horror",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a horror anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Deadman Wonderland",
+   "evidence": "https://culturedvultures.com/best-horror-anime/",
+   "note": "Gory prison horror; on horror anime lists (its OVA already accepted)",
+   "tag": "G:Horror",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a horror anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Paranoia Agent",
+   "evidence": "https://culturedvultures.com/best-horror-anime/",
+   "note": "Satoshi Kon psychological horror",
+   "tag": "G:Horror",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a horror anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "JUJUTSU KAISEN",
+   "evidence": "known canon",
+   "note": "Cursed-spirit dark fantasy with heavy horror imagery; later seasons already accepted",
+   "tag": "G:Horror",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a horror anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "JUJUTSU KAISEN 0",
+   "evidence": "known canon",
+   "note": "Cursed-spirit dark fantasy with heavy horror imagery; later seasons already accepted",
+   "tag": "G:Horror",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a horror anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "When They Cry Rei",
+   "evidence": "known canon",
+   "note": "Higurashi sequel OVA; other Higurashi entries accepted",
+   "tag": "G:Horror",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about a school club",
+   "kind": "anime",
+   "action": "add",
+   "name": "High School DxD",
+   "evidence": "known canon",
+   "note": "Issei joins the Occult Research Club",
+   "tag": "School Club",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about a school club",
+   "kind": "anime",
+   "action": "add",
+   "name": "High School DxD NEW",
+   "evidence": "known canon",
+   "note": "Issei joins the Occult Research Club",
+   "tag": "School Club",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about a school club",
+   "kind": "anime",
+   "action": "add",
+   "name": "High School DxD BorN",
+   "evidence": "known canon",
+   "note": "Issei joins the Occult Research Club",
+   "tag": "School Club",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about a school club",
+   "kind": "anime",
+   "action": "add",
+   "name": "High School DxD HERO",
+   "evidence": "known canon",
+   "note": "Issei joins the Occult Research Club",
+   "tag": "School Club",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about a school club",
+   "kind": "anime",
+   "action": "add",
+   "name": "Kakegurui xx",
+   "evidence": "known canon",
+   "note": "Student council; season 1 already accepted",
+   "tag": "School Club",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about a school club",
+   "kind": "anime",
+   "action": "add",
+   "name": "Classroom of the Elite",
+   "evidence": "known canon",
+   "note": "Student council plotlines; season 3 already accepted",
+   "tag": "School Club",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about a school club",
+   "kind": "anime",
+   "action": "add",
+   "name": "Classroom of the Elite Season 2",
+   "evidence": "known canon",
+   "note": "Student council plotlines; season 3 already accepted",
+   "tag": "School Club",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about a school club",
+   "kind": "anime",
+   "action": "add",
+   "name": "Prison School",
+   "evidence": "known canon",
+   "note": "The Underground Student Council runs the boys' prison",
+   "tag": "School Club",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about a school club",
+   "kind": "anime",
+   "action": "add",
+   "name": "Monthly Girls' Nozaki-kun",
+   "evidence": "known canon",
+   "note": "Kashima and Hori's drama club, Chiyo's art club",
+   "tag": "School Club",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about a school club",
+   "kind": "anime",
+   "action": "add",
+   "name": "Medaka Box",
+   "evidence": "known canon",
+   "note": "Medaka's student council",
+   "tag": "School Club",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about a school club",
+   "kind": "anime",
+   "action": "add",
+   "name": "Medaka Box Abnormal",
+   "evidence": "known canon",
+   "note": "Medaka's student council",
+   "tag": "School Club",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about a school club",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Prince of Tennis II",
+   "evidence": "known canon",
+   "note": "Sequel to The Prince of Tennis (Seigaku tennis club), already accepted",
+   "tag": "School Club",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about a school club",
+   "kind": "anime",
+   "action": "add",
+   "name": "Love, Chunibyo & Other Delusions: Take on Me",
+   "evidence": "known canon",
+   "note": "Far East Magical Nap Society club movie; TV seasons accepted",
+   "tag": "School Club",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with monster girls",
+   "kind": "anime",
+   "action": "add",
+   "name": "No Game, No Life",
+   "evidence": "https://fictionhorizon.com/best-monster-girl-anime",
+   "note": "Jibril the Flügel, werebeast Izuna, Ex-Machina",
+   "tag": "Monster Girl",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with monster girls",
+   "kind": "anime",
+   "action": "add",
+   "name": "No Game, No Life Zero",
+   "evidence": "https://fictionhorizon.com/best-monster-girl-anime",
+   "note": "Jibril the Flügel, werebeast Izuna, Ex-Machina",
+   "tag": "Monster Girl",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with monster girls",
+   "kind": "anime",
+   "action": "add",
+   "name": "Durarara!!",
+   "evidence": "https://fictionhorizon.com/best-monster-girl-anime",
+   "note": "Celty the headless dullahan",
+   "tag": "Monster Girl",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with monster girls",
+   "kind": "anime",
+   "action": "add",
+   "name": "Durarara!! X2",
+   "evidence": "https://fictionhorizon.com/best-monster-girl-anime",
+   "note": "Celty the headless dullahan",
+   "tag": "Monster Girl",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with monster girls",
+   "kind": "anime",
+   "action": "add",
+   "name": "Problem Children Are Coming From Another World, Aren't They?",
+   "evidence": "https://fictionhorizon.com/best-monster-girl-anime",
+   "note": "Black Rabbit the bunny girl",
+   "tag": "Monster Girl",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with monster girls",
+   "kind": "anime",
+   "action": "add",
+   "name": "Outbreak Company",
+   "evidence": "https://fictionhorizon.com/best-monster-girl-anime",
+   "note": "Half-elf maid Myucel and fantasy races",
+   "tag": "Monster Girl",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with monster girls",
+   "kind": "anime",
+   "action": "add",
+   "name": "High School DxD",
+   "evidence": "https://fictionhorizon.com/best-monster-girl-anime",
+   "note": "Devil girls Rias, Akeno, nekoshou Koneko; later seasons accepted",
+   "tag": "Monster Girl",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with monster girls",
+   "kind": "anime",
+   "action": "add",
+   "name": "High School DxD NEW",
+   "evidence": "https://fictionhorizon.com/best-monster-girl-anime",
+   "note": "Devil girls Rias, Akeno, nekoshou Koneko; later seasons accepted",
+   "tag": "Monster Girl",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with monster girls",
+   "kind": "anime",
+   "action": "add",
+   "name": "Call of the Night",
+   "evidence": "known canon",
+   "note": "Vampire girl Nazuna",
+   "tag": "Monster Girl",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with monster girls",
+   "kind": "anime",
+   "action": "add",
+   "name": "Call of the Night Season 2",
+   "evidence": "known canon",
+   "note": "Vampire girl Nazuna",
+   "tag": "Monster Girl",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with monster girls",
+   "kind": "anime",
+   "action": "add",
+   "name": "Re:ZERO -Starting Life in Another World-",
+   "evidence": "known canon",
+   "note": "Oni maids Rem and Ram; season 2 accepted",
+   "tag": "Monster Girl",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with monster girls",
+   "kind": "anime",
+   "action": "add",
+   "name": "Re:ZERO -Starting Life in Another World- Season 3",
+   "evidence": "known canon",
+   "note": "Oni maids Rem and Ram; season 2 accepted",
+   "tag": "Monster Girl",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with monster girls",
+   "kind": "anime",
+   "action": "add",
+   "name": "Nisemonogatari",
+   "evidence": "known canon",
+   "note": "Vampire Shinobu, Black Hanekawa; Bakemonogatari accepted",
+   "tag": "Monster Girl",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with monster girls",
+   "kind": "anime",
+   "action": "add",
+   "name": "Monogatari Series Second Season",
+   "evidence": "known canon",
+   "note": "Vampire Shinobu, Black Hanekawa; Bakemonogatari accepted",
+   "tag": "Monster Girl",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with monster girls",
+   "kind": "anime",
+   "action": "add",
+   "name": "Overlord III",
+   "evidence": "known canon",
+   "note": "Shalltear, Albedo, Entoma; other Overlord seasons accepted",
+   "tag": "Monster Girl",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with monster girls",
+   "kind": "anime",
+   "action": "add",
+   "name": "Chainsaw Man – The Movie: Reze Arc",
+   "evidence": "known canon",
+   "note": "Reze and Power; Chainsaw Man accepted",
+   "tag": "Monster Girl",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with monster girls",
+   "kind": "anime",
+   "action": "add",
+   "name": "Demon Slayer: Kimetsu no Yaiba Hashira Training Arc",
+   "evidence": "known canon",
+   "note": "Demon girl Nezuko; other arcs accepted",
+   "tag": "Monster Girl",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with monster girls",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Helpful Fox Senko-san",
+   "evidence": "known canon",
+   "note": "800-year-old fox girl Senko",
+   "tag": "Monster Girl",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with monster girls",
+   "kind": "anime",
+   "action": "add",
+   "name": "Umamusume: Pretty Derby",
+   "evidence": "known canon",
+   "note": "Horse girls",
+   "tag": "Monster Girl",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with monster girls",
+   "kind": "anime",
+   "action": "add",
+   "name": "Umamusume: Pretty Derby Season 2",
+   "evidence": "known canon",
+   "note": "Horse girls",
+   "tag": "Monster Girl",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with monster girls",
+   "kind": "anime",
+   "action": "add",
+   "name": "Umamusume: Pretty Derby Season 3",
+   "evidence": "known canon",
+   "note": "Horse girls",
+   "tag": "Monster Girl",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with monster girls",
+   "kind": "anime",
+   "action": "add",
+   "name": "Umamusume: Cinderella Gray",
+   "evidence": "known canon",
+   "note": "Horse girls",
+   "tag": "Monster Girl",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with monster girls",
+   "kind": "anime",
+   "action": "add",
+   "name": "Kemono Friends",
+   "evidence": "known canon",
+   "note": "Animal girls (Friends)",
+   "tag": "Monster Girl",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with monster girls",
+   "kind": "anime",
+   "action": "add",
+   "name": "KONOHANA KITAN",
+   "evidence": "known canon",
+   "note": "Fox-girl inn workers",
+   "tag": "Monster Girl",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with monster girls",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Demon Girl Next Door Season 2",
+   "evidence": "known canon",
+   "note": "Demon girl Shamiko; season 1 accepted",
+   "tag": "Monster Girl",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with monster girls",
+   "kind": "anime",
+   "action": "add",
+   "name": "Interspecies Reviewers",
+   "evidence": "https://fictionhorizon.com/best-monster-girl-anime",
+   "note": "Reviews monster-girl establishments",
+   "tag": "Monster Girl",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with sword fights",
+   "kind": "anime",
+   "action": "add",
+   "name": "Kill la Kill",
+   "evidence": "known canon",
+   "note": "Ryuko's Scissor Blade vs Satsuki's Bakuzan",
+   "tag": "Swordplay",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with sword fights",
+   "kind": "anime",
+   "action": "add",
+   "name": "Chainsaw Man",
+   "evidence": "known canon",
+   "note": "Denji vs Katana Man",
+   "tag": "Swordplay",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with sword fights",
+   "kind": "anime",
+   "action": "add",
+   "name": "Fairy Tail",
+   "evidence": "known canon",
+   "note": "Erza Scarlet's requip swords",
+   "tag": "Swordplay",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with sword fights",
+   "kind": "anime",
+   "action": "add",
+   "name": "Fairy Tail Series 2",
+   "evidence": "known canon",
+   "note": "Erza Scarlet's requip swords",
+   "tag": "Swordplay",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with sword fights",
+   "kind": "anime",
+   "action": "add",
+   "name": "Overlord",
+   "evidence": "known canon",
+   "note": "Gazef, Brain Unglaus, Cocytus sword duels",
+   "tag": "Swordplay",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with sword fights",
+   "kind": "anime",
+   "action": "add",
+   "name": "Overlord II",
+   "evidence": "known canon",
+   "note": "Gazef, Brain Unglaus, Cocytus sword duels",
+   "tag": "Swordplay",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with sword fights",
+   "kind": "anime",
+   "action": "add",
+   "name": "Overlord III",
+   "evidence": "known canon",
+   "note": "Gazef, Brain Unglaus, Cocytus sword duels",
+   "tag": "Swordplay",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with sword fights",
+   "kind": "anime",
+   "action": "add",
+   "name": "Overlord IV",
+   "evidence": "known canon",
+   "note": "Gazef, Brain Unglaus, Cocytus sword duels",
+   "tag": "Swordplay",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with sword fights",
+   "kind": "anime",
+   "action": "add",
+   "name": "High School DxD",
+   "evidence": "known canon",
+   "note": "Kiba and Xenovia's holy/demonic swords",
+   "tag": "Swordplay",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with sword fights",
+   "kind": "anime",
+   "action": "add",
+   "name": "High School DxD NEW",
+   "evidence": "known canon",
+   "note": "Kiba and Xenovia's holy/demonic swords",
+   "tag": "Swordplay",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with sword fights",
+   "kind": "anime",
+   "action": "add",
+   "name": "High School DxD BorN",
+   "evidence": "known canon",
+   "note": "Kiba and Xenovia's holy/demonic swords",
+   "tag": "Swordplay",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with sword fights",
+   "kind": "anime",
+   "action": "add",
+   "name": "Black Bullet",
+   "evidence": "known canon",
+   "note": "Kisara Tendo, Tendo-style swordswoman",
+   "tag": "Swordplay",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with sword fights",
+   "kind": "anime",
+   "action": "add",
+   "name": "Frieren: Beyond Journey’s End",
+   "evidence": "known canon",
+   "note": "Himmel the hero's sword; season 2 already accepted",
+   "tag": "Swordplay",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with sword fights",
+   "kind": "anime",
+   "action": "add",
+   "name": "KONOSUBA -God's blessing on this wonderful world!",
+   "evidence": "known canon",
+   "note": "Darkness and Mitsurugi swordfighters; season 2 accepted",
+   "tag": "Swordplay",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with sword fights",
+   "kind": "anime",
+   "action": "add",
+   "name": "KONOSUBA -God's blessing on this wonderful world! 3",
+   "evidence": "known canon",
+   "note": "Darkness and Mitsurugi swordfighters; season 2 accepted",
+   "tag": "Swordplay",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with sword fights",
+   "kind": "anime",
+   "action": "add",
+   "name": "Re:ZERO -Starting Life in Another World-",
+   "evidence": "known canon",
+   "note": "Reinhard and Wilhelm the Sword Demon; season 3 accepted",
+   "tag": "Swordplay",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with sword fights",
+   "kind": "anime",
+   "action": "add",
+   "name": "Re:ZERO -Starting Life in Another World- Season 2",
+   "evidence": "known canon",
+   "note": "Reinhard and Wilhelm the Sword Demon; season 3 accepted",
+   "tag": "Swordplay",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with sword fights",
+   "kind": "anime",
+   "action": "add",
+   "name": "Re:ZERO -Starting Life in Another World- Season 2 Part 2",
+   "evidence": "known canon",
+   "note": "Reinhard and Wilhelm the Sword Demon; season 3 accepted",
+   "tag": "Swordplay",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with sword fights",
+   "kind": "anime",
+   "action": "add",
+   "name": "Delicious in Dungeon",
+   "evidence": "known canon",
+   "note": "Laios fights with his (living) sword",
+   "tag": "Swordplay",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with sword fights",
+   "kind": "anime",
+   "action": "add",
+   "name": "Yu Yu Hakusho: Ghostfiles",
+   "evidence": "known canon",
+   "note": "Hiei's sword and Kuwabara's Spirit Sword",
+   "tag": "Swordplay",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with sword fights",
+   "kind": "anime",
+   "action": "add",
+   "name": "Naruto",
+   "evidence": "known canon",
+   "note": "Zabuza's Executioner's Blade; Shippuden accepted",
+   "tag": "Swordplay",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with sword fights",
+   "kind": "anime",
+   "action": "add",
+   "name": "Dragon Ball Z",
+   "evidence": "known canon",
+   "note": "Future Trunks slices Frieza with his sword",
+   "tag": "Swordplay",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with sword fights",
+   "kind": "anime",
+   "action": "add",
+   "name": "Date A Live II",
+   "evidence": "known canon",
+   "note": "Tohka's Sandalphon; season 1 accepted",
+   "tag": "Swordplay",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with sword fights",
+   "kind": "anime",
+   "action": "add",
+   "name": "A Certain Magical Index",
+   "evidence": "known canon",
+   "note": "Kaori Kanzaki's Shichiten Shichitou sword",
+   "tag": "Swordplay",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with sword fights",
+   "kind": "anime",
+   "action": "add",
+   "name": "Fire Force Season 2",
+   "evidence": "known canon",
+   "note": "Arthur's Excalibur; seasons 1 and 3 accepted",
+   "tag": "Swordplay",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with sword fights",
+   "kind": "anime",
+   "action": "add",
+   "name": "Kaiju No. 8",
+   "evidence": "known canon",
+   "note": "Vice Captain Hoshina's twin swords; season 2 accepted",
+   "tag": "Swordplay",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with sword fights",
+   "kind": "anime",
+   "action": "add",
+   "name": "Cautious Hero: The Hero Is Overpowered but Overly Cautious",
+   "evidence": "known canon",
+   "note": "Seiya the sword-wielding hero",
+   "tag": "Swordplay",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with sword fights",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Rising of the Shield Hero Season 2",
+   "evidence": "known canon",
+   "note": "Raphtalia's swordplay; other seasons accepted",
+   "tag": "Swordplay",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with sword fights",
+   "kind": "anime",
+   "action": "add",
+   "name": "That Time I Got Reincarnated as a Slime Season 2",
+   "evidence": "known canon",
+   "note": "Benimaru, Hakurou swordsmen; other seasons accepted",
+   "tag": "Swordplay",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with sword fights",
+   "kind": "anime",
+   "action": "add",
+   "name": "That Time I Got Reincarnated as a Slime Season 2 Part 2",
+   "evidence": "known canon",
+   "note": "Benimaru, Hakurou swordsmen; other seasons accepted",
+   "tag": "Swordplay",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with sword fights",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Seven Deadly Sins: Imperial Wrath of the Gods",
+   "evidence": "known canon",
+   "note": "Meliodas' sword fights; other seasons accepted",
+   "tag": "Swordplay",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with sword fights",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Seven Deadly Sins: Signs of A Holy War",
+   "evidence": "known canon",
+   "note": "Meliodas' sword fights; other seasons accepted",
+   "tag": "Swordplay",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with sword fights",
+   "kind": "anime",
+   "action": "add",
+   "name": "JUJUTSU KAISEN Season 2",
+   "evidence": "known canon",
+   "note": "Toji Fushiguro and Maki's blades; seasons 1 and 3 accepted",
+   "tag": "Swordplay",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with sword fights",
+   "kind": "anime",
+   "action": "add",
+   "name": "Attack on Titan Season 2",
+   "evidence": "known canon",
+   "note": "ODM-gear blades; other seasons accepted",
+   "tag": "Swordplay",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with sword fights",
+   "kind": "anime",
+   "action": "add",
+   "name": "Attack on Titan Season 3",
+   "evidence": "known canon",
+   "note": "ODM-gear blades; other seasons accepted",
+   "tag": "Swordplay",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with sword fights",
+   "kind": "anime",
+   "action": "add",
+   "name": "Attack on Titan Final Season Part 2",
+   "evidence": "known canon",
+   "note": "ODM-gear blades; other seasons accepted",
+   "tag": "Swordplay",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name a character with white or silver hair",
+   "kind": "character",
+   "action": "add",
+   "name": "Tobirama Senju",
+   "evidence": "https://briefly.co.za/facts-lifehacks/top/201715-popular-anime-characters-white-hair-ranked",
+   "note": "On white-haired character list",
+   "show": "Naruto",
+   "trait": "white or silver hair",
+   "accepts": [
+    "white or silver hair"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with white or silver hair",
+   "kind": "character",
+   "action": "add",
+   "name": "Yaichi",
+   "evidence": "https://briefly.co.za/facts-lifehacks/top/201715-popular-anime-characters-white-hair-ranked",
+   "note": "On white-haired character list",
+   "show": "House of Five Leaves",
+   "trait": "white or silver hair",
+   "accepts": [
+    "white or silver hair"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with white or silver hair",
+   "kind": "character",
+   "action": "add",
+   "name": "Byakuya Ishigami",
+   "evidence": "https://briefly.co.za/facts-lifehacks/top/201715-popular-anime-characters-white-hair-ranked",
+   "note": "On white-haired character list",
+   "show": "Dr. STONE",
+   "trait": "white or silver hair",
+   "accepts": [
+    "white or silver hair"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with white or silver hair",
+   "kind": "character",
+   "action": "add",
+   "name": "Yukichi Fukuzawa",
+   "evidence": "https://briefly.co.za/facts-lifehacks/top/201715-popular-anime-characters-white-hair-ranked",
+   "note": "On white-haired character list",
+   "show": "Bungo Stray Dogs",
+   "trait": "white or silver hair",
+   "accepts": [
+    "white or silver hair"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with white or silver hair",
+   "kind": "character",
+   "action": "add",
+   "name": "Scar",
+   "evidence": "known canon",
+   "note": "White hair, Ishvalan",
+   "show": "Fullmetal Alchemist: Brotherhood",
+   "trait": "white or silver hair",
+   "accepts": [
+    "white or silver hair"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with white or silver hair",
+   "kind": "character",
+   "action": "add",
+   "name": "Lisanna Strauss",
+   "evidence": "known canon",
+   "note": "White hair like her siblings",
+   "show": "Fairy Tail",
+   "trait": "white or silver hair",
+   "accepts": [
+    "white or silver hair"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with white or silver hair",
+   "kind": "character",
+   "action": "add",
+   "name": "Aru Akise",
+   "evidence": "known canon",
+   "note": "Silver-haired detective",
+   "show": "The Future Diary",
+   "trait": "white or silver hair",
+   "accepts": [
+    "white or silver hair"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with white or silver hair",
+   "kind": "character",
+   "action": "add",
+   "name": "Kabuto Yakushi",
+   "evidence": "known canon",
+   "note": "Silver-grey hair",
+   "show": "Naruto",
+   "trait": "white or silver hair",
+   "accepts": [
+    "white or silver hair"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with white or silver hair",
+   "kind": "character",
+   "action": "add",
+   "name": "Kanade Uryuu",
+   "evidence": "https://briefly.co.za/facts-lifehacks/top/201715-popular-anime-characters-white-hair-ranked",
+   "note": "Platinum End villain with white hair",
+   "show": "Platinum End",
+   "trait": "white or silver hair",
+   "accepts": [
+    "white or silver hair"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character with white or silver hair",
+   "kind": "character",
+   "action": "add",
+   "name": "Elfman Strauss",
+   "evidence": "known canon",
+   "note": "White hair like Mirajane and Lisanna",
+   "show": "Fairy Tail",
+   "trait": "white or silver hair",
+   "accepts": [
+    "white or silver hair"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character with white or silver hair",
+   "kind": "character",
+   "action": "add",
+   "name": "Uraume",
+   "evidence": "known canon",
+   "note": "Sukuna's white-haired servant",
+   "show": "JUJUTSU KAISEN",
+   "trait": "white or silver hair",
+   "accepts": [
+    "white or silver hair"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character with white or silver hair",
+   "kind": "character",
+   "action": "add",
+   "name": "Kaguya Otsutsuki",
+   "evidence": "known canon",
+   "note": "Rabbit Goddess with long white hair",
+   "show": "Naruto: Shippuden",
+   "trait": "white or silver hair",
+   "accepts": [
+    "white or silver hair"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character with white or silver hair",
+   "kind": "character",
+   "action": "add",
+   "name": "Natsuo Todoroki",
+   "evidence": "known canon",
+   "note": "Shoto's white-haired brother",
+   "show": "My Hero Academia",
+   "trait": "white or silver hair",
+   "accepts": [
+    "white or silver hair"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character with white or silver hair",
+   "kind": "character",
+   "action": "add",
+   "name": "Fuyumi Todoroki",
+   "evidence": "known canon",
+   "note": "Shoto's white-haired sister (red streaks)",
+   "show": "My Hero Academia",
+   "trait": "white or silver hair",
+   "accepts": [
+    "white or silver hair"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character with white or silver hair",
+   "kind": "character",
+   "action": "remove",
+   "name": "Chika Fujiwara",
+   "trait": "white or silver hair",
+   "evidence": "known canon",
+   "note": "Pink hair",
+   "accepts": [
+    "white or silver hair"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character with white or silver hair",
+   "kind": "character",
+   "action": "remove",
+   "name": "Yami Sukehiro",
+   "trait": "white or silver hair",
+   "evidence": "known canon",
+   "note": "Black hair",
+   "accepts": [
+    "white or silver hair"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character with white or silver hair",
+   "kind": "character",
+   "action": "remove",
+   "name": "Ash Lynx",
+   "trait": "white or silver hair",
+   "evidence": "known canon",
+   "note": "Blonde hair",
+   "accepts": [
+    "white or silver hair"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character with white or silver hair",
+   "kind": "character",
+   "action": "remove",
+   "name": "Rin Okumura",
+   "trait": "white or silver hair",
+   "evidence": "known canon",
+   "note": "Dark blue/black hair",
+   "accepts": [
+    "white or silver hair"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character with white or silver hair",
+   "kind": "character",
+   "action": "remove",
+   "name": "Eris Boreas Greyrat",
+   "trait": "white or silver hair",
+   "evidence": "known canon",
+   "note": "Red hair",
+   "accepts": [
+    "white or silver hair"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character with white or silver hair",
+   "kind": "character",
+   "action": "remove",
+   "name": "Hayase Nagatoro",
+   "trait": "white or silver hair",
+   "evidence": "known canon",
+   "note": "Black hair",
+   "accepts": [
+    "white or silver hair"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character with white or silver hair",
+   "kind": "character",
+   "action": "remove",
+   "name": "Yoichi Isagi",
+   "trait": "white or silver hair",
+   "evidence": "known canon",
+   "note": "Dark navy/black hair",
+   "accepts": [
+    "white or silver hair"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character with white or silver hair",
+   "kind": "character",
+   "action": "remove",
+   "name": "Milim Nava",
+   "trait": "white or silver hair",
+   "evidence": "known canon",
+   "note": "Pink hair",
+   "accepts": [
+    "white or silver hair"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character with white or silver hair",
+   "kind": "character",
+   "action": "remove",
+   "name": "Zeke",
+   "trait": "white or silver hair",
+   "evidence": "known canon",
+   "note": "Blonde hair",
+   "accepts": [
+    "white or silver hair"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character with white or silver hair",
+   "kind": "character",
+   "action": "remove",
+   "name": "Happy",
+   "trait": "white or silver hair",
+   "evidence": "known canon",
+   "note": "Blue cat, no white hair",
+   "accepts": [
+    "white or silver hair"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character with white or silver hair",
+   "kind": "character",
+   "action": "remove",
+   "name": "Rize Kamishiro",
+   "trait": "white or silver hair",
+   "evidence": "known canon",
+   "note": "Purple hair",
+   "accepts": [
+    "white or silver hair"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character with white or silver hair",
+   "kind": "character",
+   "action": "remove",
+   "name": "Hikaru Indou",
+   "trait": "white or silver hair",
+   "evidence": "known canon",
+   "note": "Black hair",
+   "accepts": [
+    "white or silver hair"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character with white or silver hair",
+   "kind": "character",
+   "action": "remove",
+   "name": "Yoriichi Tsugikuni",
+   "trait": "white or silver hair",
+   "evidence": "known canon",
+   "note": "Dark red hair",
+   "accepts": [
+    "white or silver hair"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character with white or silver hair",
+   "kind": "character",
+   "action": "remove",
+   "name": "Shizu",
+   "trait": "white or silver hair",
+   "evidence": "known canon",
+   "note": "Black hair",
+   "accepts": [
+    "white or silver hair"
+   ],
+   "result": "will remove"
+  }
+ ]
+}
