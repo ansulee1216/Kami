@@ -1,0 +1,90 @@
+[
+ {
+  "q": "Name a horror anime",
+  "anime": "G:Horror",
+  "kami": [
+   "Kurozuka",
+   "2008 · TV"
+  ]
+ },
+ {
+  "q": "Name an anime about a school club",
+  "anime": "School Club",
+  "kami": [
+   "Haruchika - Haruta & Chika",
+   "2016 · TV"
+  ]
+ },
+ {
+  "q": "Name a character with white or silver hair",
+  "trait": [
+   "white or silver hair"
+  ],
+  "kami": [
+   "Superbi Squalo",
+   "REBORN!"
+  ],
+  "answers": [
+   [
+    "Kanade Uryuu",
+    4,
+    "Platinum End",
+    []
+   ],
+   [
+    "Elfman Strauss",
+    4,
+    "Fairy Tail",
+    []
+   ],
+   [
+    "Uraume",
+    4,
+    "JUJUTSU KAISEN",
+    []
+   ],
+   [
+    "Kaguya Otsutsuki",
+    4,
+    "Naruto: Shippuden",
+    []
+   ],
+   [
+    "Natsuo Todoroki",
+    4,
+    "My Hero Academia",
+    []
+   ],
+   [
+    "Fuyumi Todoroki",
+    4,
+    "My Hero Academia",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name an anime with monster girls",
+  "anime": "Monster Girl",
+  "kami": [
+   "Miss KUROITSU from the Monster Development Department",
+   "2022 · TV"
+  ],
+  "answers": [
+   [
+    "Interspecies Reviewers",
+    4,
+    "",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name an anime with sword fights",
+  "anime": "Swordplay",
+  "kami": [
+   "Scrapped Princess",
+   "2003 · TV"
+  ]
+ }
+]
