@@ -482,12 +482,14 @@ const words=x=>(x||'').split(/[^\p{L}\p{N}'’.!☆★]+/u).map(norm).filter(Boo
 const titles=()=>DB.tw||(DB.tw=DB.A.flatMap(a=>[a.ro,a.en,...a.syn].map(words).filter(w=>w.length>1).map(w=>[w,w.join(''),a])));
 const root=a=>words(a.ro).slice(0,1).join('');
 /* typed just the question's own topic ("vampire" for "with vampires")? */
-const isTopic=(sc,t)=>words(sc.q).some(w=>w.length>=4&&(w===t||w===t+'s'||t===w+'s'||w===t+'es'));
+const isTopic=(sc,t)=>{const q=words(sc.q);return q.some((_,i)=>[1,2,3].some(n=>{const w=q.slice(i,i+n).join('');return w.length>=4&&(w===t||w===t+'s'||t===w+'s'||w===t+'es')}))};
 function partial(sc,txt,t){if(t.length<4)return null;const hit=new Set();
   for(const[w,j,a]of titles()){if(j.length<=t.length||!j.includes(t))continue;for(let k=0;k<w.length;k++){let r='';for(let q=k;q<w.length&&r.length<t.length;q++)r+=w[q];if(r===t){hit.add(a);break}}}
   if(!hit.size)return null;const L=[...hit].sort((x,y)=>x.rank-y.rank);
   if(isTopic(sc,t))return{many:true};
-  if(L.length>6){const n={};for(const a of L)n[root(a)]=(n[root(a)]||0)+1;if(Math.max(...Object.values(n))<L.length*.7)return{many:true}}
+  /* one series = few different first words, or most hits carry the top title's name (sequels, films, spin-offs) */
+  if(L.length>6){const main=norm(L[0].ro.split(/[:(]/)[0]),same=L.filter(a=>[a.ro,a.en,...a.syn].some(x=>norm(x||'').includes(main))).length;
+    if(new Set(L.map(root)).size>3&&same<L.length*.6)return{many:true}}
   return{fit:L.find(a=>okA(sc,a)),any:L[0]}}
 const elig=sc=>sc._el||(sc._el=DB.A.filter(a=>okA(sc,a)).flatMap(a=>DB.aK(a).map(k=>[k,a])));
 const trPairs=sc=>sc._tp||(sc._tp=DB.C.filter(c=>hasTr(sc,c)).flatMap(c=>DB.cK(c).map(k=>[k,c])));
