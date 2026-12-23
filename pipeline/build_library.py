@@ -25,6 +25,22 @@ sys.path.insert(0, os.path.join(ROOT, 'pipeline'))
 import research
 _n = research.overlay(C, ci, A, ai)
 if _n: print(f'applied {_n} pending research item(s) on top of the workbook')
+# ---- loose tags: titles that carry a tag but don't fit the question built on it (see pipeline/tag_fixes.json)
+import json as _j
+_fx=_j.load(open(os.path.join(ROOT,'pipeline/tag_fixes.json'),encoding='utf-8')); _rm=0
+_nn=lambda x: research.norm(str(x).replace('☆',''))
+for _tag,_names in _fx.items():
+    _col=ai['Genres'] if _tag.startswith('G:') else ai['Tags']; _t=_tag[2:] if _tag.startswith('G:') else _tag
+    _ex={_nn(x) for x in _names if not x.endswith('*')}; _pre=tuple(_nn(x[:-1]) for x in _names if x.endswith('*')); _hit=set()
+    for r in A:
+        cur=csv(r[_col])
+        if _t not in cur: continue
+        n=_nn(r[ai['English title']] or r[ai['Title (romaji)']])
+        m=[x for x in _pre if n.startswith(x)]
+        if n in _ex or m: cur.remove(_t); r[_col]=', '.join(cur); _rm+=1; _hit.add(n); _hit.update(m)
+    _miss=[x for x in _names if _nn(x.rstrip('*')) not in _hit]
+    if _miss: print('tag_fixes: no match for',_tag,_miss)
+print(f'removed {_rm} loose tag(s)')
 # ---- anime
 tagc=collections.Counter()
 for r in A:

@@ -64,6 +64,13 @@ The owner is Ansu. He approves questions from his phone. Keep messages to him sh
     commit and push, and confirm briefly. If he replies after 11:50 PM LA (after Job 2 ran), also run the publish step
     below for that date.
 
+### Loose-tag check (part of step 7, every night)
+For each of tomorrow's anime questions, list the 40 most popular accepted titles (`Lib().pool({"anime": TAG})`) and read them
+as a fan would. Any title that makes you say "that's not a <topic> anime" goes into `pipeline/tag_fixes.json` under that tag
+(exact title, or a prefix ending in `*` for a whole series). Be strict for "Name a <topic> anime" and "about <topic>", lenient
+for "with <topic>". Then rerun `kami.py research <date>`; the build applies the file and prints any title it couldn't match.
+Never remove the day's Kami answer.
+
 ## Job 2 — publish (~11:50 PM LA)
 1. `D=$(python3 pipeline/kami.py date +1)`.
 2. If `pipeline/proposals/$D.json` is missing or fails `check`, create a valid one yourself (Job 1 steps 2–6; do the
