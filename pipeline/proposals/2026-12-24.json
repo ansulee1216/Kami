@@ -1,0 +1,182 @@
+[
+ {
+  "q": "Name an anime where someone gets sent to another world",
+  "anime": "Isekai",
+  "kami": [
+   "Kyo Kara Maoh! - God (?) Save Our King!",
+   "2004 · TV"
+  ],
+  "answers": [
+   [
+    "El-Hazard",
+    4,
+    "",
+    []
+   ],
+   [
+    "Harem in the Labyrinth of Another World",
+    4,
+    "",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name a character with fire, ice or lightning powers",
+  "trait": [
+   "fire powers",
+   "ice powers",
+   "lightning powers"
+  ],
+  "kami": [
+   "Fuegoleon Vermillion",
+   "Black Clover"
+  ],
+  "answers": [
+   [
+    "Lyon Vastia",
+    4,
+    "Fairy Tail",
+    []
+   ],
+   [
+    "Darui",
+    4,
+    "Naruto: Shippuden",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name a psychological anime",
+  "anime": "G:Psychological",
+  "kami": [
+   "Shigofumi",
+   "2008 · TV"
+  ]
+ },
+ {
+  "q": "Name an anime with demons",
+  "anime": "Demons",
+  "kami": [
+   "Makai Ouji: devils and realist",
+   "2013 · TV"
+  ],
+  "answers": [
+   [
+    "Maoyu",
+    4,
+    "",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name a character who’s royalty",
+  "trait": [
+   "royalty"
+  ],
+  "kami": [
+   "Cornelia li Britannia",
+   "Code Geass: Lelouch of the Rebellion"
+  ],
+  "answers": [
+   [
+    "Historia Reiss",
+    4,
+    "Attack on Titan",
+    []
+   ],
+   [
+    "Relena Peacecraft",
+    4,
+    "Mobile Suit Gundam Wing",
+    []
+   ],
+   [
+    "Asseylum Vers Allusia",
+    4,
+    "ALDNOAH.ZERO",
+    []
+   ],
+   [
+    "Emeraude",
+    4,
+    "Magic Knight Rayearth",
+    []
+   ],
+   [
+    "Millhiore Firianno Biscotti",
+    4,
+    "Dog Days",
+    []
+   ],
+   [
+    "Hakuei Ren",
+    4,
+    "Magi: The Labyrinth of Magic",
+    []
+   ],
+   [
+    "Clovis la Britannia",
+    4,
+    "Code Geass: Lelouch of the Rebellion",
+    []
+   ],
+   [
+    "Momonosuke Kozuki",
+    4,
+    "ONE PIECE",
+    []
+   ],
+   [
+    "Arslan",
+    4,
+    "The Heroic Legend of Arslan",
+    []
+   ],
+   [
+    "Sheeta",
+    4,
+    "Castle in the Sky",
+    []
+   ],
+   [
+    "Clarisse",
+    4,
+    "Lupin the 3rd: The Castle of Cagliostro",
+    []
+   ],
+   [
+    "Milliardo Peacecraft",
+    4,
+    "Mobile Suit Gundam Wing",
+    []
+   ],
+   [
+    "Riveria Ljos Alf",
+    4,
+    "Is It Wrong to Try to Pick Up Girls in a Dungeon?",
+    []
+   ],
+   [
+    "Iris Midgar",
+    4,
+    "The Eminence in Shadow",
+    []
+   ],
+   [
+    "Atem",
+    4,
+    "Yu-Gi-Oh!",
+    []
+   ],
+   [
+    "Mytho",
+    4,
+    "Princess Tutu",
+    []
+   ]
+  ]
+ }
+]
