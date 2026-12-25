@@ -1,0 +1,148 @@
+[
+ {
+  "q": "Name an anime with aliens",
+  "anime": "Aliens",
+  "kami": [
+   "Level E",
+   "2011 · TV"
+  ],
+  "answers": [
+   [
+    "Super Dimension Fortress Macross",
+    4,
+    "",
+    []
+   ],
+   [
+    "Dr. Slump",
+    4,
+    "",
+    []
+   ],
+   [
+    "UFO Robo Grendizer",
+    4,
+    "",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name a cyberpunk anime",
+  "anime": "Cyberpunk",
+  "kami": [
+   "Bubblegum Crisis",
+   "1987 · OVA"
+  ],
+  "answers": [
+   [
+    "Silent Möbius",
+    4,
+    "",
+    []
+   ],
+   [
+    "Goku Midnight Eye",
+    4,
+    "",
+    []
+   ],
+   [
+    "A.D. Police Files",
+    4,
+    "",
+    []
+   ],
+   [
+    "Bubblegum Crash!",
+    4,
+    "",
+    []
+   ],
+   [
+    "Appleseed Ex Machina",
+    4,
+    "",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name an anime with angels",
+  "anime": "Angels",
+  "kami": [
+   "Heaven’s Design Team",
+   "2021 · TV"
+  ],
+  "answers": [
+   [
+    "Wedding Peach",
+    4,
+    "",
+    []
+   ],
+   [
+    "Pita-Ten",
+    4,
+    "",
+    []
+   ],
+   [
+    "Wish",
+    4,
+    "",
+    []
+   ],
+   [
+    "I'm Gonna Be an Angel!",
+    4,
+    "",
+    []
+   ],
+   [
+    "Angel Tales",
+    4,
+    "",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name an anime with yakuza",
+  "anime": "Yakuza",
+  "kami": [
+   "The Gokusen",
+   "2004 · TV"
+  ]
+ },
+ {
+  "q": "Name a master strategist",
+  "trait": [
+   "strategist"
+  ],
+  "kami": [
+   "Lakan",
+   "The Apothecary Diaries"
+  ],
+  "answers": [
+   [
+    "Narsus",
+    4,
+    "The Heroic Legend of Arslan",
+    []
+   ],
+   [
+    "Sengoku",
+    4,
+    "ONE PIECE",
+    []
+   ],
+   [
+    "Shikaku Nara",
+    4,
+    "Naruto: Shippuden",
+    []
+   ]
+  ]
+ }
+]

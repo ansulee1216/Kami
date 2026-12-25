@@ -1,0 +1,1415 @@
+{
+ "date": "2026-12-25",
+ "items": [
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Dragon Ball",
+   "evidence": "https://www.ranker.com/list/anime-about-aliens",
+   "note": "Goku is a Saiyan, Piccolo a Namekian",
+   "tag": "Aliens",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Gurren Lagann",
+   "evidence": "https://www.ranker.com/list/anime-about-aliens",
+   "note": "Anti-Spiral alien race",
+   "tag": "Aliens",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "DARLING in the FRANXX",
+   "evidence": "https://www.ranker.com/list/anime-about-aliens",
+   "note": "VIRM alien invaders",
+   "tag": "Aliens",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "INUYASHIKI LAST HERO",
+   "evidence": "https://www.ranker.com/list/anime-about-aliens",
+   "note": "Rebuilt as a machine by aliens",
+   "tag": "Aliens",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Trigun",
+   "evidence": "https://www.ranker.com/list/anime-about-aliens",
+   "note": "Vash and Knives are non-human Plants; Stampede already accepted",
+   "tag": "Aliens",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Urusei Yatsura",
+   "evidence": "https://www.ranker.com/list/anime-about-aliens",
+   "note": "Lum, an oni alien",
+   "tag": "Aliens",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Urusei Yatsura (2022) Seasons 1 & 2",
+   "evidence": "https://www.ranker.com/list/anime-about-aliens",
+   "note": "Lum, an oni alien",
+   "tag": "Aliens",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Sgt. Frog",
+   "evidence": "https://www.ranker.com/list/anime-about-aliens",
+   "note": "Keronian alien invaders",
+   "tag": "Aliens",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Tenchi Muyo! Ryo-Ohki",
+   "evidence": "https://www.ranker.com/list/anime-about-aliens",
+   "note": "Ryoko, Ayeka and other aliens",
+   "tag": "Aliens",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Macross Frontier",
+   "evidence": "https://www.ranker.com/list/anime-about-aliens",
+   "note": "Vajra aliens",
+   "tag": "Aliens",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Macross Delta",
+   "evidence": "https://www.ranker.com/list/anime-about-aliens",
+   "note": "Protoculture / alien races",
+   "tag": "Aliens",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Macross 7",
+   "evidence": "https://www.ranker.com/list/anime-about-aliens",
+   "note": "Protodevlin aliens",
+   "tag": "Aliens",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Star Blazers: The Quest for Iscandar",
+   "evidence": "https://www.ranker.com/list/anime-about-aliens",
+   "note": "Space Battleship Yamato vs alien Gamilas",
+   "tag": "Aliens",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Gunbuster",
+   "evidence": "https://www.ranker.com/list/anime-about-aliens",
+   "note": "Space monster aliens",
+   "tag": "Aliens",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Eureka Seven",
+   "evidence": "https://www.ranker.com/list/anime-about-aliens",
+   "note": "Coralian alien life form",
+   "tag": "Aliens",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Knights of Sidonia",
+   "evidence": "https://www.ranker.com/list/anime-about-aliens",
+   "note": "Gauna aliens",
+   "tag": "Aliens",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "ULTRAMAN",
+   "evidence": "https://www.ranker.com/list/anime-about-aliens",
+   "note": "Alien threats",
+   "tag": "Aliens",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "SSSS.GRIDMAN",
+   "evidence": "https://www.ranker.com/list/anime-about-aliens",
+   "note": "Alexis Kerib, an alien",
+   "tag": "Aliens",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Vandread",
+   "evidence": "https://www.ranker.com/list/anime-about-aliens",
+   "note": "Harvest alien threat",
+   "tag": "Aliens",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Muv-Luv Alternative",
+   "evidence": "https://www.ranker.com/list/anime-about-aliens",
+   "note": "BETA aliens",
+   "tag": "Aliens",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Tokyo Mew Mew",
+   "evidence": "https://www.ranker.com/list/anime-about-aliens",
+   "note": "Kish and the alien Cyniclons",
+   "tag": "Aliens",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "TOKYO MEW MEW NEW",
+   "evidence": "https://www.ranker.com/list/anime-about-aliens",
+   "note": "Alien antagonists",
+   "tag": "Aliens",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Nadia: The Secret of Blue Water",
+   "evidence": "https://www.ranker.com/list/anime-about-aliens",
+   "note": "Atlanteans were aliens",
+   "tag": "Aliens",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Mobile Suit Gundam 00 the Movie: A Wakening of the Trailblazer",
+   "evidence": "https://www.ranker.com/list/anime-about-aliens",
+   "note": "ELS alien first contact",
+   "tag": "Aliens",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Space Runaway Ideon",
+   "evidence": "https://www.ranker.com/list/anime-about-aliens",
+   "note": "Buff Clan aliens",
+   "tag": "Aliens",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Kill la Kill",
+   "evidence": "https://www.ranker.com/list/anime-about-aliens",
+   "note": "Life Fibers are alien",
+   "tag": "Aliens",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Godzilla: Planet of the Monsters",
+   "evidence": "https://www.ranker.com/list/anime-about-aliens",
+   "note": "Exif and Bilusaludo aliens",
+   "tag": "Aliens",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Boruto: Naruto Next Generations",
+   "evidence": "https://www.ranker.com/list/anime-about-aliens",
+   "note": "Otsutsuki clan from space",
+   "tag": "Aliens",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "JoJo's Bizarre Adventure: Diamond is Unbreakable",
+   "evidence": "https://www.ranker.com/list/anime-about-aliens",
+   "note": "Mikitaka Hazekura, a self-proclaimed alien",
+   "tag": "Aliens",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Assassination Classroom Second Season",
+   "evidence": "https://www.ranker.com/list/anime-about-aliens",
+   "note": "Koro-sensei; season 1 already accepted",
+   "tag": "Aliens",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Harlock: Space Pirate",
+   "evidence": "https://www.ranker.com/list/anime-about-aliens",
+   "note": "Space opera with aliens",
+   "tag": "Aliens",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Galaxy Express 999",
+   "evidence": "https://www.ranker.com/list/anime-about-aliens",
+   "note": "Alien worlds and beings",
+   "tag": "Aliens",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Space Patrol Luluco",
+   "evidence": "https://www.ranker.com/list/anime-about-aliens",
+   "note": "Alien immigrants",
+   "tag": "Aliens",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Planet With",
+   "evidence": "https://www.ranker.com/list/anime-about-aliens",
+   "note": "Alien Nebula Weapons",
+   "tag": "Aliens",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Captain Earth",
+   "evidence": "https://www.ranker.com/list/anime-about-aliens",
+   "note": "Alien Kiltgang",
+   "tag": "Aliens",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Strike Witches",
+   "evidence": "https://www.ranker.com/list/anime-about-aliens",
+   "note": "Alien Neuroi",
+   "tag": "Aliens",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Evangelion: 3.0 You Can (Not) Redo",
+   "evidence": "https://www.ranker.com/list/anime-about-aliens",
+   "note": "Angels, like 1.0/2.0 already accepted",
+   "tag": "Aliens",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Evangelion: 3.0+1.0 Thrice Upon a Time",
+   "evidence": "https://www.ranker.com/list/anime-about-aliens",
+   "note": "Angels, like 1.0/2.0 already accepted",
+   "tag": "Aliens",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Super Dimension Fortress Macross",
+   "evidence": "https://myanimelist.net/featured/1587",
+   "note": "Zentradi alien invasion (1982)",
+   "tag": "Aliens",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Dr. Slump",
+   "evidence": "https://myanimelist.net/featured/1587",
+   "note": "Aliens like Nikochan visit Penguin Village",
+   "tag": "Aliens",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with aliens",
+   "kind": "anime",
+   "action": "add",
+   "name": "UFO Robo Grendizer",
+   "evidence": "https://myanimelist.net/featured/1587",
+   "note": "Vegan alien invaders",
+   "tag": "Aliens",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a cyberpunk anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Den-noh Coil",
+   "evidence": "https://www.fandomspot.com/best-cyberpunk-anime/",
+   "note": "Augmented-reality cyber city",
+   "tag": "Cyberpunk",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a cyberpunk anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "RD Sennou Chousashitsu",
+   "evidence": "https://www.fandomspot.com/best-cyberpunk-anime/",
+   "note": "Real Drive: cyberbrain diving",
+   "tag": "Cyberpunk",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a cyberpunk anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "DECA-DENCE",
+   "evidence": "https://www.fandomspot.com/best-cyberpunk-anime/",
+   "note": "Cyborgs run a dystopia",
+   "tag": "Cyberpunk",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a cyberpunk anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Ghost in the Shell: SAC_2045",
+   "evidence": "https://www.fandomspot.com/best-cyberpunk-anime/",
+   "note": "Ghost in the Shell series",
+   "tag": "Cyberpunk",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a cyberpunk anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Time of Eve",
+   "evidence": "https://www.fandomspot.com/best-cyberpunk-anime/",
+   "note": "Androids and society",
+   "tag": "Cyberpunk",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a cyberpunk anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Expelled From Paradise",
+   "evidence": "https://www.fandomspot.com/best-cyberpunk-anime/",
+   "note": "Digital uploaded humanity",
+   "tag": "Cyberpunk",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a cyberpunk anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Blade Runner: Black Lotus",
+   "evidence": "https://www.fandomspot.com/best-cyberpunk-anime/",
+   "note": "Blade Runner universe",
+   "tag": "Cyberpunk",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a cyberpunk anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "KOWLOON GENERIC ROMANCE",
+   "evidence": "https://www.fandomspot.com/best-cyberpunk-anime/",
+   "note": "Retro-future Kowloon, cloned reality",
+   "tag": "Cyberpunk",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a cyberpunk anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Mobile Police Patlabor",
+   "evidence": "https://www.fandomspot.com/best-cyberpunk-anime/",
+   "note": "Near-future police mecha; Patlabor movie already accepted",
+   "tag": "Cyberpunk",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a cyberpunk anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Gungrave",
+   "evidence": "https://www.fandomspot.com/best-cyberpunk-anime/",
+   "note": "Cyborg undead gangsters",
+   "tag": "Cyberpunk",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a cyberpunk anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Iria: Zeiram The Animation",
+   "evidence": "https://www.fandomspot.com/best-cyberpunk-anime/",
+   "note": "Sci-fi bounty hunter",
+   "tag": "Cyberpunk",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a cyberpunk anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Silent Möbius",
+   "evidence": "https://www.comicbasics.com/30-best-cyberpunk-anime-of-all-time-ranked/",
+   "note": "Cyberpunk Tokyo 2026 occult police",
+   "tag": "Cyberpunk",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a cyberpunk anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Goku Midnight Eye",
+   "evidence": "https://www.comicbasics.com/30-best-cyberpunk-anime-of-all-time-ranked/",
+   "note": "Cyber-eye detective OVA",
+   "tag": "Cyberpunk",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a cyberpunk anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "A.D. Police Files",
+   "evidence": "https://www.comicbasics.com/30-best-cyberpunk-anime-of-all-time-ranked/",
+   "note": "Bubblegum Crisis spinoff",
+   "tag": "Cyberpunk",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a cyberpunk anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Bubblegum Crash!",
+   "evidence": "https://www.comicbasics.com/30-best-cyberpunk-anime-of-all-time-ranked/",
+   "note": "Bubblegum Crisis sequel OVA",
+   "tag": "Cyberpunk",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a cyberpunk anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Appleseed Ex Machina",
+   "evidence": "https://www.comicbasics.com/30-best-cyberpunk-anime-of-all-time-ranked/",
+   "note": "Appleseed film",
+   "tag": "Cyberpunk",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with angels",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Devil is a Part-Timer!",
+   "evidence": "https://www.ranker.com/list/best-anime-about-angels/anna-lindwasser",
+   "note": "Archangels Sariel and Gabriel",
+   "tag": "Angels",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with angels",
+   "kind": "anime",
+   "action": "add",
+   "name": "Evangelion: 1.0 You Are (Not) Alone",
+   "evidence": "https://www.ranker.com/list/best-anime-about-angels/anna-lindwasser",
+   "note": "Angels attack",
+   "tag": "Angels",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with angels",
+   "kind": "anime",
+   "action": "add",
+   "name": "Evangelion: 2.0 You Can (Not) Advance",
+   "evidence": "https://www.ranker.com/list/best-anime-about-angels/anna-lindwasser",
+   "note": "Angels attack",
+   "tag": "Angels",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with angels",
+   "kind": "anime",
+   "action": "add",
+   "name": "Evangelion: 3.0 You Can (Not) Redo",
+   "evidence": "https://www.ranker.com/list/best-anime-about-angels/anna-lindwasser",
+   "note": "Angels",
+   "tag": "Angels",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with angels",
+   "kind": "anime",
+   "action": "add",
+   "name": "Evangelion: 3.0+1.0 Thrice Upon a Time",
+   "evidence": "https://www.ranker.com/list/best-anime-about-angels/anna-lindwasser",
+   "note": "Angels",
+   "tag": "Angels",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with angels",
+   "kind": "anime",
+   "action": "add",
+   "name": "Neon Genesis Evangelion: Death & Rebirth",
+   "evidence": "https://www.ranker.com/list/best-anime-about-angels/anna-lindwasser",
+   "note": "Angels",
+   "tag": "Angels",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with angels",
+   "kind": "anime",
+   "action": "add",
+   "name": "No Game, No Life",
+   "evidence": "https://www.ranker.com/list/best-anime-about-angels/anna-lindwasser",
+   "note": "Jibril, a Flügel angel",
+   "tag": "Angels",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with angels",
+   "kind": "anime",
+   "action": "add",
+   "name": "No Game, No Life Zero",
+   "evidence": "https://www.ranker.com/list/best-anime-about-angels/anna-lindwasser",
+   "note": "Flügel angels",
+   "tag": "Angels",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with angels",
+   "kind": "anime",
+   "action": "add",
+   "name": "Seraph of the End: Vampire Reign",
+   "evidence": "https://www.ranker.com/list/best-anime-about-angels/anna-lindwasser",
+   "note": "Seraph angels",
+   "tag": "Angels",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with angels",
+   "kind": "anime",
+   "action": "add",
+   "name": "Seraph of the End: Battle in Nagoya",
+   "evidence": "https://www.ranker.com/list/best-anime-about-angels/anna-lindwasser",
+   "note": "Seraph angels",
+   "tag": "Angels",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with angels",
+   "kind": "anime",
+   "action": "add",
+   "name": "Shaman King",
+   "evidence": "https://www.ranker.com/list/best-anime-about-angels/anna-lindwasser",
+   "note": "X-Laws' angels",
+   "tag": "Angels",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with angels",
+   "kind": "anime",
+   "action": "add",
+   "name": "SHAMAN KING (2021)",
+   "evidence": "https://www.ranker.com/list/best-anime-about-angels/anna-lindwasser",
+   "note": "X-Laws' angels",
+   "tag": "Angels",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with angels",
+   "kind": "anime",
+   "action": "add",
+   "name": "Chainsaw Man",
+   "evidence": "https://www.ranker.com/list/best-anime-about-angels/anna-lindwasser",
+   "note": "Angel Devil",
+   "tag": "Angels",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with angels",
+   "kind": "anime",
+   "action": "add",
+   "name": "Dragon Ball Super",
+   "evidence": "https://www.ranker.com/list/best-anime-about-angels/anna-lindwasser",
+   "note": "Whis and the angels",
+   "tag": "Angels",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with angels",
+   "kind": "anime",
+   "action": "add",
+   "name": "Oh! My Goddess (TV)",
+   "evidence": "https://www.ranker.com/list/best-anime-about-angels/anna-lindwasser",
+   "note": "Goddesses' angels like Holy Bell",
+   "tag": "Angels",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with angels",
+   "kind": "anime",
+   "action": "add",
+   "name": "Oh! My Goddess",
+   "evidence": "https://www.ranker.com/list/best-anime-about-angels/anna-lindwasser",
+   "note": "Goddesses' angels",
+   "tag": "Angels",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with angels",
+   "kind": "anime",
+   "action": "add",
+   "name": "D.N.Angel",
+   "evidence": "https://www.ranker.com/list/best-anime-about-angels/anna-lindwasser",
+   "note": "Dark, angel-winged phantom thief",
+   "tag": "Angels",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with angels",
+   "kind": "anime",
+   "action": "add",
+   "name": "Trinity Blood",
+   "evidence": "https://www.ranker.com/list/best-anime-about-angels/anna-lindwasser",
+   "note": "Angel-themed church vs vampires",
+   "tag": "Angels",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with angels",
+   "kind": "anime",
+   "action": "add",
+   "name": "Angel's 3Piece!",
+   "evidence": "https://www.ranker.com/list/best-anime-about-angels/anna-lindwasser",
+   "note": "Angel motif",
+   "tag": "Angels",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with angels",
+   "kind": "anime",
+   "action": "add",
+   "name": "Wedding Peach",
+   "evidence": "https://honeysanime.com/top-10-angel-anime-best-recommendations",
+   "note": "Love Angels",
+   "tag": "Angels",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with angels",
+   "kind": "anime",
+   "action": "add",
+   "name": "Pita-Ten",
+   "evidence": "https://honeysanime.com/top-10-angel-anime-best-recommendations",
+   "note": "Angel Misha",
+   "tag": "Angels",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with angels",
+   "kind": "anime",
+   "action": "add",
+   "name": "Wish",
+   "evidence": "https://honeysanime.com/top-10-angel-anime-best-recommendations",
+   "note": "CLAMP angel Kohaku",
+   "tag": "Angels",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with angels",
+   "kind": "anime",
+   "action": "add",
+   "name": "I'm Gonna Be an Angel!",
+   "evidence": "https://honeysanime.com/top-10-angel-anime-best-recommendations",
+   "note": "Angel trainee Noelle",
+   "tag": "Angels",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with angels",
+   "kind": "anime",
+   "action": "add",
+   "name": "Angel Tales",
+   "evidence": "https://honeysanime.com/top-10-angel-anime-best-recommendations",
+   "note": "Guardian angels",
+   "tag": "Angels",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with yakuza",
+   "kind": "anime",
+   "action": "add",
+   "name": "Tokyo Godfathers",
+   "evidence": "https://www.fandomspot.com/best-yakuza-gang-anime/",
+   "note": "Yakuza boss and wedding subplot",
+   "tag": "Yakuza",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with yakuza",
+   "kind": "anime",
+   "action": "add",
+   "name": "Ikebukuro West Gate Park",
+   "evidence": "https://www.fandomspot.com/best-yakuza-gang-anime/",
+   "note": "Yakuza Saru and gangs",
+   "tag": "Yakuza",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with yakuza",
+   "kind": "anime",
+   "action": "add",
+   "name": "Showa Genroku Rakugo Shinju",
+   "evidence": "https://www.fandomspot.com/best-yakuza-gang-anime/",
+   "note": "Yotaro is an ex-yakuza",
+   "tag": "Yakuza",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with yakuza",
+   "kind": "anime",
+   "action": "add",
+   "name": "Durarara!! X2 The Third Arc",
+   "evidence": "https://www.fandomspot.com/best-yakuza-gang-anime/",
+   "note": "Awakusu-kai yakuza",
+   "tag": "Yakuza",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "add",
+   "name": "Kongming Zhuge",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/TheStrategist/AnimeAndManga",
+   "note": "The legendary strategist",
+   "show": "Ya Boy Kongming!",
+   "trait": "strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "add",
+   "name": "Shiroe",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/TheStrategist/AnimeAndManga",
+   "note": "'Villain in Glasses' strategist",
+   "show": "Log Horizon",
+   "trait": "strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "add",
+   "name": "Light Yagami",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/TheStrategist/AnimeAndManga",
+   "note": "",
+   "show": "Death Note",
+   "trait": "strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "add",
+   "name": "L Lawliet",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/TheStrategist/AnimeAndManga",
+   "note": "",
+   "show": "Death Note",
+   "trait": "strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "add",
+   "name": "Nate River",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/TheStrategist/AnimeAndManga",
+   "note": "Near",
+   "show": "Death Note",
+   "trait": "strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "add",
+   "name": "Schneizel el Britannia",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/TheStrategist/AnimeAndManga",
+   "note": "Britannia's prime minister and tactician",
+   "show": "Code Geass: Lelouch of the Rebellion",
+   "trait": "strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "add",
+   "name": "Osamu Dazai",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/TheStrategist/AnimeAndManga",
+   "note": "Master planner",
+   "show": "Bungo Stray Dogs",
+   "trait": "strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "add",
+   "name": "Fyodor Dostoyevsky",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/TheStrategist/AnimeAndManga",
+   "note": "Mastermind",
+   "show": "Bungo Stray Dogs 2",
+   "trait": "strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "add",
+   "name": "Demiurge",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/TheStrategist/AnimeAndManga",
+   "note": "Ainz's strategist",
+   "show": "Overlord",
+   "trait": "strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "add",
+   "name": "Momonga",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/TheStrategist/AnimeAndManga",
+   "note": "Ainz Ooal Gown",
+   "show": "Overlord",
+   "trait": "strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "add",
+   "name": "Paul von Oberstein",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/TheStrategist/AnimeAndManga",
+   "note": "Chief of staff",
+   "show": "Legend of the Galactic Heroes",
+   "trait": "strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "add",
+   "name": "Roy Mustang",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/TheStrategist/AnimeAndManga",
+   "note": "Military tactician",
+   "show": "Fullmetal Alchemist: Brotherhood",
+   "trait": "strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "add",
+   "name": "Sousuke Aizen",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/TheStrategist/AnimeAndManga",
+   "note": "Mastermind",
+   "show": "Bleach",
+   "trait": "strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "add",
+   "name": "Kisuke Urahara",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/TheStrategist/AnimeAndManga",
+   "note": "Schemer/planner",
+   "show": "Bleach",
+   "trait": "strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "add",
+   "name": "Kaguya Shinomiya",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/TheStrategist/AnimeAndManga",
+   "note": "Battles of wits",
+   "show": "Kaguya-sama: Love is War",
+   "trait": "strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "add",
+   "name": "Miyuki Shirogane",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/TheStrategist/AnimeAndManga",
+   "note": "Battles of wits",
+   "show": "Kaguya-sama: Love is War",
+   "trait": "strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "add",
+   "name": "Kenma Kozume",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/TheStrategist/AnimeAndManga",
+   "note": "Nekoma's brain",
+   "show": "HAIKYU!!",
+   "trait": "strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "add",
+   "name": "Tooru Oikawa",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/TheStrategist/AnimeAndManga",
+   "note": "Setter and tactician",
+   "show": "HAIKYU!!",
+   "trait": "strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "add",
+   "name": "Karma Akabane",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/TheStrategist/AnimeAndManga",
+   "note": "Class E's tactician",
+   "show": "Assassination Classroom",
+   "trait": "strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "add",
+   "name": "Tanya Degurechaff",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/TheStrategist/AnimeAndManga",
+   "note": "Military tactician",
+   "show": "Saga of Tanya the Evil",
+   "trait": "strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "add",
+   "name": "Vladilena Milizé",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/TheStrategist/AnimeAndManga",
+   "note": "Handler commanding the Spearhead",
+   "show": "86 EIGHTY-SIX",
+   "trait": "strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "add",
+   "name": "Shinoa Hiiragi",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/TheStrategist/AnimeAndManga",
+   "note": "Squad strategist",
+   "show": "Seraph of the End: Vampire Reign",
+   "trait": "strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "add",
+   "name": "Gen Asagiri",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/TheStrategist/AnimeAndManga",
+   "note": "Mentalist",
+   "show": "Dr. STONE",
+   "trait": "strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "add",
+   "name": "Izaya Orihara",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/TheStrategist/AnimeAndManga",
+   "note": "Manipulator",
+   "show": "Durarara!!",
+   "trait": "strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "add",
+   "name": "Kakeru Ryuuen",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/TheStrategist/AnimeAndManga",
+   "note": "Class C schemer",
+   "show": "Classroom of the Elite",
+   "trait": "strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "add",
+   "name": "Najenda",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/TheStrategist/AnimeAndManga",
+   "note": "Former general, Night Raid boss",
+   "show": "Akame ga Kill!",
+   "trait": "strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "add",
+   "name": "Mu Li",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/TheStrategist/AnimeAndManga",
+   "note": "Ri Boku, Zhao's great strategist",
+   "show": "Kingdom",
+   "trait": "strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "add",
+   "name": "Liao Diao He",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/TheStrategist/AnimeAndManga",
+   "note": "Ka Ryo Ten, strategist",
+   "show": "Kingdom",
+   "trait": "strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "add",
+   "name": "Sinbad",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/TheStrategist/AnimeAndManga",
+   "note": "",
+   "show": "Magi: The Labyrinth of Magic",
+   "trait": "strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "add",
+   "name": "Kazuya Souma",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/TheStrategist/AnimeAndManga",
+   "note": "",
+   "show": "How a Realist Hero Rebuilt the Kingdom",
+   "trait": "strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "add",
+   "name": "Chrollo Lucilfer",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/TheStrategist/AnimeAndManga",
+   "note": "Phantom Troupe planner",
+   "show": "Hunter x Hunter (2011)",
+   "trait": "strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "add",
+   "name": "Loid Forger",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/TheStrategist/AnimeAndManga",
+   "note": "Spy planner Twilight",
+   "show": "SPY x FAMILY",
+   "trait": "strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "add",
+   "name": "Seijuurou Akashi",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/TheStrategist/AnimeAndManga",
+   "note": "Captain and tactician",
+   "show": "Kuroko's Basketball",
+   "trait": "strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "add",
+   "name": "Kyouya Ootori",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/TheStrategist/AnimeAndManga",
+   "note": "The Shadow King",
+   "show": "Ouran High School Host Club",
+   "trait": "strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "add",
+   "name": "Narsus",
+   "evidence": "https://fictionhorizon.com/smartest-strategists-in-anime-ranked/",
+   "note": "Arslan's strategist",
+   "show": "The Heroic Legend of Arslan",
+   "trait": "strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "add",
+   "name": "Sengoku",
+   "evidence": "https://fictionhorizon.com/smartest-strategists-in-anime-ranked/",
+   "note": "'Sengoku the Buddha', the Marines' strategist",
+   "show": "ONE PIECE",
+   "trait": "strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "add",
+   "name": "Shikaku Nara",
+   "evidence": "https://fictionhorizon.com/smartest-strategists-in-anime-ranked/",
+   "note": "Jonin commander, strategist",
+   "show": "Naruto: Shippuden",
+   "trait": "strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "remove",
+   "name": "Sanae Furukawa",
+   "show": "Clannad",
+   "trait": "strategist",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/TheStrategist/AnimeAndManga",
+   "note": "Nagisa's mother, a baker/teacher, not a strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "remove",
+   "name": "Elsa Granhiert",
+   "show": "Re:ZERO -Starting Life in Another World-",
+   "trait": "strategist",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/TheStrategist/AnimeAndManga",
+   "note": "An assassin, not a strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a master strategist",
+   "kind": "character",
+   "action": "remove",
+   "name": "Entoma Vasilissa Zeta",
+   "show": "Overlord",
+   "trait": "strategist",
+   "evidence": "https://tvtropes.org/pmwiki/pmwiki.php/TheStrategist/AnimeAndManga",
+   "note": "A Pleiades maid, not a strategist",
+   "accepts": [
+    "strategist"
+   ],
+   "result": "will remove"
+  }
+ ]
+}
