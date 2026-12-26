@@ -1,0 +1,126 @@
+[
+ {
+  "q": "Name an anime with youkai",
+  "anime": "Youkai",
+  "kami": [
+   "Kekkaishi",
+   "2006 · TV"
+  ],
+  "answers": [
+   [
+    "Yokai Apartment Life",
+    4,
+    "",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name a war anime",
+  "anime": "War",
+  "kami": [
+   "Mobile Suit Gundam: The 08th MS Team",
+   "1996 · OVA"
+  ],
+  "answers": [
+   [
+    "Zipang",
+    4,
+    "",
+    []
+   ],
+   [
+    "Super Dimension Fortress Macross",
+    4,
+    "",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name an anime with elves",
+  "anime": "Elf",
+  "kami": [
+   "Otaku Elf",
+   "2023 · TV"
+  ],
+  "answers": [
+   [
+    "Interspecies Reviewers",
+    4,
+    "",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name a green-haired character",
+  "trait": [
+   "green hair"
+  ],
+  "kami": [
+   "Ranka Lee",
+   "Macross Frontier"
+  ],
+  "answers": [
+   [
+    "Nelliel Tu Odelschwanck",
+    4,
+    "Bleach",
+    []
+   ],
+   [
+    "Lettuce Midorikawa",
+    4,
+    "Tokyo Mew Mew",
+    []
+   ],
+   [
+    "Setsuna Meioh",
+    4,
+    "Sailor Moon",
+    []
+   ],
+   [
+    "Fuu",
+    4,
+    "Naruto: Shippuden",
+    []
+   ],
+   [
+    "Zetsu",
+    4,
+    "Naruto: Shippuden",
+    []
+   ],
+   [
+    "Eto Yoshimura",
+    4,
+    "Tokyo Ghoul:re",
+    []
+   ],
+   [
+    "Riveria Ljos Alf",
+    4,
+    "Is It Wrong to Try to Pick Up Girls in a Dungeon?",
+    []
+   ],
+   [
+    "Yusaku Kitamura",
+    4,
+    "Toradora!",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name a character who can defy gravity",
+  "trait": [
+   "can fly or levitate"
+  ],
+  "kami": [
+   "Videl",
+   "Dragon Ball Z"
+  ]
+ }
+]

@@ -1,0 +1,1437 @@
+{
+ "date": "2026-12-26",
+ "items": [
+  {
+   "q": "Name an anime with youkai",
+   "kind": "anime",
+   "action": "add",
+   "name": "Demon Slayer: Kimetsu no Yaiba",
+   "evidence": "known canon",
+   "note": "The demons are oni, classic youkai",
+   "tag": "Youkai",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with youkai",
+   "kind": "anime",
+   "action": "add",
+   "name": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
+   "evidence": "known canon",
+   "note": "The demons are oni, classic youkai",
+   "tag": "Youkai",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with youkai",
+   "kind": "anime",
+   "action": "add",
+   "name": "Demon Slayer: Kimetsu no Yaiba Entertainment District Arc",
+   "evidence": "known canon",
+   "note": "The demons are oni, classic youkai",
+   "tag": "Youkai",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with youkai",
+   "kind": "anime",
+   "action": "add",
+   "name": "Demon Slayer: Kimetsu no Yaiba Swordsmith Village Arc",
+   "evidence": "known canon",
+   "note": "The demons are oni, classic youkai",
+   "tag": "Youkai",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with youkai",
+   "kind": "anime",
+   "action": "add",
+   "name": "Demon Slayer: Kimetsu no Yaiba Mugen Train Arc",
+   "evidence": "known canon",
+   "note": "The demons are oni, classic youkai",
+   "tag": "Youkai",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with youkai",
+   "kind": "anime",
+   "action": "add",
+   "name": "Demon Slayer: Kimetsu no Yaiba Hashira Training Arc",
+   "evidence": "known canon",
+   "note": "The demons are oni, classic youkai",
+   "tag": "Youkai",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with youkai",
+   "kind": "anime",
+   "action": "add",
+   "name": "Princess Mononoke",
+   "evidence": "known canon",
+   "note": "Kodama and forest spirits",
+   "tag": "Youkai",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with youkai",
+   "kind": "anime",
+   "action": "add",
+   "name": "Beyond the Boundary",
+   "evidence": "known canon",
+   "note": "Youmu (yokai-like beings); Akihito is half-youmu",
+   "tag": "Youkai",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with youkai",
+   "kind": "anime",
+   "action": "add",
+   "name": "JUJUTSU KAISEN 0",
+   "evidence": "known canon",
+   "note": "Cursed spirits; same tag as JJK",
+   "tag": "Youkai",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with youkai",
+   "kind": "anime",
+   "action": "add",
+   "name": "Tokyo Ravens",
+   "evidence": "https://myanimelist.net/stacks/63259",
+   "note": "Yokai/onmyouji themes",
+   "tag": "Youkai",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with youkai",
+   "kind": "anime",
+   "action": "add",
+   "name": "Shaman King",
+   "evidence": "https://myanimelist.net/stacks/63259",
+   "note": "Yokai/onmyouji themes",
+   "tag": "Youkai",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with youkai",
+   "kind": "anime",
+   "action": "add",
+   "name": "Hell Girl",
+   "evidence": "https://myanimelist.net/stacks/63259",
+   "note": "Yokai/onmyouji themes",
+   "tag": "Youkai",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with youkai",
+   "kind": "anime",
+   "action": "add",
+   "name": "Sengoku Youko",
+   "evidence": "https://myanimelist.net/stacks/63259",
+   "note": "Yokai/onmyouji themes",
+   "tag": "Youkai",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with youkai",
+   "kind": "anime",
+   "action": "add",
+   "name": "GeGeGe no Kitaro",
+   "evidence": "https://www.cbr.com/best-yokai-anime-ranked/",
+   "note": "Yokai anime not in database",
+   "tag": "Youkai",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with youkai",
+   "kind": "anime",
+   "action": "add",
+   "name": "Yokai Apartment Life",
+   "evidence": "https://www.cbr.com/best-yokai-anime-ranked/",
+   "note": "Yokai anime not in database",
+   "tag": "Youkai",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a war anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Attack on Titan Final Season",
+   "evidence": "https://www.entoin.com/entertainment/best-war-anime",
+   "note": "Marley-Eldia war",
+   "tag": "War",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a war anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Attack on Titan Final Season Part 2",
+   "evidence": "https://www.entoin.com/entertainment/best-war-anime",
+   "note": "Marley-Eldia war",
+   "tag": "War",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a war anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Attack on Titan Final Season THE FINAL CHAPTERS Special 1",
+   "evidence": "https://www.entoin.com/entertainment/best-war-anime",
+   "note": "Marley-Eldia war",
+   "tag": "War",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a war anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Naruto: Shippuden",
+   "evidence": "https://www.entoin.com/entertainment/best-war-anime",
+   "note": "Fourth Great Ninja War",
+   "tag": "War",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a war anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Akame ga Kill!",
+   "evidence": "known canon",
+   "note": "Revolutionary civil war against the Empire",
+   "tag": "War",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a war anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Fate/stay night: Unlimited Blade Works 2nd Season",
+   "evidence": "known canon",
+   "note": "Holy Grail War; season 1 already accepted",
+   "tag": "War",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a war anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Sword Art Online: Alicization - War of Underworld",
+   "evidence": "https://www.entoin.com/entertainment/best-war-anime",
+   "note": "Part 2 already accepted",
+   "tag": "War",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a war anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Jormungand",
+   "evidence": "https://www.entoin.com/entertainment/best-war-anime",
+   "note": "",
+   "tag": "War",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a war anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Maquia: When the Promised Flower Blooms",
+   "evidence": "https://www.entoin.com/entertainment/best-war-anime",
+   "note": "",
+   "tag": "War",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a war anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Mobile Suit Gundam Hathaway",
+   "evidence": "known canon",
+   "note": "Gundam insurgency war",
+   "tag": "War",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a war anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Rurouni Kenshin OVA: Trust & Betrayal (Tsuioku-hen)",
+   "evidence": "known canon",
+   "note": "Bakumatsu war era",
+   "tag": "War",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a war anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Zipang",
+   "evidence": "https://myanimelist.net/stacks/11918",
+   "note": "War anime not in database",
+   "tag": "War",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a war anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Super Dimension Fortress Macross",
+   "evidence": "https://myanimelist.net/stacks/11918",
+   "note": "War anime not in database",
+   "tag": "War",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with elves",
+   "kind": "anime",
+   "action": "add",
+   "name": "Log Horizon",
+   "evidence": "https://www.fandomspot.com/anime-elf-characters/",
+   "note": "Marielle and the elf race",
+   "tag": "Elf",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with elves",
+   "kind": "anime",
+   "action": "add",
+   "name": "Black Clover",
+   "evidence": "https://www.fandomspot.com/anime-elf-characters/",
+   "note": "Licht and the Elf Tribe arc",
+   "tag": "Elf",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with elves",
+   "kind": "anime",
+   "action": "add",
+   "name": "Mushoku Tensei: Jobless Reincarnation",
+   "evidence": "known canon",
+   "note": "Sylphiette (quarter-elf), Elinalise; later seasons already accepted",
+   "tag": "Elf",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with elves",
+   "kind": "anime",
+   "action": "add",
+   "name": "Mushoku Tensei: Jobless Reincarnation Cour 2",
+   "evidence": "known canon",
+   "note": "Sylphiette (quarter-elf), Elinalise; later seasons already accepted",
+   "tag": "Elf",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with elves",
+   "kind": "anime",
+   "action": "add",
+   "name": "Is It Wrong to Try to Pick Up Girls in a Dungeon? II",
+   "evidence": "https://www.fandomspot.com/anime-elf-characters/",
+   "note": "Riveria, Lefiya, Ryuu; other seasons accepted",
+   "tag": "Elf",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with elves",
+   "kind": "anime",
+   "action": "add",
+   "name": "Is It Wrong to Try to Pick Up Girls in a Dungeon? III",
+   "evidence": "https://www.fandomspot.com/anime-elf-characters/",
+   "note": "Riveria, Lefiya, Ryuu; other seasons accepted",
+   "tag": "Elf",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with elves",
+   "kind": "anime",
+   "action": "add",
+   "name": "Overlord III",
+   "evidence": "https://www.fandomspot.com/anime-elf-characters/",
+   "note": "Aura and Mare are dark elves; Overlord I/II accepted",
+   "tag": "Elf",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with elves",
+   "kind": "anime",
+   "action": "add",
+   "name": "Overlord IV",
+   "evidence": "https://www.fandomspot.com/anime-elf-characters/",
+   "note": "Aura and Mare are dark elves; Overlord I/II accepted",
+   "tag": "Elf",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with elves",
+   "kind": "anime",
+   "action": "add",
+   "name": "That Time I Got Reincarnated as a Slime",
+   "evidence": "known canon",
+   "note": "Elves at the Dwargon club; later seasons",
+   "tag": "Elf",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with elves",
+   "kind": "anime",
+   "action": "add",
+   "name": "Seirei Gensouki: Spirit Chronicles",
+   "evidence": "known canon",
+   "note": "High elf Orphia and the elf village",
+   "tag": "Elf",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with elves",
+   "kind": "anime",
+   "action": "add",
+   "name": "Kuma Kuma Kuma Bear",
+   "evidence": "known canon",
+   "note": "Elf adventurer Luimin",
+   "tag": "Elf",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with elves",
+   "kind": "anime",
+   "action": "add",
+   "name": "Peter Grill and the Philosopher's Time",
+   "evidence": "known canon",
+   "note": "Elf Luvelia; Super Extra already accepted",
+   "tag": "Elf",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with elves",
+   "kind": "anime",
+   "action": "add",
+   "name": "Interspecies Reviewers",
+   "evidence": "https://www.fandomspot.com/anime-elf-characters/",
+   "note": "Zel is an elf; not in database",
+   "tag": "Elf",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a green-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Gon Freecss",
+   "show": "Hunter x Hunter (2011)",
+   "evidence": "https://www.fandomspot.com/green-haired-anime-characters/",
+   "note": "Dark green hair (listed #2 on green-haired lists)",
+   "trait": "green hair",
+   "accepts": [
+    "green hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a green-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Maki Zenin",
+   "show": "JUJUTSU KAISEN",
+   "evidence": "https://www.fandomspot.com/green-haired-anime-characters/",
+   "note": "Dark green hair",
+   "trait": "green hair",
+   "accepts": [
+    "green hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a green-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Mai Zenin",
+   "show": "JUJUTSU KAISEN",
+   "evidence": "https://www.fandomspot.com/green-haired-anime-characters/",
+   "note": "Twin of Maki, dark green hair",
+   "trait": "green hair",
+   "accepts": [
+    "green hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a green-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Phosphophyllite",
+   "show": "Land of the Lustrous",
+   "evidence": "https://www.fandomspot.com/green-haired-anime-characters/",
+   "note": "Mint-green hair",
+   "trait": "green hair",
+   "accepts": [
+    "green hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a green-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Muichirou Tokitou",
+   "show": "Demon Slayer: Kimetsu no Yaiba",
+   "evidence": "https://www.fandomspot.com/green-haired-anime-characters/",
+   "note": "Black hair fading to mint green, like Mitsuri's pink/green",
+   "trait": "green hair",
+   "accepts": [
+    "green hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a green-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Yotsugi Ononoki",
+   "show": "Nisemonogatari",
+   "evidence": "https://www.fandomspot.com/green-haired-anime-characters/",
+   "note": "Green hair",
+   "trait": "green hair",
+   "accepts": [
+    "green hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a green-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Toto Sakigami",
+   "show": "Deadman Wonderland",
+   "evidence": "https://www.fandomspot.com/green-haired-anime-characters/",
+   "note": "Green hair",
+   "trait": "green hair",
+   "accepts": [
+    "green hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a green-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Shion Sonozaki",
+   "show": "When They Cry",
+   "evidence": "https://www.fandomspot.com/green-haired-anime-characters/",
+   "note": "Green hair",
+   "trait": "green hair",
+   "accepts": [
+    "green hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a green-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Mion Sonozaki",
+   "show": "When They Cry",
+   "evidence": "https://www.fandomspot.com/green-haired-anime-characters/",
+   "note": "Green hair, twin of Shion",
+   "trait": "green hair",
+   "accepts": [
+    "green hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a green-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Tsuruya",
+   "show": "The Melancholy of Haruhi Suzumiya",
+   "evidence": "https://www.fandomspot.com/green-haired-anime-characters/",
+   "note": "Long green hair",
+   "trait": "green hair",
+   "accepts": [
+    "green hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a green-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Tsubomi Kido",
+   "show": "Mekakucity Actors",
+   "evidence": "https://www.fandomspot.com/green-haired-anime-characters/",
+   "note": "Green hair",
+   "trait": "green hair",
+   "accepts": [
+    "green hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a green-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Minami Iwasaki",
+   "show": "Lucky☆Star",
+   "evidence": "https://www.fandomspot.com/green-haired-anime-characters/",
+   "note": "Mint-green hair",
+   "trait": "green hair",
+   "accepts": [
+    "green hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a green-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Mio Naganohara",
+   "show": "Nichijou - My Ordinary Life",
+   "evidence": "https://www.fandomspot.com/green-haired-anime-characters/",
+   "note": "Green hair",
+   "trait": "green hair",
+   "accepts": [
+    "green hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a green-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Gilda",
+   "show": "The Promised Neverland",
+   "evidence": "https://www.fandomspot.com/green-haired-anime-characters/",
+   "note": "Green hair",
+   "trait": "green hair",
+   "accepts": [
+    "green hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a green-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Natsumi",
+   "show": "Date A Live III",
+   "evidence": "https://www.fandomspot.com/green-haired-anime-characters/",
+   "note": "Green hair",
+   "trait": "green hair",
+   "accepts": [
+    "green hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a green-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Jae-ha",
+   "show": "Yona of the Dawn",
+   "evidence": "https://www.fandomspot.com/green-haired-anime-characters/",
+   "note": "Green Dragon, green hair",
+   "trait": "green hair",
+   "accepts": [
+    "green hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a green-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Ryoma Echizen",
+   "show": "The Prince of Tennis",
+   "evidence": "https://www.fandomspot.com/green-haired-anime-characters/",
+   "note": "Dark green hair",
+   "trait": "green hair",
+   "accepts": [
+    "green hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a green-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Bartolomeo",
+   "show": "ONE PIECE",
+   "evidence": "https://www.fandomspot.com/green-haired-anime-characters/",
+   "note": "Green hair",
+   "trait": "green hair",
+   "accepts": [
+    "green hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a green-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Hatsune Miku",
+   "show": "",
+   "evidence": "https://www.fandomspot.com/green-haired-anime-characters/",
+   "note": "Teal-green twin tails",
+   "trait": "green hair",
+   "accepts": [
+    "green hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a green-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Eureka",
+   "show": "Eureka Seven",
+   "evidence": "https://www.fandomspot.com/green-haired-anime-characters/",
+   "note": "Teal-green hair",
+   "trait": "green hair",
+   "accepts": [
+    "green hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a green-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Nelliel Tu Odelschwanck",
+   "show": "Bleach",
+   "evidence": "https://www.fandomspot.com/green-haired-anime-characters/",
+   "note": "Green hair; not in database",
+   "trait": "green hair",
+   "accepts": [
+    "green hair"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a green-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Lettuce Midorikawa",
+   "show": "Tokyo Mew Mew",
+   "evidence": "https://www.fandomspot.com/green-haired-anime-characters/",
+   "note": "Green hair; not in database",
+   "trait": "green hair",
+   "accepts": [
+    "green hair"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a green-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Setsuna Meioh",
+   "show": "Sailor Moon",
+   "evidence": "https://www.fandomspot.com/green-haired-anime-characters/",
+   "note": "Sailor Pluto, dark green hair; not in database",
+   "trait": "green hair",
+   "accepts": [
+    "green hair"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a green-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Fuu",
+   "show": "Naruto: Shippuden",
+   "evidence": "https://www.fandomspot.com/green-haired-anime-characters/",
+   "note": "Seven-Tails jinchuriki, mint hair; not in database",
+   "trait": "green hair",
+   "accepts": [
+    "green hair"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a green-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Zetsu",
+   "show": "Naruto: Shippuden",
+   "evidence": "https://www.fandomspot.com/green-haired-anime-characters/",
+   "note": "Green hair; not in database",
+   "trait": "green hair",
+   "accepts": [
+    "green hair"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a green-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Eto Yoshimura",
+   "show": "Tokyo Ghoul:re",
+   "evidence": "https://www.fandomspot.com/green-haired-anime-characters/",
+   "note": "Dark green hair; not in database",
+   "trait": "green hair",
+   "accepts": [
+    "green hair"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a green-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Riveria Ljos Alf",
+   "show": "Is It Wrong to Try to Pick Up Girls in a Dungeon?",
+   "evidence": "https://www.fandomspot.com/green-haired-anime-characters/",
+   "note": "Green hair; not in database",
+   "trait": "green hair",
+   "accepts": [
+    "green hair"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a green-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Yusaku Kitamura",
+   "show": "Toradora!",
+   "evidence": "https://www.fandomspot.com/green-haired-anime-characters/",
+   "note": "Listed among green-haired characters; not in database",
+   "trait": "green hair",
+   "accepts": [
+    "green hair"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Ainz Ooal Gown",
+   "show": "Overlord",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Fly spell",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Donquixote Doflamingo",
+   "show": "ONE PIECE",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Flies using strings on clouds",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Deidara",
+   "show": "Naruto",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Rides clay birds",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Katsuki Bakugou",
+   "show": "My Hero Academia",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Explosion-propelled flight",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Izuku Midoriya",
+   "show": "My Hero Academia",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Float quirk",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Madara Uchiha",
+   "show": "Naruto: Shippuden",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Levitates with Six Paths power",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Pain",
+   "show": "Naruto",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Deva Path floats above Konoha",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Naruto Uzumaki",
+   "show": "Naruto",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Flies in Six Paths Sage Mode",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Gaara",
+   "show": "Naruto",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Flies on sand",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Albedo",
+   "show": "Overlord",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Winged, flies",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Rias Gremory",
+   "show": "High School DxD",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Devil wings",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Akeno Himejima",
+   "show": "High School DxD",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Devil wings",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Kanna Kamui",
+   "show": "Miss Kobayashi's Dragon Maid",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Dragon, flies",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Tohru",
+   "show": "Miss Kobayashi's Dragon Maid",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Dragon, flies",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Lucoa",
+   "show": "Miss Kobayashi's Dragon Maid",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Dragon goddess, flies",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Ulquiorra Cifer",
+   "show": "Bleach",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Resurrección wings",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Sousuke Aizen",
+   "show": "Bleach",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Floats in the air",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Toushirou Hitsugaya",
+   "show": "Bleach",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Ice-wing Bankai flight",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Kaworu Nagisa",
+   "show": "Neon Genesis Evangelion",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Levitates in Terminal Dogma",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Hanako",
+   "show": "Toilet-bound Hanako-kun",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Ghost, floats",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Momo Ayase",
+   "show": "DAN DA DAN",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Psychokinesis flight",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Sinbad",
+   "show": "Magi: The Labyrinth of Magic",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Djinn Equip flight",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Kazuto Kirigaya",
+   "show": "Sword Art Online",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "ALO wings",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Asuna Yuuki",
+   "show": "Sword Art Online",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "ALO wings",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Leafa",
+   "show": "Sword Art Online",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Sylph flier in ALO",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Krillin",
+   "show": "Dragon Ball Z",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Bukujutsu flight",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Android 18",
+   "show": "Dragon Ball Z",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Flies",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Android 17",
+   "show": "Dragon Ball Z",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Flies",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Cell",
+   "show": "Dragon Ball Z",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Flies",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Majin Buu",
+   "show": "Dragon Ball Z",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Flies",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Tien Shinhan",
+   "show": "Dragon Ball Z",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Flies",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Yamcha",
+   "show": "Dragon Ball Z",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Flies",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Beerus",
+   "show": "Dragon Ball Super",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Flies",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Whis",
+   "show": "Dragon Ball Super",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Flies",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Zamasu",
+   "show": "Dragon Ball Super",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Flies",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Goku Black",
+   "show": "Dragon Ball Super",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Flies",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Broly",
+   "show": "Dragon Ball Super: Broly",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Flies",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Dimple",
+   "show": "Mob Psycho 100",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Floating spirit",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Yuno",
+   "show": "Black Clover",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Wind-magic flight",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Doraemon",
+   "show": "Doraemon",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Take-copter",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Kiss-shot Acerola-orion Heart-under-blade",
+   "show": "Bakemonogatari",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Vampire flight",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Endeavor",
+   "show": "My Hero Academia Season 2",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Flame-jet flight",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Jellal Fernandes",
+   "show": "Fairy Tail",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Meteor / flight magic",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Kaidou",
+   "show": "ONE PIECE",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Flies in dragon form",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can defy gravity",
+   "kind": "character",
+   "action": "add",
+   "name": "Sanji",
+   "show": "ONE PIECE",
+   "evidence": "https://www.sportskeeda.com/anime/anime-characters-can-fly",
+   "note": "Sky Walk",
+   "trait": "can fly or levitate",
+   "accepts": [
+    "can fly or levitate"
+   ],
+   "result": "already accepted"
+  }
+ ]
+}
