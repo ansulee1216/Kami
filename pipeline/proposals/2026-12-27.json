@@ -1,0 +1,88 @@
+[
+ {
+  "q": "Name a steampunk anime",
+  "anime": "Steampunk",
+  "kami": [
+   "Steamboy",
+   "2004 · MOVIE"
+  ],
+  "answers": [
+   [
+    "Steam Detectives",
+    4,
+    "",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name an anime with gambling",
+  "anime": "Gambling",
+  "kami": [
+   "Tohai - Ura Rate Mahjong Tohai Roku",
+   "2024 · TV"
+  ],
+  "answers": [
+   [
+    "Legend of the Gambler Tetsuya",
+    4,
+    "",
+    []
+   ],
+   [
+    "Mahjong Hishouden: Naki no Ryuu",
+    4,
+    "",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name an anime with spies",
+  "anime": "Espionage",
+  "kami": [
+   "Night Raid 1931",
+   "2010 · TV"
+  ],
+  "answers": [
+   [
+    "Najica Blitz Tactics",
+    4,
+    "",
+    []
+   ],
+   [
+    "009-1",
+    4,
+    "",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name an anime with werewolves",
+  "anime": "Werewolf",
+  "kami": [
+   "Princess Resurrection",
+   "2007 · TV"
+  ],
+  "answers": [
+   [
+    "Wolf Guy: Wolfen Crest",
+    4,
+    "",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name a character who cooks",
+  "trait": [
+   "cook"
+  ],
+  "kami": [
+   "Tonio Trussardi",
+   "JoJo's Bizarre Adventure: Diamond is Unbreakable"
+  ]
+ }
+]
