@@ -105,7 +105,7 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--pink);outline-o
 .adslot{margin:18px auto 0;min-height:100px;max-width:100%;overflow:hidden}
 </style>
 <script>if(/day=\d/.test(location.hash))document.documentElement.classList.add('arc')</script>
-<section id="arcStart" aria-label="Archive day"><div id="arcEp"></div><h1 id="arcDate"></h1><button id="arcGo"><span>Begin</span></button><button id="arcBack"><i>←</i> Back</button></section>
+<section id="arcStart" aria-label="Archive day"><div id="arcEp"></div><h1 id="arcDate"></h1><button id="arcGo">Begin</button><button id="arcBack">← Back</button></section>
 <section id="intro" class="ov box">
   <h1><span>神</span>KAMI</h1>
   <div class="tl">The daily anime ascent</div>
@@ -222,14 +222,11 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--pink);outline-o
 .streak svg{width:18px;height:20px;shape-rendering:crispEdges;flex:none}
 #intro .streak{margin:12px 0 0 12px;vertical-align:top;line-height:25px}
 #res .streak{display:flex;justify-content:center;font-size:17px;margin-top:18px}
-/* lively buttons: spring up and wobble under the cursor, squish when pressed */
-.acts button,#arcGo,#arcBack{position:relative;transition:translate .28s cubic-bezier(.3,1.9,.5,1),rotate .28s cubic-bezier(.3,1.9,.5,1),scale .16s ease-out,box-shadow .2s ease-out,background-color .2s}
-.acts button::after,#arcGo::after,#arcBack::after{content:"";position:absolute;inset:-4px -4px -12px}
-@media (hover:hover){.acts button:hover,#arcGo:hover,#arcBack:hover{translate:-2px -5px;rotate:-1.6deg;box-shadow:7px 10px 0 var(--ink);animation:jelly .5s ease-out}}
-.acts button:active,#arcGo:active,#arcBack:active,.acts button.press,#arcGo.press,#arcBack.press{translate:4px 4px!important;rotate:0deg!important;scale:1.04 .9;box-shadow:0 0 0 var(--ink)!important;animation:none!important;transition-duration:.07s}
-@keyframes jelly{0%{scale:1}25%{scale:1.09 .92}50%{scale:.95 1.06}75%{scale:1.03 .98}100%{scale:1}}
-.acts button.pri:hover{background:#ff6250}
-.acts button:not(.pri):hover{background:#ffe3ec}
+/* same feel as the home button: lifts a touch on hover, presses in on click */
+.acts button,#arcGo,#arcBack{transition:transform .1s,box-shadow .1s}
+.acts button:hover,#arcBack:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 var(--ink)}
+#arcGo:hover{transform:translate(-1px,-1px);box-shadow:6px 7px 0 var(--ink)}
+.acts button:active,#arcGo:active,#arcBack:active,.acts button.press,#arcBack.press{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}
 /* archive day: just the world, the date and Begin */
 #arcStart{position:fixed;inset:0;z-index:12;display:none;flex-direction:column;align-items:center;text-align:center;padding:max(13vh,70px) 16px 0;pointer-events:none}
 .arc #arcStart{display:flex}.arc #intro,.arc #hud{display:none!important}
@@ -238,13 +235,7 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--pink);outline-o
 #arcDate{margin:16px 0 0;font-weight:900;font-size:clamp(50px,13.4vw,132px);line-height:1;letter-spacing:-.02em;color:#fff;-webkit-text-stroke:clamp(7px,1.3vw,14px) var(--ink);paint-order:stroke fill;filter:drop-shadow(0 .07em 0 var(--ink));animation:pop .5s .06s cubic-bezier(.2,1.5,.4,1) both}
 #arcDate small{display:block;font-size:.42em;letter-spacing:.06em;color:var(--sun);margin-top:.16em;-webkit-text-stroke-width:clamp(5px,.9vw,10px)}
 #arcGo{margin-top:clamp(26px,5vh,48px);background:var(--red);color:#fff;font-weight:900;font-size:clamp(24px,3.4vw,34px);padding:14px 46px 16px;border:3px solid var(--ink);border-radius:20px;box-shadow:5px 6px 0 var(--ink)}
-#arcGo:hover{background:#ff6250}
-#arcGo span{display:inline-block;animation:bob 1.5s ease-in-out infinite}
-@keyframes bob{50%{transform:translateY(-3px)}}
 #arcBack{position:absolute;left:max(18px,env(safe-area-inset-left));bottom:max(20px,env(safe-area-inset-bottom));background:var(--paper);font-weight:800;font-size:18px;padding:11px 20px;min-height:48px;border:2.5px solid var(--ink);border-radius:15px;box-shadow:4px 4px 0 var(--ink)}
-#arcBack:hover{background:#ffe3ec}
-#arcBack i{display:inline-block;font-style:normal;transition:transform .25s cubic-bezier(.3,1.9,.5,1)}
-#arcBack:hover i{transform:translateX(-6px)}
 /* every valid answer, per question */
 .more{grid-column:2/4;justify-self:start;background:none;font-size:13px;font-weight:800;color:#2f6fd6;padding:4px 0;min-height:0}
 .alist{grid-column:1/4;max-height:230px;overflow:auto;background:var(--paper);border:2px solid #e4d6bf;border-radius:10px;padding:6px 10px;margin-top:4px;overscroll-behavior:contain}
