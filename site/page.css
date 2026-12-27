@@ -10,4 +10,18 @@ a{color:#2f6fd6}
 table{border-collapse:collapse;width:100%;margin:10px 0}
 th,td{text-align:left;padding:8px 10px;border-bottom:2px dashed #e4d6bf}
 th{font-weight:900}
+.arcsum{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 18px}
+.arcsum span{padding:6px 14px;background:#fff1c9;border:2px solid #241b30;border-radius:999px;font-weight:700;font-size:15px}
+.log{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:12px}
+.log a{display:flex;align-items:center;gap:14px;padding:12px 14px;background:#fff;color:inherit;text-decoration:none;border:2.5px solid #241b30;border-radius:14px;box-shadow:4px 4px 0 #241b30}
+.log a:hover{background:#fff7e0}
+.log a:active{transform:translate(2px,2px);box-shadow:2px 2px 0 #241b30}
+.log a:focus-visible{outline:3px solid #ff6f9c;outline-offset:3px}
+.log .n{flex:none;width:62px;padding:8px 0;text-align:center;background:#ff6f9c;color:#fff;font-weight:900;border-radius:9px}
+.log .d{flex:1;min-width:0;line-height:1.35}
+.log .d b{display:block;font-weight:800;font-size:18px}
+.log .d small{font-size:14px;color:#6b5f72}
+.log .go{flex:none;font-weight:800;color:#ef4b3a}
+.log .done .n{background:#241b30}
+.log .done .go{color:#2f6fd6}
 @media (max-width:720px){.page{margin:0;border-radius:0;border-left:0;border-right:0}}

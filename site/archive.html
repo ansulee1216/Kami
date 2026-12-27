@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Archive: play past anime trivia episodes — Kami</title>
+<link rel="canonical" href="https://kamianime.io/archive">
+<meta name="description" content="Missed a day of Kami? Play every past episode of the daily anime trivia game, each with its own five questions.">
+<link rel="stylesheet" href="/page.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9259861026678704" crossorigin="anonymous"></script>
+</head>
+<body>
+<main class="page">
+  <a class="back" id="home" href="/">← Back to Kami</a>
+  <h1>Archive</h1>
+  <p class="lead">Every past episode of Kami, ready to play. Pick a day to get the same five questions everyone had that day.</p>
+  <p class="meta">Archive days don't change today's rank or your streak. A new one is added when the day ends, at midnight in Los Angeles.</p>
+  <div class="arcsum" id="sum"></div>
+  <ul class="log" id="log"><li>Loading past episodes…</li></ul>
+  <p class="small"><a href="/about">How to play</a> · <a href="/privacy">Privacy policy</a></p>
+</main>
+<script>
+(async()=>{
+  const LAUNCH=Date.UTC(2026,11,13),$=id=>document.getElementById(id),log=$('log'),home=$('home').href.split('#')[0];
+  const p=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',year:'numeric',month:'numeric',day:'numeric'}).formatToParts(new Date()).map(x=>[x.type,+x.value]));
+  const now=Date.UTC(p.year,p.month-1,p.day);
+  let S;try{S=await(await fetch('data/schedule.json',{cache:'no-store'})).json()}catch(e){log.innerHTML='<li>The archive couldn’t load. Refresh the page to try again.</li>';return}
+  let L={};try{L=JSON.parse(localStorage.getItem('kami-log'))||{}}catch(e){}
+  try{const s=JSON.parse(localStorage.getItem('kami-day'));if(s&&s.d&&!(L[s.d]||{}).p)L[s.d]={...L[s.d],p:s.p}}catch(e){}
+  const rank=v=>v>=420?'KAMI Status':(v>=380?'SS':v>=300?'S':v>=200?'A':v>=100?'B':'C')+' Rank';
+  const days=Object.keys(S).map(k=>{const[y,m,d]=k.split('-').map(Number);return{k,t:Date.UTC(y,m-1,d)}}).filter(x=>x.t>=LAUNCH&&x.t<now).sort((a,b)=>b.t-a.t);
+  log.innerHTML='';let played=0,best=0;
+  for(const{k,t}of days){
+    const r=L[k]||{},has=r.p!=null||r.a!=null,top=Math.max(r.p||0,r.a||0);if(has){played++;best=Math.max(best,top)}
+    const li=document.createElement('li'),a=document.createElement('a'),n=document.createElement('span'),d=document.createElement('span'),b=document.createElement('b'),s=document.createElement('small'),g=document.createElement('span');
+    a.href=home+'#day='+k;if(has)a.className='done';n.className='n';n.textContent='第'+(Math.round((t-LAUNCH)/864e5)+1)+'話';d.className='d';g.className='go';
+    b.textContent=new Date(t).toLocaleDateString('en-US',{timeZone:'UTC',month:innerWidth<480?'short':'long',day:'numeric',year:'numeric'});
+    s.textContent=has?`Best: ${rank(top)}, ${top} pts`:new Date(t).toLocaleDateString('en-US',{timeZone:'UTC',weekday:innerWidth<480?'short':'long'})+' · not played';
+    g.textContent=has?'Replay':'Play →';d.append(b,s);a.append(n,d,g);li.append(a);log.append(li)}
+  if(!days.length){log.innerHTML='<li>No past episodes yet. Come back tomorrow.</li>';return}
+  for(const t of [`${played} of ${days.length} played`,...(played?[`Best: ${best} pts`]:[])]){const e=document.createElement('span');e.textContent=t;$('sum').append(e)}
+})();
+</script>
+</body>
+</html>

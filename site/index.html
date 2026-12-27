@@ -113,7 +113,7 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--pink);outline-o
   <button class="go" id="begin">Begin Today's Episode</button>
   <div class="legend" id="legend"></div>
   <div class="note" id="dbnote">How high will your anime knowledge take you? Test now!</div>
-  <div class="note links"><a href="about.html">How to play</a> · <a href="privacy.html">Privacy</a></div>
+  <div class="note links"><a href="/about">How to play</a> · <a href="/archive" id="lnkArc">Archive</a> · <a href="/privacy">Privacy</a></div>
 </section>
 
 <style>
@@ -245,7 +245,7 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--pink);outline-o
     <div id="vsTxt"></div>
   </div>
   <div class="rows" id="rows"></div>
-  <div class="acts"><button class="pri" id="share">Copy my results</button><button id="backToday" class="pri hide">← Today's results</button><button id="dive">Ascend More ↑</button><button id="again" class="hide">Replay (dev)</button></div>
+  <div class="acts"><button class="pri" id="share">Copy my results</button><button id="arcAgain" class="hide">Play this day again</button><button id="backToday" class="hide">Today's episode</button><button id="toArc">Archive</button><button id="again" class="hide">Replay (dev)</button></div>
   <div id="adRes" class="adslot hide" aria-label="Advertisement"></div>
   <div class="streak" id="stRes"></div>
   <div class="note hand" id="cd">next episode drops at midnight</div>
@@ -428,7 +428,7 @@ function curMatch(sc,txt){const t=norm(txt);if(t.length<2)return null;for(const 
 let DB=null,lastMiss=null;
 const TIER_A=r=>r<150?1:r<800?2:r<2500?3:4,TIER_C=r=>r<60?1:r<350?2:r<2500?3:4;
 /* daily question bank: character traits + anime tags */
-let SCENES=CUR,DAILY=CUR,DIVE=false;
+let SCENES=CUR,DAILY=CUR,DIVE=false,ARC=null;/* ARC = the archived day being played ("2026-12-22"), DIVE = not today's episode */
 const TRC={g:'wears glasses',s:'scar on face',f:'can fly or levitate',w:'fights with a sword',F:'fire powers',I:'ice powers',L:'lightning powers',t:'can transform',n:'not human',m:'wears a mask',h:'iconic hat',e:'animal ears',R:'red hair',W:'white or silver hair',P:'pink hair',B:'blue hair',Y:'blonde hair',k:'royalty',T:'teacher',v:'has been an antagonist'};
 /* a scene's tr can be a list of trait names, one trait name, or old one-letter codes ('g', 'FIL') */
 const trs=sc=>sc._tr||(sc._tr=Array.isArray(sc.tr)?sc.tr:(/^[A-Za-z]{1,4}$/.test(sc.tr)&&[...sc.tr].every(c=>TRC[c])?[...sc.tr].map(c=>TRC[c]):[sc.tr]));
@@ -585,12 +585,16 @@ const SFX=(()=>{let ac=null,master=null,on=true;try{on=localStorage.getItem('kam
       else tone(220,.03,.8,{type:'sawtooth',v:.04,to:1400})}}})();
 let i=0,power=0,res=[],tmr=null,left=30,busy=false,t0=0,lastSec=99,lastRank=null;
 function setPower(v){{const r=RANK(v);if(lastRank&&r!==lastRank&&v>0)setTimeout(()=>SFX.rankup(),380);lastRank=r}let c=+$('plv').textContent;const s=setInterval(()=>{c+=Math.max(1,Math.ceil((v-c)/6));if(c>=v){c=v;clearInterval(s)}$('plv').textContent=c},30);const p=$('plv');p.style.display='inline-block';p.classList.remove('pump');p.offsetWidth;p.classList.add('pump');$('gfill').style.width=Math.min(100,v/5)+'%';const r=RANK(v),e=$('emb');e.textContent=r;e.className='emb'+(r==='KAMI'?' kami':'');e.style.setProperty('color',ECOL[r],'important');$('rk').textContent=r==='KAMI'?'KAMI Status':r+' Rank'}
-/* practice rounds (Ascend More) never touch the daily result: say so, and keep today's rank in the header */
+/* archive days never touch the daily result: say so, and keep today's rank in the header */
 const dayRank=()=>saved&&saved.d===today?rankTxt(saved.p).replace(' Adventurer',''):null;
-function hudMode(){const d=DIVE&&dayRank();$('rkL').textContent=DIVE?'Practice'+(d?` · today: ${d}`:''):'Adventurer Rank';$('hud').classList.toggle('prac',DIVE);
-  $('hint').textContent=DIVE?(d?`Practice round. Your ${d} for today is safe.`:'Practice round. It doesn’t change today’s rank.'):'deeper cuts fly higher ↑'}
+const dayTxt=(d,o)=>{const[y,m,x]=d.split('-').map(Number);return new Date(Date.UTC(y,m-1,x)).toLocaleDateString('en-US',{timeZone:'UTC',...o})},dShort=d=>dayTxt(d,{month:'short',day:'numeric'}),dLong=d=>dayTxt(d,{month:'long',day:'numeric',year:'numeric'});
+function hudMode(){const d=ARC&&dayRank();$('rkL').textContent=ARC?'Archive · '+dShort(ARC)+(d?` · today: ${d.replace(/ (Rank|Status)$/,'')}`:''):'Adventurer Rank';$('hud').classList.toggle('prac',!!ARC);
+  $('hint').textContent=ARC?(d?`Archive day. Your ${d} for today is safe.`:'Archive day. Today’s episode is still waiting.'):'deeper cuts fly higher ↑'}
+/* kami-log: what you scored on each day. p = on the day itself, a = your best from the archive */
+const getLog=()=>{try{return JSON.parse(localStorage.getItem('kami-log'))||{}}catch(e){return{}}};
+function logDay(d,k,v){const L=getLog(),x=L[d]||(L[d]={});x[k]=k==='a'?Math.max(x.a||0,v):v;try{localStorage.setItem('kami-log',JSON.stringify(L))}catch(e){}return x}
 function start(){SFX.unlock();hudMode();SFX.start();lastRank='C';i=0;power=0;res=[];target=0;$('plv').textContent=0;$('gfill').style.width='0%';$('emb').textContent='C';$('emb').className='emb';$('emb').style.setProperty('color',ECOL.C,'important');$('rk').textContent='C Rank';['intro','res'].forEach(x=>$(x).classList.add('hide'));$('play').classList.remove('hide');$('bar').classList.remove('hide');$('sq').innerHTML=SCENES.map(()=>'<i class="dot"></i>').join('');next()}
-function next(){busy=false;const s=SCENES[i];if(i>0)SFX.scene();lastSec=99;$('lab').textContent=`${DIVE?'Practice':'Scene'} ${i+1} / ${SCENES.length}`;$('sq').children[i].className='dot on';
+function next(){busy=false;const s=SCENES[i];if(i>0)SFX.scene();lastSec=99;$('lab').textContent=`${ARC?dShort(ARC):'Scene'} ${ARC?'· ':''}${i+1} / ${SCENES.length}`;$('sq').children[i].className='dot on';
   const p=$('prompt');p.textContent=s.q;p.style.animation='none';p.offsetHeight;p.style.animation='';
   $('chipwrap').querySelectorAll('.chip').forEach(n=>n.remove());$('f').classList.remove('hide');
   clearWhy();const a=$('ans');a.value='';a.disabled=false;a.focus({preventScroll:true});
@@ -634,8 +638,9 @@ function gate(){$('bar').classList.add('hide');$('chipwrap').querySelectorAll('.
 $('seePL').addEventListener('click',()=>{$('seePL').classList.add('hide');SFX.reveal(power);finish()});
 function finish(){
   $('play').classList.add('hide');$('bar').classList.add('hide');$('seePL').classList.add('hide');$('res').classList.remove('hide');$('res').scrollTop=0;
-  $('share').classList.toggle('hide',DIVE);$('backToday').classList.toggle('hide',!DIVE);hudMode();$('vs').classList.toggle('hide',DIVE);$('dive').textContent=DIVE?'Ascend again ↑':'Ascend More ↑';
-  if(DIVE){$('resArc').textContent='Practice round';finishBody();const d=dayRank();$('resZone').textContent=(d?`Today’s rank is still ${d} (${saved.p} pts). `:'')+'Practice rounds aren’t saved.';return}
+  $('share').classList.toggle('hide',DIVE);['backToday','arcAgain'].forEach(x=>$(x).classList.toggle('hide',!ARC));$('toArc').textContent=ARC?'← Back to archive':'Archive';$('toArc').classList.toggle('pri',!!ARC);hudMode();$('vs').classList.toggle('hide',DIVE);
+  if(ARC){const b=logDay(ARC,'a',power).a;$('resArc').textContent='Archive · '+dLong(ARC);finishBody();$('resZone').textContent=`Reached: ${zone(power)}. Your best for this day: ${b} pts. Today’s rank and streak don’t change.`;return}
+  logDay(today,'p',power);
   if(st.last!==today){st.streak=arcDay();st.last=today;try{localStorage.setItem('kami-st',JSON.stringify(st))}catch(e){}}
   try{localStorage.setItem('kami-day',JSON.stringify({d:today,p:power,q:SCENES.map(s=>s.q),r:res.map(x=>[x.tier,x.e?x.e[0]:null,x.e?x.e[2]:null])}))}catch(e){}
   try{saved=JSON.parse(localStorage.getItem('kami-day'))||saved}catch(e){}
@@ -686,34 +691,40 @@ function compare(){const you=$('vsYou');you.style.left='0%';requestAnimationFram
     if(h.n<30)return;
     const bins=Array(25).fill(0);let below=0,eq=0;for(const[v,n]of Object.entries(h.c)){const p=+v;bins[Math.min(24,Math.floor(p/20))]+=n;if(p<power)below+=n;else if(p===power)eq+=n}
     drawVs(bins,(below+(eq-1)/2)/(h.n-1)*100,false)}).catch(()=>{})}
-/* Dive More: practice with questions that already appeared (doesn't count for streaks or the daily comparison) */
+/* every question since launch: lets a saved round find its own questions again if a day was edited */
 const LAUNCH='2026-12-13';
 function pastScenes(){const out=[],seen=new Set(),[y,m,d]=LAUNCH.split('-').map(Number),[ty,tm,td]=today.split('-').map(Number);
   for(let t=Date.UTC(y,m-1,d);t<=Date.UTC(ty,tm-1,td);t+=864e5){const D=new Date(t),k=D.getUTCFullYear()+'-'+(D.getUTCMonth()+1)+'-'+D.getUTCDate();for(const s of buildDay(k))if(!seen.has(s.q)){seen.add(s.q);out.push(s)}}
   return out}
-$('dive').addEventListener('click',()=>{SFX.unlock();const p=pastScenes();for(let k=p.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[p[k],p[j]]=[p[j],p[k]]}
-  DIVE=true;SCENES=p.slice(0,5);start()});
-$('backToday').addEventListener('click',()=>{DIVE=false;SCENES=DAILY;try{saved=JSON.parse(localStorage.getItem('kami-day'))}catch(e){}if(!saved)return;savedScenes();
-  power=saved.p;res=saved.r.map(([t,nm,sb],k)=>({tier:t,e:nm?[nm,t,sb||'']:null}));target=power*K;setPower(power);finish()});
+/* ---------- archive: index.html#day=2026-12-22 plays that day's own five questions ---------- */
+$('toArc').addEventListener('click',()=>{SFX.click();location.href=$('lnkArc').href});
+$('arcAgain').addEventListener('click',()=>{SFX.unlock();start()});
+$('backToday').addEventListener('click',()=>{location.href=location.pathname+location.search});
+addEventListener('hashchange',()=>{if(/day=/.test(location.hash)||ARC)location.reload()});
+function openArchive(){const m=location.hash.match(/day=(\d{4})-(\d{1,2})-(\d{1,2})/);if(!m)return;const d=`${m[1]}-${+m[2]}-${+m[3]}`;
+  if(isNaN(new Date(d+' 12:00'))||dd(LAUNCH,d)<0||dd(d,today)<1)return;ARC=d;DIVE=true;
+  const a=$('arcTxt');a.innerHTML='';const b=document.createElement('b');b.textContent=`第${dd(LAUNCH,d)+1}話`;a.append(b,`Archive · ${dLong(d)}`);
+  $('stIn').classList.add('hide');$('begin').textContent='Play This Day';$('dbnote').textContent='Archive days don’t change today’s rank or your streak.'}
 $('share').addEventListener('click',async()=>{const txt=`神 Kami · Day ${st.streak} Arc\n${rankTxt(power)} · ${power}/500\n${res.map(x=>EM[x.tier]).join('')}\n🔥 Day streak: ${liveStreak()}`;try{await navigator.clipboard.writeText(txt);toast('Copied — go flex it')}catch(e){toast('Copy blocked here')}});
 function toast(t){const n=$('toast');n.textContent=t;n.classList.add('on');setTimeout(()=>n.classList.remove('on'),1800)}
 let saved=null;try{saved=JSON.parse(localStorage.getItem('kami-day'))}catch(e){}
 const done=()=>saved&&saved.d===today&&location.hash!=='#dev';
 function lockIntro(){if(!done())return;const n=st.streak,a=$('arcTxt');a.innerHTML='';const b=document.createElement('b');b.textContent=`第${n}話`;a.append(b,`Episode complete · ${rankTxt(saved.p)}`);$('begin').textContent="See Today's Results";setPower(saved.p)}
-lockIntro();
+if(saved&&saved.d&&!(getLog()[saved.d]||{}).p)logDay(saved.d,'p',saved.p);
+openArchive();if(!ARC)lockIntro();
 const SPK='<svg viewBox="0 0 13 12" aria-hidden="true"><g fill="#241b30"><rect x="1" y="4" width="3" height="4"/><rect x="4" y="3" width="1" height="6"/><rect x="5" y="2" width="1" height="8"/><rect x="6" y="1" width="1" height="10"/></g><rect x="2" y="5" width="1" height="1" fill="#fff6e6"/>',SND_ON=SPK+'<g fill="#ff4f8b"><g class="w"><rect x="8" y="4" width="1" height="1"/><rect x="9" y="5" width="1" height="2"/><rect x="8" y="7" width="1" height="1"/></g><g class="w w2"><rect x="10" y="2" width="1" height="1"/><rect x="11" y="3" width="1" height="6"/><rect x="10" y="9" width="1" height="1"/></g></g></svg>',SND_OFF=SPK+'<g fill="#ef4b3a"><rect x="8" y="4" width="1" height="1"/><rect x="9" y="5" width="1" height="1"/><rect x="10" y="6" width="1" height="1"/><rect x="11" y="7" width="1" height="1"/><rect x="11" y="4" width="1" height="1"/><rect x="10" y="5" width="1" height="1"/><rect x="9" y="6" width="1" height="1"/><rect x="8" y="7" width="1" height="1"/></g></svg>';
 {const b=$('snd'),paint=()=>{b.innerHTML=SFX.on?SND_ON:SND_OFF;b.classList.toggle('on',SFX.on);b.setAttribute('aria-label',SFX.on?'Sound on':'Sound off')};paint();b.addEventListener('click',()=>{SFX.toggle();paint()})}
-document.addEventListener('click',ev=>{const t=ev.target.closest&&ev.target.closest('.more,#share,#backToday,#begin');if(t)SFX.click()},true);
+document.addEventListener('click',ev=>{const t=ev.target.closest&&ev.target.closest('.more,#share,#backToday,#arcAgain,#begin');if(t)SFX.click()},true);
 /* rounds saved before results stored their questions: if those answers don't fit today's questions
    (the day's questions changed after they played), drop the stale result and let them play today's episode */
-dbReady.then(()=>{if(!saved||saved.d!==today||saved.q)return;
+dbReady.then(()=>{if(ARC||!saved||saved.d!==today||saved.q)return;
   const bad=saved.r.some(([t,nm],k)=>nm&&(!SCENES[k]||!match(SCENES[k],nm)));lastMiss=null;if(!bad)return;
   saved=null;try{localStorage.removeItem('kami-day')}catch(e){}
   const n=st.streak||1,a=$('arcTxt');a.innerHTML='';const b=document.createElement('b');b.textContent=`第${n}話`;a.append(b,`Day ${n} Arc begins`);$('begin').textContent="Begin Today's Episode"});
 /* a saved result is shown with the questions it was played on, even if today's questions were edited afterwards */
 function savedScenes(){if(!saved.q||saved.q.every((q,k)=>SCENES[k]&&SCENES[k].q===q))return;const pool=[...SCENES,...pastScenes(),...CUR,...TQ.map(([t,q,st])=>({q,tr:t,st,a:[]})),...AQ.map(([tg,q])=>({q,k:'anime',rule:tg.startsWith('G:')?{genre:tg.slice(2)}:{tag:tg},a:[]}))];SCENES=saved.q.map(q=>pool.find(s=>s.q===q)||{q,a:[]})}
 function showSaved(){savedScenes();power=saved.p;res=saved.r.map(([t,nm,sb],k)=>({tier:t,e:nm?(SCENES[k].a.find(x=>x[0]===nm)||[nm,t,sb||'']):null}));$('intro').classList.add('hide');$('sq').innerHTML=res.map(x=>`<i class="dot t${x.tier}"></i>`).join('');trailTier=Math.max(1,...res.map(x=>x.tier));target=power*K;tau=420;setPower(power);setTimeout(finish,1600)}
-$('begin').addEventListener('click',()=>dbReady.then(()=>done()?showSaved():start()));
+$('begin').addEventListener('click',()=>dbReady.then(()=>{if(ARC){SCENES=buildDay(ARC);return start()}done()?showSaved():start()}));
 const dev=()=>$('again').classList.toggle('hide',location.hash!=='#dev');dev();addEventListener('hashchange',dev);
 setInterval(()=>{const q=ptParts(new Date()),d=Math.max(0,86400-((+q.hour%24)*3600+(+q.minute)*60+(+q.second))),p=x=>String(x).padStart(2,'0');$('cd').textContent=`next episode in ${p(Math.floor(d/3600))}:${p(Math.floor(d%3600/60))}:${p(d%60)}`},1000);$('again').addEventListener('click',()=>{DIVE=false;SCENES=DAILY;start()});
 }
