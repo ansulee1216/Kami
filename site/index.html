@@ -104,6 +104,8 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--pink);outline-o
 .note.links{margin-top:6px}.note.links a{color:var(--soft)}
 .adslot{margin:18px auto 0;min-height:100px;max-width:100%;overflow:hidden}
 </style>
+<script>if(/day=\d/.test(location.hash))document.documentElement.classList.add('arc')</script>
+<section id="arcStart" aria-label="Archive day"><div id="arcEp"></div><h1 id="arcDate"></h1><button id="arcGo"><span>Begin</span></button><button id="arcBack"><i>←</i> Back</button></section>
 <section id="intro" class="ov box">
   <h1><span>神</span>KAMI</h1>
   <div class="tl">The daily anime ascent</div>
@@ -220,6 +222,29 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--pink);outline-o
 .streak svg{width:18px;height:20px;shape-rendering:crispEdges;flex:none}
 #intro .streak{margin:12px 0 0 12px;vertical-align:top;line-height:25px}
 #res .streak{display:flex;justify-content:center;font-size:17px;margin-top:18px}
+/* lively buttons: spring up and wobble under the cursor, squish when pressed */
+.acts button,#arcGo,#arcBack{position:relative;transition:translate .28s cubic-bezier(.3,1.9,.5,1),rotate .28s cubic-bezier(.3,1.9,.5,1),scale .16s ease-out,box-shadow .2s ease-out,background-color .2s}
+.acts button::after,#arcGo::after,#arcBack::after{content:"";position:absolute;inset:-4px -4px -12px}
+@media (hover:hover){.acts button:hover,#arcGo:hover,#arcBack:hover{translate:-2px -5px;rotate:-1.6deg;box-shadow:7px 10px 0 var(--ink);animation:jelly .5s ease-out}}
+.acts button:active,#arcGo:active,#arcBack:active,.acts button.press,#arcGo.press,#arcBack.press{translate:4px 4px!important;rotate:0deg!important;scale:1.04 .9;box-shadow:0 0 0 var(--ink)!important;animation:none!important;transition-duration:.07s}
+@keyframes jelly{0%{scale:1}25%{scale:1.09 .92}50%{scale:.95 1.06}75%{scale:1.03 .98}100%{scale:1}}
+.acts button.pri:hover{background:#ff6250}
+.acts button:not(.pri):hover{background:#ffe3ec}
+/* archive day: just the world, the date and Begin */
+#arcStart{position:fixed;inset:0;z-index:12;display:none;flex-direction:column;align-items:center;text-align:center;padding:max(13vh,70px) 16px 0;pointer-events:none}
+.arc #arcStart{display:flex}.arc #intro,.arc #hud{display:none!important}
+#arcStart>*{pointer-events:auto}
+#arcEp{background:var(--pink);color:#fff;font-weight:900;font-size:clamp(17px,2.6vw,24px);padding:5px 18px;border:2.5px solid var(--ink);border-radius:10px;box-shadow:3px 3px 0 var(--ink);rotate:-3deg;animation:pop .45s cubic-bezier(.2,1.5,.4,1) both}
+#arcDate{margin:16px 0 0;font-weight:900;font-size:clamp(50px,13.4vw,132px);line-height:1;letter-spacing:-.02em;color:#fff;-webkit-text-stroke:clamp(7px,1.3vw,14px) var(--ink);paint-order:stroke fill;filter:drop-shadow(0 .07em 0 var(--ink));animation:pop .5s .06s cubic-bezier(.2,1.5,.4,1) both}
+#arcDate small{display:block;font-size:.42em;letter-spacing:.06em;color:var(--sun);margin-top:.16em;-webkit-text-stroke-width:clamp(5px,.9vw,10px)}
+#arcGo{margin-top:clamp(26px,5vh,48px);background:var(--red);color:#fff;font-weight:900;font-size:clamp(24px,3.4vw,34px);padding:14px 46px 16px;border:3px solid var(--ink);border-radius:20px;box-shadow:5px 6px 0 var(--ink)}
+#arcGo:hover{background:#ff6250}
+#arcGo span{display:inline-block;animation:bob 1.5s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-3px)}}
+#arcBack{position:absolute;left:max(18px,env(safe-area-inset-left));bottom:max(20px,env(safe-area-inset-bottom));background:var(--paper);font-weight:800;font-size:18px;padding:11px 20px;min-height:48px;border:2.5px solid var(--ink);border-radius:15px;box-shadow:4px 4px 0 var(--ink)}
+#arcBack:hover{background:#ffe3ec}
+#arcBack i{display:inline-block;font-style:normal;transition:transform .25s cubic-bezier(.3,1.9,.5,1)}
+#arcBack:hover i{transform:translateX(-6px)}
 /* every valid answer, per question */
 .more{grid-column:2/4;justify-self:start;background:none;font-size:13px;font-weight:800;color:#2f6fd6;padding:4px 0;min-height:0}
 .alist{grid-column:1/4;max-height:230px;overflow:auto;background:var(--paper);border:2px solid #e4d6bf;border-radius:10px;padding:6px 10px;margin-top:4px;overscroll-behavior:contain}
@@ -697,14 +722,18 @@ function pastScenes(){const out=[],seen=new Set(),[y,m,d]=LAUNCH.split('-').map(
   for(let t=Date.UTC(y,m-1,d);t<=Date.UTC(ty,tm-1,td);t+=864e5){const D=new Date(t),k=D.getUTCFullYear()+'-'+(D.getUTCMonth()+1)+'-'+D.getUTCDate();for(const s of buildDay(k))if(!seen.has(s.q)){seen.add(s.q);out.push(s)}}
   return out}
 /* ---------- archive: index.html#day=2026-12-22 plays that day's own five questions ---------- */
-$('toArc').addEventListener('click',()=>{SFX.click();location.href=$('lnkArc').href});
+/* let the squish show for a beat before the page changes */
+const leave=(b,u)=>{SFX.unlock();SFX.click();b.classList.add('press');setTimeout(()=>location.href=u,130)};
+addEventListener('pageshow',()=>document.querySelectorAll('.press').forEach(x=>x.classList.remove('press')));
+$('toArc').addEventListener('click',ev=>leave(ev.currentTarget,$('lnkArc').href));$('arcBack').addEventListener('click',ev=>leave(ev.currentTarget,$('lnkArc').href));
 $('arcAgain').addEventListener('click',()=>{SFX.unlock();start()});
-$('backToday').addEventListener('click',()=>{location.href=location.pathname+location.search});
+$('backToday').addEventListener('click',ev=>leave(ev.currentTarget,location.pathname+location.search));
+$('arcGo').addEventListener('click',()=>{SFX.unlock();SFX.click();dbReady.then(()=>{document.documentElement.classList.remove('arc');SCENES=buildDay(ARC);start()})});
 addEventListener('hashchange',()=>{if(/day=/.test(location.hash)||ARC)location.reload()});
-function openArchive(){const m=location.hash.match(/day=(\d{4})-(\d{1,2})-(\d{1,2})/);if(!m)return;const d=`${m[1]}-${+m[2]}-${+m[3]}`;
-  if(isNaN(new Date(d+' 12:00'))||dd(LAUNCH,d)<0||dd(d,today)<1)return;ARC=d;DIVE=true;
-  const a=$('arcTxt');a.innerHTML='';const b=document.createElement('b');b.textContent=`第${dd(LAUNCH,d)+1}話`;a.append(b,`Archive · ${dLong(d)}`);
-  $('stIn').classList.add('hide');$('begin').textContent='Play This Day';$('dbnote').textContent='Archive days don’t change today’s rank or your streak.'}
+function openArchive(){const H=document.documentElement,m=location.hash.match(/day=(\d{4})-(\d{1,2})-(\d{1,2})/),d=m&&`${m[1]}-${+m[2]}-${+m[3]}`;
+  if(!d||isNaN(new Date(d+' 12:00'))||dd(LAUNCH,d)<0||dd(d,today)<1){H.classList.remove('arc');return}
+  ARC=d;DIVE=true;H.classList.add('arc');$('arcEp').textContent=`第${dd(LAUNCH,d)+1}話`;
+  const y=document.createElement('small');y.textContent=d.split('-')[0];$('arcDate').append(dayTxt(d,{month:'long',day:'numeric'}),y);document.title=`${dLong(d)} — Kami archive`}
 $('share').addEventListener('click',async()=>{const txt=`神 Kami · Day ${st.streak} Arc\n${rankTxt(power)} · ${power}/500\n${res.map(x=>EM[x.tier]).join('')}\n🔥 Day streak: ${liveStreak()}`;try{await navigator.clipboard.writeText(txt);toast('Copied — go flex it')}catch(e){toast('Copy blocked here')}});
 function toast(t){const n=$('toast');n.textContent=t;n.classList.add('on');setTimeout(()=>n.classList.remove('on'),1800)}
 let saved=null;try{saved=JSON.parse(localStorage.getItem('kami-day'))}catch(e){}
@@ -724,7 +753,7 @@ dbReady.then(()=>{if(ARC||!saved||saved.d!==today||saved.q)return;
 /* a saved result is shown with the questions it was played on, even if today's questions were edited afterwards */
 function savedScenes(){if(!saved.q||saved.q.every((q,k)=>SCENES[k]&&SCENES[k].q===q))return;const pool=[...SCENES,...pastScenes(),...CUR,...TQ.map(([t,q,st])=>({q,tr:t,st,a:[]})),...AQ.map(([tg,q])=>({q,k:'anime',rule:tg.startsWith('G:')?{genre:tg.slice(2)}:{tag:tg},a:[]}))];SCENES=saved.q.map(q=>pool.find(s=>s.q===q)||{q,a:[]})}
 function showSaved(){savedScenes();power=saved.p;res=saved.r.map(([t,nm,sb],k)=>({tier:t,e:nm?(SCENES[k].a.find(x=>x[0]===nm)||[nm,t,sb||'']):null}));$('intro').classList.add('hide');$('sq').innerHTML=res.map(x=>`<i class="dot t${x.tier}"></i>`).join('');trailTier=Math.max(1,...res.map(x=>x.tier));target=power*K;tau=420;setPower(power);setTimeout(finish,1600)}
-$('begin').addEventListener('click',()=>dbReady.then(()=>{if(ARC){SCENES=buildDay(ARC);return start()}done()?showSaved():start()}));
+$('begin').addEventListener('click',()=>dbReady.then(()=>done()?showSaved():start()));
 const dev=()=>$('again').classList.toggle('hide',location.hash!=='#dev');dev();addEventListener('hashchange',dev);
 setInterval(()=>{const q=ptParts(new Date()),d=Math.max(0,86400-((+q.hour%24)*3600+(+q.minute)*60+(+q.second))),p=x=>String(x).padStart(2,'0');$('cd').textContent=`next episode in ${p(Math.floor(d/3600))}:${p(Math.floor(d%3600/60))}:${p(d%60)}`},1000);$('again').addEventListener('click',()=>{DIVE=false;SCENES=DAILY;start()});
 }

@@ -14,8 +14,19 @@ th{font-weight:900}
 .arcsum span{padding:6px 14px;background:#fff1c9;border:2px solid #241b30;border-radius:999px;font-weight:700;font-size:15px}
 .log{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:12px}
 .log a{display:flex;align-items:center;gap:14px;padding:12px 14px;background:#fff;color:inherit;text-decoration:none;border:2.5px solid #241b30;border-radius:14px;box-shadow:4px 4px 0 #241b30}
-.log a:hover{background:#fff7e0}
-.log a:active{transform:translate(2px,2px);box-shadow:2px 2px 0 #241b30}
+.log a::after{content:"";position:absolute;inset:-3px -3px -11px}
+.log a{position:relative;transition:translate .28s cubic-bezier(.3,1.9,.5,1),rotate .28s cubic-bezier(.3,1.9,.5,1),scale .16s ease-out,box-shadow .2s ease-out,background-color .2s}
+.log .n,.log .d,.log .go{transition:transform .3s cubic-bezier(.3,1.9,.5,1)}
+@media (hover:hover){
+.log a:hover{translate:-2px -5px;rotate:-.5deg;box-shadow:7px 10px 0 #241b30;background:#fff1c9;animation:jelly .5s ease-out}
+.log a:hover .n{animation:wig .55s ease-in-out}
+.log a:hover .d{transform:translateX(5px)}
+.log a:hover .go{transform:translateX(5px) scale(1.12)}
+}
+.log a:active,.log a.press{translate:3px 4px;rotate:0deg;scale:.985 .93;box-shadow:0 0 0 #241b30;animation:none;transition-duration:.07s}
+@keyframes jelly{0%{scale:1}25%{scale:1.02 .94}50%{scale:.99 1.05}75%{scale:1.006 .985}100%{scale:1}}
+@keyframes wig{0%,100%{transform:none}20%{transform:rotate(-12deg) scale(1.12)}45%{transform:rotate(10deg) scale(1.12)}70%{transform:rotate(-6deg) scale(1.06)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 .log a:focus-visible{outline:3px solid #ff6f9c;outline-offset:3px}
 .log .n{flex:none;width:62px;padding:8px 0;text-align:center;background:#ff6f9c;color:#fff;font-weight:900;border-radius:9px}
 .log .d{flex:1;min-width:0;line-height:1.35}

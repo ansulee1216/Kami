@@ -36,7 +36,8 @@
     a.href=home+'#day='+k;if(has)a.className='done';n.className='n';n.textContent='第'+(Math.round((t-LAUNCH)/864e5)+1)+'話';d.className='d';g.className='go';
     b.textContent=new Date(t).toLocaleDateString('en-US',{timeZone:'UTC',month:innerWidth<480?'short':'long',day:'numeric',year:'numeric'});
     s.textContent=has?`Best: ${rank(top)}, ${top} pts`:new Date(t).toLocaleDateString('en-US',{timeZone:'UTC',weekday:innerWidth<480?'short':'long'})+' · not played';
-    g.textContent=has?'Replay':'Play →';d.append(b,s);a.append(n,d,g);li.append(a);log.append(li)}
+    g.textContent=has?'Replay':'Play →';d.append(b,s);a.append(n,d,g);a.addEventListener('click',e=>{if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();a.classList.add('press');setTimeout(()=>location.href=a.href,130)});li.append(a);log.append(li)}
+  addEventListener('pageshow',()=>document.querySelectorAll('.press').forEach(x=>x.classList.remove('press')));
   if(!days.length){log.innerHTML='<li>No past episodes yet. Come back tomorrow.</li>';return}
   for(const t of [`${played} of ${days.length} played`,...(played?[`Best: ${best} pts`]:[])]){const e=document.createElement('span');e.textContent=t;$('sum').append(e)}
 })();
