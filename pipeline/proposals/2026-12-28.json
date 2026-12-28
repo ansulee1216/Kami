@@ -1,0 +1,356 @@
+[
+ {
+  "q": "Name a superhero anime",
+  "anime": "Superhero",
+  "kami": [
+   "Tojima Wants to Be a Kamen Rider",
+   "2025 · TV"
+  ],
+  "answers": [
+   [
+    "Cyborg 009",
+    4,
+    "",
+    []
+   ],
+   [
+    "009 RE:CYBORG",
+    4,
+    "",
+    []
+   ],
+   [
+    "Cyborg 009: Call of Justice",
+    4,
+    "",
+    []
+   ],
+   [
+    "Kinnikuman",
+    4,
+    "",
+    []
+   ],
+   [
+    "Kinnikuman: Perfect Origin Arc",
+    4,
+    "",
+    []
+   ],
+   [
+    "Astro Fighter Sunred",
+    4,
+    "",
+    []
+   ],
+   [
+    "Cybersix",
+    4,
+    "",
+    []
+   ],
+   [
+    "Perman",
+    4,
+    "",
+    []
+   ],
+   [
+    "Cutey Honey Flash",
+    4,
+    "",
+    []
+   ],
+   [
+    "Casshan",
+    4,
+    "",
+    []
+   ],
+   [
+    "Science Ninja Team Gatchaman",
+    4,
+    "",
+    []
+   ],
+   [
+    "Yatterman",
+    4,
+    "",
+    []
+   ],
+   [
+    "Suite Precure",
+    4,
+    "",
+    []
+   ],
+   [
+    "Tekkaman Blade",
+    4,
+    "",
+    []
+   ],
+   [
+    "8 Man After",
+    4,
+    "",
+    []
+   ],
+   [
+    "Marvel Disk Wars: The Avengers",
+    4,
+    "",
+    []
+   ],
+   [
+    "Marvel Future Avengers",
+    4,
+    "",
+    []
+   ],
+   [
+    "Iron Man",
+    4,
+    "",
+    []
+   ],
+   [
+    "X-Men",
+    4,
+    "",
+    []
+   ],
+   [
+    "Wolverine",
+    4,
+    "",
+    []
+   ],
+   [
+    "Blade",
+    4,
+    "",
+    []
+   ],
+   [
+    "Batman Ninja vs. Yakuza League",
+    4,
+    "",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name an anime about cars",
+  "anime": "Cars",
+  "kami": [
+   "Wangan Midnight",
+   "2007 · TV"
+  ],
+  "answers": [
+   [
+    "Future GPX Cyber Formula",
+    4,
+    "",
+    []
+   ],
+   [
+    "Speed Racer",
+    4,
+    "",
+    []
+   ],
+   [
+    "F",
+    4,
+    "",
+    []
+   ],
+   [
+    "Arrow Emblem Grand Prix no Taka",
+    4,
+    "",
+    []
+   ],
+   [
+    "Yoroshiku Mechadock",
+    4,
+    "",
+    []
+   ],
+   [
+    "Machine Hayabusa",
+    4,
+    "",
+    []
+   ],
+   [
+    "F-Zero: Falcon Densetsu",
+    4,
+    "",
+    []
+   ],
+   [
+    "eX-Driver",
+    4,
+    "",
+    []
+   ],
+   [
+    "Bakusou Kyoudai Let's & Go!!",
+    4,
+    "",
+    []
+   ],
+   [
+    "Dash! Yonkurou",
+    4,
+    "",
+    []
+   ],
+   [
+    "Shakotan Boogie",
+    4,
+    "",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name an anime with shrine maidens",
+  "anime": "Shrine Maiden",
+  "kami": [
+   "Destiny of the Shrine Maiden",
+   "2004 · TV"
+  ],
+  "answers": [
+   [
+    "Our Home's Fox Deity.",
+    4,
+    "",
+    []
+   ],
+   [
+    "Asagiri no Miko",
+    4,
+    "",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name a character with two-tone hair",
+  "trait": [
+   "two-tone hair"
+  ],
+  "kami": [
+   "Hikaru Shindou",
+   "Hikaru no Go"
+  ],
+  "answers": [
+   [
+    "Fuyumi Todoroki",
+    4,
+    "My Hero Academia",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name a student council member",
+  "trait": [
+   "student council member"
+  ],
+  "kami": [
+   "Yuusaku Kitamura",
+   "Toradora!"
+  ],
+  "answers": [
+   [
+    "Rivalz Cardemonde",
+    4,
+    "Code Geass: Lelouch of the Rebellion",
+    []
+   ],
+   [
+    "Nina Einstein",
+    4,
+    "Code Geass: Lelouch of the Rebellion",
+    []
+   ],
+   [
+    "Miyabi Nagumo",
+    4,
+    "Classroom of the Elite",
+    []
+   ],
+   [
+    "Tanukichi Okuma",
+    4,
+    "SHIMONETA: A Boring World Where the Concept of Dirty Jokes Doesn’t Exist",
+    []
+   ],
+   [
+    "Yu Ishigami",
+    4,
+    "Kaguya-sama: Love is War",
+    []
+   ],
+   [
+    "Houka Inumuta",
+    4,
+    "Kill la Kill",
+    []
+   ],
+   [
+    "Azusa Nakajou",
+    4,
+    "The Irregular at Magic High School",
+    []
+   ],
+   [
+    "Touka Toudou",
+    4,
+    "Chivalry of a Failed Knight",
+    []
+   ],
+   [
+    "Sona Sitri",
+    4,
+    "High School DxD",
+    []
+   ],
+   [
+    "Meguri Shiromeguri",
+    4,
+    "My Teen Romantic Comedy SNAFU",
+    []
+   ],
+   [
+    "Sumire Kanou",
+    4,
+    "Toradora!",
+    []
+   ],
+   [
+    "Toranosuke Yamazaki",
+    4,
+    "Yamada-kun and the Seven Witches",
+    []
+   ],
+   [
+    "Shouichirou Yukimura",
+    4,
+    "Maid-Sama!",
+    []
+   ],
+   [
+    "Shou Kamuro",
+    4,
+    "Mob Psycho 100",
+    []
+   ]
+  ]
+ }
+]

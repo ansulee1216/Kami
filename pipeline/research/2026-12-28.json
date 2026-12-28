@@ -1,0 +1,1161 @@
+{
+ "date": "2026-12-28",
+ "items": [
+  {
+   "q": "Name a superhero anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "INUYASHIKI LAST HERO",
+   "evidence": "https://skdesu.com/en/the-best-anime-of-super-heroes/",
+   "note": "superhero / superheroine series",
+   "tag": "Superhero",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a superhero anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Casshern Sins",
+   "evidence": "https://skdesu.com/en/the-best-anime-of-super-heroes/",
+   "note": "superhero / superheroine series",
+   "tag": "Superhero",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a superhero anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Zetman",
+   "evidence": "https://skdesu.com/en/the-best-anime-of-super-heroes/",
+   "note": "superhero / superheroine series",
+   "tag": "Superhero",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a superhero anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Cutie Honey Universe",
+   "evidence": "https://skdesu.com/en/the-best-anime-of-super-heroes/",
+   "note": "superhero / superheroine series",
+   "tag": "Superhero",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a superhero anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Tokyo ESP",
+   "evidence": "https://skdesu.com/en/the-best-anime-of-super-heroes/",
+   "note": "superhero / superheroine series",
+   "tag": "Superhero",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a superhero anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Tokyo Mew Mew",
+   "evidence": "https://skdesu.com/en/the-best-anime-of-super-heroes/",
+   "note": "superhero / superheroine series",
+   "tag": "Superhero",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a superhero anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Cyborg 009",
+   "evidence": "https://skdesu.com/en/the-best-anime-of-super-heroes/",
+   "note": "classic superhero anime (not in database)",
+   "tag": "Superhero",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a superhero anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "009 RE:CYBORG",
+   "evidence": "https://skdesu.com/en/the-best-anime-of-super-heroes/",
+   "note": "classic superhero anime (not in database)",
+   "tag": "Superhero",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a superhero anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Cyborg 009: Call of Justice",
+   "evidence": "https://skdesu.com/en/the-best-anime-of-super-heroes/",
+   "note": "classic superhero anime (not in database)",
+   "tag": "Superhero",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a superhero anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Kinnikuman",
+   "evidence": "https://skdesu.com/en/the-best-anime-of-super-heroes/",
+   "note": "classic superhero anime (not in database)",
+   "tag": "Superhero",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a superhero anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Kinnikuman: Perfect Origin Arc",
+   "evidence": "https://skdesu.com/en/the-best-anime-of-super-heroes/",
+   "note": "classic superhero anime (not in database)",
+   "tag": "Superhero",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a superhero anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Astro Fighter Sunred",
+   "evidence": "https://skdesu.com/en/the-best-anime-of-super-heroes/",
+   "note": "classic superhero anime (not in database)",
+   "tag": "Superhero",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a superhero anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Cybersix",
+   "evidence": "https://skdesu.com/en/the-best-anime-of-super-heroes/",
+   "note": "classic superhero anime (not in database)",
+   "tag": "Superhero",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a superhero anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Perman",
+   "evidence": "https://skdesu.com/en/the-best-anime-of-super-heroes/",
+   "note": "classic superhero anime (not in database)",
+   "tag": "Superhero",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a superhero anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Cutey Honey Flash",
+   "evidence": "https://skdesu.com/en/the-best-anime-of-super-heroes/",
+   "note": "classic superhero anime (not in database)",
+   "tag": "Superhero",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a superhero anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Casshan",
+   "evidence": "https://skdesu.com/en/the-best-anime-of-super-heroes/",
+   "note": "classic superhero anime (not in database)",
+   "tag": "Superhero",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a superhero anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Science Ninja Team Gatchaman",
+   "evidence": "https://skdesu.com/en/the-best-anime-of-super-heroes/",
+   "note": "classic superhero anime (not in database)",
+   "tag": "Superhero",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a superhero anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Yatterman",
+   "evidence": "https://skdesu.com/en/the-best-anime-of-super-heroes/",
+   "note": "classic superhero anime (not in database)",
+   "tag": "Superhero",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a superhero anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Suite Precure",
+   "evidence": "https://skdesu.com/en/the-best-anime-of-super-heroes/",
+   "note": "classic superhero anime (not in database)",
+   "tag": "Superhero",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a superhero anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Tekkaman Blade",
+   "evidence": "https://skdesu.com/en/the-best-anime-of-super-heroes/",
+   "note": "classic superhero anime (not in database)",
+   "tag": "Superhero",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a superhero anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "8 Man After",
+   "evidence": "https://skdesu.com/en/the-best-anime-of-super-heroes/",
+   "note": "classic superhero anime (not in database)",
+   "tag": "Superhero",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a superhero anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Marvel Disk Wars: The Avengers",
+   "evidence": "https://www.sportskeeda.com/anime/best-anime-dc-comics-fans",
+   "note": "Marvel/DC superhero anime (not in database)",
+   "tag": "Superhero",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a superhero anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Marvel Future Avengers",
+   "evidence": "https://www.sportskeeda.com/anime/best-anime-dc-comics-fans",
+   "note": "Marvel/DC superhero anime (not in database)",
+   "tag": "Superhero",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a superhero anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Iron Man",
+   "evidence": "https://www.sportskeeda.com/anime/best-anime-dc-comics-fans",
+   "note": "Marvel/DC superhero anime (not in database)",
+   "tag": "Superhero",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a superhero anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "X-Men",
+   "evidence": "https://www.sportskeeda.com/anime/best-anime-dc-comics-fans",
+   "note": "Marvel/DC superhero anime (not in database)",
+   "tag": "Superhero",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a superhero anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Wolverine",
+   "evidence": "https://www.sportskeeda.com/anime/best-anime-dc-comics-fans",
+   "note": "Marvel/DC superhero anime (not in database)",
+   "tag": "Superhero",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a superhero anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Blade",
+   "evidence": "https://www.sportskeeda.com/anime/best-anime-dc-comics-fans",
+   "note": "Marvel/DC superhero anime (not in database)",
+   "tag": "Superhero",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a superhero anime",
+   "kind": "anime",
+   "action": "add",
+   "name": "Batman Ninja vs. Yakuza League",
+   "evidence": "https://www.sportskeeda.com/anime/best-anime-dc-comics-fans",
+   "note": "Marvel/DC superhero anime (not in database)",
+   "tag": "Superhero",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime about cars",
+   "kind": "anime",
+   "action": "add",
+   "name": "Future GPX Cyber Formula",
+   "evidence": "https://myanimelist.net/featured/1660/Top_32_Racing_Anime",
+   "note": "car / car-racing anime (not in database)",
+   "tag": "Cars",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime about cars",
+   "kind": "anime",
+   "action": "add",
+   "name": "Speed Racer",
+   "evidence": "https://myanimelist.net/featured/1660/Top_32_Racing_Anime",
+   "note": "car / car-racing anime (not in database)",
+   "tag": "Cars",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime about cars",
+   "kind": "anime",
+   "action": "add",
+   "name": "F",
+   "evidence": "https://myanimelist.net/featured/1660/Top_32_Racing_Anime",
+   "note": "car / car-racing anime (not in database)",
+   "tag": "Cars",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime about cars",
+   "kind": "anime",
+   "action": "add",
+   "name": "Arrow Emblem Grand Prix no Taka",
+   "evidence": "https://myanimelist.net/featured/1660/Top_32_Racing_Anime",
+   "note": "car / car-racing anime (not in database)",
+   "tag": "Cars",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime about cars",
+   "kind": "anime",
+   "action": "add",
+   "name": "Yoroshiku Mechadock",
+   "evidence": "https://myanimelist.net/featured/1660/Top_32_Racing_Anime",
+   "note": "car / car-racing anime (not in database)",
+   "tag": "Cars",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime about cars",
+   "kind": "anime",
+   "action": "add",
+   "name": "Machine Hayabusa",
+   "evidence": "https://myanimelist.net/featured/1660/Top_32_Racing_Anime",
+   "note": "car / car-racing anime (not in database)",
+   "tag": "Cars",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime about cars",
+   "kind": "anime",
+   "action": "add",
+   "name": "F-Zero: Falcon Densetsu",
+   "evidence": "https://myanimelist.net/featured/1660/Top_32_Racing_Anime",
+   "note": "car / car-racing anime (not in database)",
+   "tag": "Cars",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime about cars",
+   "kind": "anime",
+   "action": "add",
+   "name": "eX-Driver",
+   "evidence": "https://myanimelist.net/featured/1660/Top_32_Racing_Anime",
+   "note": "car / car-racing anime (not in database)",
+   "tag": "Cars",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime about cars",
+   "kind": "anime",
+   "action": "add",
+   "name": "Bakusou Kyoudai Let's & Go!!",
+   "evidence": "https://myanimelist.net/featured/1660/Top_32_Racing_Anime",
+   "note": "car / car-racing anime (not in database)",
+   "tag": "Cars",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime about cars",
+   "kind": "anime",
+   "action": "add",
+   "name": "Dash! Yonkurou",
+   "evidence": "https://myanimelist.net/featured/1660/Top_32_Racing_Anime",
+   "note": "car / car-racing anime (not in database)",
+   "tag": "Cars",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime about cars",
+   "kind": "anime",
+   "action": "add",
+   "name": "Shakotan Boogie",
+   "evidence": "https://myanimelist.net/featured/1660/Top_32_Racing_Anime",
+   "note": "car / car-racing anime (not in database)",
+   "tag": "Cars",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with shrine maidens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Your Name.",
+   "evidence": "https://japanoscope.com/anime-miko/",
+   "note": "Mitsuha / Kagami & Tsukasa / Rei Hino / Ruka Urushibara / Nozomi work as miko",
+   "tag": "Shrine Maiden",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with shrine maidens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Lucky☆Star",
+   "evidence": "https://japanoscope.com/anime-miko/",
+   "note": "Mitsuha / Kagami & Tsukasa / Rei Hino / Ruka Urushibara / Nozomi work as miko",
+   "tag": "Shrine Maiden",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with shrine maidens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Sailor Moon",
+   "evidence": "https://japanoscope.com/anime-miko/",
+   "note": "Mitsuha / Kagami & Tsukasa / Rei Hino / Ruka Urushibara / Nozomi work as miko",
+   "tag": "Shrine Maiden",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with shrine maidens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Pretty Guardian Sailor Moon Crystal: Seasons 1-2",
+   "evidence": "https://japanoscope.com/anime-miko/",
+   "note": "Mitsuha / Kagami & Tsukasa / Rei Hino / Ruka Urushibara / Nozomi work as miko",
+   "tag": "Shrine Maiden",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with shrine maidens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Steins;Gate",
+   "evidence": "https://japanoscope.com/anime-miko/",
+   "note": "Mitsuha / Kagami & Tsukasa / Rei Hino / Ruka Urushibara / Nozomi work as miko",
+   "tag": "Shrine Maiden",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with shrine maidens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Love Live! School Idol Project",
+   "evidence": "https://japanoscope.com/anime-miko/",
+   "note": "Mitsuha / Kagami & Tsukasa / Rei Hino / Ruka Urushibara / Nozomi work as miko",
+   "tag": "Shrine Maiden",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with shrine maidens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Our Home's Fox Deity.",
+   "evidence": "https://japanoscope.com/anime-miko/",
+   "note": "miko series (not in database)",
+   "tag": "Shrine Maiden",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with shrine maidens",
+   "kind": "anime",
+   "action": "add",
+   "name": "Asagiri no Miko",
+   "evidence": "https://japanoscope.com/anime-miko/",
+   "note": "miko series (not in database)",
+   "tag": "Shrine Maiden",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character with two-tone hair",
+   "kind": "character",
+   "action": "add",
+   "name": "Marin Kitagawa",
+   "show": "My Dress-Up Darling",
+   "evidence": "known canon (character design)",
+   "note": "blonde with orange-pink tips",
+   "trait": "two-tone hair",
+   "accepts": [
+    "two-tone hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with two-tone hair",
+   "kind": "character",
+   "action": "add",
+   "name": "Sukuna",
+   "show": "JUJUTSU KAISEN",
+   "evidence": "known canon (character design)",
+   "note": "pink with dark undercut",
+   "trait": "two-tone hair",
+   "accepts": [
+    "two-tone hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with two-tone hair",
+   "kind": "character",
+   "action": "add",
+   "name": "Muichirou Tokitou",
+   "show": "Demon Slayer: Kimetsu no Yaiba",
+   "evidence": "known canon (character design)",
+   "note": "black fading to mint",
+   "trait": "two-tone hair",
+   "accepts": [
+    "two-tone hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with two-tone hair",
+   "kind": "character",
+   "action": "add",
+   "name": "Chifuyu Matsuno",
+   "show": "Tokyo Revengers",
+   "evidence": "known canon (character design)",
+   "note": "blonde with black undercut",
+   "trait": "two-tone hair",
+   "accepts": [
+    "two-tone hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with two-tone hair",
+   "kind": "character",
+   "action": "add",
+   "name": "Ken Ryuuguji",
+   "show": "Tokyo Revengers",
+   "evidence": "known canon (character design)",
+   "note": "blonde braid, black shaved sides",
+   "trait": "two-tone hair",
+   "accepts": [
+    "two-tone hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with two-tone hair",
+   "kind": "character",
+   "action": "add",
+   "name": "Lucy",
+   "show": "Cyberpunk: Edgerunners",
+   "evidence": "known canon (character design)",
+   "note": "white with pastel tips",
+   "trait": "two-tone hair",
+   "accepts": [
+    "two-tone hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with two-tone hair",
+   "kind": "character",
+   "action": "add",
+   "name": "Death the Kid",
+   "show": "Soul Eater",
+   "evidence": "known canon (character design)",
+   "note": "black with three white stripes",
+   "trait": "two-tone hair",
+   "accepts": [
+    "two-tone hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with two-tone hair",
+   "kind": "character",
+   "action": "add",
+   "name": "Ryuuko Matoi",
+   "show": "Kill la Kill",
+   "evidence": "known canon (character design)",
+   "note": "black with red streak",
+   "trait": "two-tone hair",
+   "accepts": [
+    "two-tone hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with two-tone hair",
+   "kind": "character",
+   "action": "add",
+   "name": "Shinobu Kochou",
+   "show": "Demon Slayer: Kimetsu no Yaiba",
+   "evidence": "known canon (character design)",
+   "note": "black with purple tips",
+   "trait": "two-tone hair",
+   "accepts": [
+    "two-tone hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with two-tone hair",
+   "kind": "character",
+   "action": "add",
+   "name": "Zenitsu Agatsuma",
+   "show": "Demon Slayer: Kimetsu no Yaiba",
+   "evidence": "known canon (character design)",
+   "note": "yellow with orange tips",
+   "trait": "two-tone hair",
+   "accepts": [
+    "two-tone hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with two-tone hair",
+   "kind": "character",
+   "action": "add",
+   "name": "Inosuke Hashibira",
+   "show": "Demon Slayer: Kimetsu no Yaiba",
+   "evidence": "known canon (character design)",
+   "note": "black with blue tips",
+   "trait": "two-tone hair",
+   "accepts": [
+    "two-tone hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with two-tone hair",
+   "kind": "character",
+   "action": "add",
+   "name": "Nezuko Kamado",
+   "show": "Demon Slayer: Kimetsu no Yaiba",
+   "evidence": "known canon (character design)",
+   "note": "black with orange tips",
+   "trait": "two-tone hair",
+   "accepts": [
+    "two-tone hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with two-tone hair",
+   "kind": "character",
+   "action": "add",
+   "name": "Kanao Tsuyuri",
+   "show": "Demon Slayer: Kimetsu no Yaiba",
+   "evidence": "known canon (character design)",
+   "note": "black with purple tips",
+   "trait": "two-tone hair",
+   "accepts": [
+    "two-tone hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with two-tone hair",
+   "kind": "character",
+   "action": "add",
+   "name": "Ryuunosuke Akutagawa",
+   "show": "Bungo Stray Dogs",
+   "evidence": "known canon (character design)",
+   "note": "black with white tips",
+   "trait": "two-tone hair",
+   "accepts": [
+    "two-tone hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with two-tone hair",
+   "kind": "character",
+   "action": "add",
+   "name": "Tsubasa Hanekawa",
+   "show": "Bakemonogatari",
+   "evidence": "known canon (character design)",
+   "note": "white-and-black striped hair after Nekomonogatari",
+   "trait": "two-tone hair",
+   "accepts": [
+    "two-tone hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with two-tone hair",
+   "kind": "character",
+   "action": "add",
+   "name": "Haise Sasaki",
+   "show": "Tokyo Ghoul:re",
+   "evidence": "known canon (character design)",
+   "note": "black with white roots",
+   "trait": "two-tone hair",
+   "accepts": [
+    "two-tone hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with two-tone hair",
+   "kind": "character",
+   "action": "add",
+   "name": "Fuyumi Todoroki",
+   "show": "My Hero Academia",
+   "evidence": "known canon (character design)",
+   "note": "white with red streaks",
+   "trait": "two-tone hair",
+   "accepts": [
+    "two-tone hair"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a student council member",
+   "kind": "character",
+   "action": "add",
+   "name": "Lelouch Lamperouge",
+   "show": "Code Geass: Lelouch of the Rebellion",
+   "evidence": "known canon",
+   "note": "Ashford student council vice-president",
+   "trait": "student council member",
+   "accepts": [
+    "student council member"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a student council member",
+   "kind": "character",
+   "action": "add",
+   "name": "Kallen Stadtfeld",
+   "show": "Code Geass: Lelouch of the Rebellion",
+   "evidence": "known canon",
+   "note": "Ashford student council",
+   "trait": "student council member",
+   "accepts": [
+    "student council member"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a student council member",
+   "kind": "character",
+   "action": "add",
+   "name": "Suzaku Kururugi",
+   "show": "Code Geass: Lelouch of the Rebellion",
+   "evidence": "known canon",
+   "note": "joins Ashford student council",
+   "trait": "student council member",
+   "accepts": [
+    "student council member"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a student council member",
+   "kind": "character",
+   "action": "add",
+   "name": "Shirley Fenette",
+   "show": "Code Geass: Lelouch of the Rebellion",
+   "evidence": "known canon",
+   "note": "Ashford student council",
+   "trait": "student council member",
+   "accepts": [
+    "student council member"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a student council member",
+   "kind": "character",
+   "action": "add",
+   "name": "Milly Ashford",
+   "show": "Code Geass: Lelouch of the Rebellion",
+   "evidence": "known canon",
+   "note": "Ashford student council president",
+   "trait": "student council member",
+   "accepts": [
+    "student council member"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a student council member",
+   "kind": "character",
+   "action": "add",
+   "name": "Rivalz Cardemonde",
+   "show": "Code Geass: Lelouch of the Rebellion",
+   "evidence": "known canon",
+   "note": "Ashford student council secretary",
+   "trait": "student council member",
+   "accepts": [
+    "student council member"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a student council member",
+   "kind": "character",
+   "action": "add",
+   "name": "Nina Einstein",
+   "show": "Code Geass: Lelouch of the Rebellion",
+   "evidence": "known canon",
+   "note": "Ashford student council",
+   "trait": "student council member",
+   "accepts": [
+    "student council member"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a student council member",
+   "kind": "character",
+   "action": "add",
+   "name": "Yuu Otosaka",
+   "show": "Charlotte",
+   "evidence": "known canon",
+   "note": "joins Hoshinoumi student council",
+   "trait": "student council member",
+   "accepts": [
+    "student council member"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a student council member",
+   "kind": "character",
+   "action": "add",
+   "name": "Teru Minamoto",
+   "show": "Toilet-bound Hanako-kun",
+   "evidence": "known canon",
+   "note": "student council president",
+   "trait": "student council member",
+   "accepts": [
+    "student council member"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a student council member",
+   "kind": "character",
+   "action": "add",
+   "name": "Sakura Nanamine",
+   "show": "Toilet-bound Hanako-kun",
+   "evidence": "known canon",
+   "note": "student council secretary",
+   "trait": "student council member",
+   "accepts": [
+    "student council member"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a student council member",
+   "kind": "character",
+   "action": "add",
+   "name": "Honami Ichinose",
+   "show": "Classroom of the Elite",
+   "evidence": "known canon",
+   "note": "student council member",
+   "trait": "student council member",
+   "accepts": [
+    "student council member"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a student council member",
+   "kind": "character",
+   "action": "add",
+   "name": "Miyabi Nagumo",
+   "show": "Classroom of the Elite",
+   "evidence": "known canon",
+   "note": "student council president",
+   "trait": "student council member",
+   "accepts": [
+    "student council member"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a student council member",
+   "kind": "character",
+   "action": "add",
+   "name": "Umi Sonoda",
+   "show": "Love Live! School Idol Project",
+   "evidence": "known canon",
+   "note": "student council (season 2)",
+   "trait": "student council member",
+   "accepts": [
+    "student council member"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a student council member",
+   "kind": "character",
+   "action": "add",
+   "name": "Kotori Minami",
+   "show": "Love Live! School Idol Project",
+   "evidence": "known canon",
+   "note": "student council (season 2)",
+   "trait": "student council member",
+   "accepts": [
+    "student council member"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a student council member",
+   "kind": "character",
+   "action": "add",
+   "name": "Dia Kurosawa",
+   "show": "Love Live! Sunshine!!",
+   "evidence": "known canon",
+   "note": "student council president",
+   "trait": "student council member",
+   "accepts": [
+    "student council member"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a student council member",
+   "kind": "character",
+   "action": "add",
+   "name": "Setsuna Yuki",
+   "show": "Love Live! Nijigasaki High School Idol Club",
+   "evidence": "known canon",
+   "note": "student council president Nana Nakagawa",
+   "trait": "student council member",
+   "accepts": [
+    "student council member"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a student council member",
+   "kind": "character",
+   "action": "add",
+   "name": "Anna Nishikinomiya",
+   "show": "SHIMONETA: A Boring World Where the Concept of Dirty Jokes Doesn’t Exist",
+   "evidence": "known canon",
+   "note": "student council president",
+   "trait": "student council member",
+   "accepts": [
+    "student council member"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a student council member",
+   "kind": "character",
+   "action": "add",
+   "name": "Tanukichi Okuma",
+   "show": "SHIMONETA: A Boring World Where the Concept of Dirty Jokes Doesn’t Exist",
+   "evidence": "known canon",
+   "note": "student council vice-president",
+   "trait": "student council member",
+   "accepts": [
+    "student council member"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a student council member",
+   "kind": "character",
+   "action": "add",
+   "name": "Midari Ikishima",
+   "show": "Kakegurui",
+   "evidence": "known canon",
+   "note": "student council beautification head",
+   "trait": "student council member",
+   "accepts": [
+    "student council member"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a student council member",
+   "kind": "character",
+   "action": "add",
+   "name": "Masachika Kuze",
+   "show": "Alya Sometimes Hides Her Feelings in Russian",
+   "evidence": "known canon",
+   "note": "student council",
+   "trait": "student council member",
+   "accepts": [
+    "student council member"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a student council member",
+   "kind": "character",
+   "action": "add",
+   "name": "Yuki Suou",
+   "show": "Alya Sometimes Hides Her Feelings in Russian",
+   "evidence": "known canon",
+   "note": "student council",
+   "trait": "student council member",
+   "accepts": [
+    "student council member"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a student council member",
+   "kind": "character",
+   "action": "add",
+   "name": "Sayaka Saeki",
+   "show": "Bloom Into You",
+   "evidence": "known canon",
+   "note": "student council",
+   "trait": "student council member",
+   "accepts": [
+    "student council member"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a student council member",
+   "kind": "character",
+   "action": "add",
+   "name": "Yu Ishigami",
+   "show": "Kaguya-sama: Love is War",
+   "evidence": "known canon",
+   "note": "student council treasurer",
+   "trait": "student council member",
+   "accepts": [
+    "student council member"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a student council member",
+   "kind": "character",
+   "action": "add",
+   "name": "Houka Inumuta",
+   "show": "Kill la Kill",
+   "evidence": "known canon",
+   "note": "Honnouji Elite Four",
+   "trait": "student council member",
+   "accepts": [
+    "student council member"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a student council member",
+   "kind": "character",
+   "action": "add",
+   "name": "Azusa Nakajou",
+   "show": "The Irregular at Magic High School",
+   "evidence": "known canon",
+   "note": "student council",
+   "trait": "student council member",
+   "accepts": [
+    "student council member"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a student council member",
+   "kind": "character",
+   "action": "add",
+   "name": "Touka Toudou",
+   "show": "Chivalry of a Failed Knight",
+   "evidence": "known canon",
+   "note": "student council president",
+   "trait": "student council member",
+   "accepts": [
+    "student council member"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a student council member",
+   "kind": "character",
+   "action": "add",
+   "name": "Sona Sitri",
+   "show": "High School DxD",
+   "evidence": "known canon",
+   "note": "student council president",
+   "trait": "student council member",
+   "accepts": [
+    "student council member"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a student council member",
+   "kind": "character",
+   "action": "add",
+   "name": "Meguri Shiromeguri",
+   "show": "My Teen Romantic Comedy SNAFU",
+   "evidence": "known canon",
+   "note": "student council president",
+   "trait": "student council member",
+   "accepts": [
+    "student council member"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a student council member",
+   "kind": "character",
+   "action": "add",
+   "name": "Sumire Kanou",
+   "show": "Toradora!",
+   "evidence": "known canon",
+   "note": "student council president",
+   "trait": "student council member",
+   "accepts": [
+    "student council member"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a student council member",
+   "kind": "character",
+   "action": "add",
+   "name": "Toranosuke Yamazaki",
+   "show": "Yamada-kun and the Seven Witches",
+   "evidence": "known canon",
+   "note": "student council",
+   "trait": "student council member",
+   "accepts": [
+    "student council member"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a student council member",
+   "kind": "character",
+   "action": "add",
+   "name": "Shouichirou Yukimura",
+   "show": "Maid-Sama!",
+   "evidence": "known canon",
+   "note": "student council vice-president",
+   "trait": "student council member",
+   "accepts": [
+    "student council member"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a student council member",
+   "kind": "character",
+   "action": "add",
+   "name": "Shou Kamuro",
+   "show": "Mob Psycho 100",
+   "evidence": "known canon",
+   "note": "student council president",
+   "trait": "student council member",
+   "accepts": [
+    "student council member"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  }
+ ]
+}
