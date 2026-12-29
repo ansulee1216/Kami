@@ -1,0 +1,1031 @@
+{
+ "date": "2026-12-29",
+ "items": [
+  {
+   "q": "Name an anime with dungeons",
+   "kind": "anime",
+   "action": "add",
+   "name": "Overlord",
+   "evidence": "known canon",
+   "note": "Ainz rules the Great Tomb of Nazarick, a dungeon that adventurers raid",
+   "tag": "Dungeon",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with dungeons",
+   "kind": "anime",
+   "action": "add",
+   "name": "Overlord II",
+   "evidence": "known canon",
+   "note": "Ainz rules the Great Tomb of Nazarick, a dungeon that adventurers raid",
+   "tag": "Dungeon",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with dungeons",
+   "kind": "anime",
+   "action": "add",
+   "name": "Overlord III",
+   "evidence": "known canon",
+   "note": "Ainz rules the Great Tomb of Nazarick, a dungeon that adventurers raid",
+   "tag": "Dungeon",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with dungeons",
+   "kind": "anime",
+   "action": "add",
+   "name": "Overlord IV",
+   "evidence": "known canon",
+   "note": "Ainz rules the Great Tomb of Nazarick, a dungeon that adventurers raid",
+   "tag": "Dungeon",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with dungeons",
+   "kind": "anime",
+   "action": "add",
+   "name": "Sword Art Online",
+   "evidence": "https://www.ranker.com/list/best-anime-set-in-dungeons/anna-lindwasser",
+   "note": "Floor-by-floor labyrinths and boss rooms of Aincrad",
+   "tag": "Dungeon",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with dungeons",
+   "kind": "anime",
+   "action": "add",
+   "name": "Mushoku Tensei: Jobless Reincarnation Season 2 Part 2",
+   "evidence": "known canon",
+   "note": "Teleportation Labyrinth arc",
+   "tag": "Dungeon",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with dungeons",
+   "kind": "anime",
+   "action": "add",
+   "name": "That Time I Got Reincarnated as a Slime Season 3",
+   "evidence": "known canon",
+   "note": "Ramiris's Labyrinth built under Tempest",
+   "tag": "Dungeon",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with dungeons",
+   "kind": "anime",
+   "action": "add",
+   "name": "BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense.",
+   "evidence": "https://www.ranker.com/list/best-anime-set-in-dungeons/anna-lindwasser",
+   "note": "VRMMO with hidden dungeons and bosses",
+   "tag": "Dungeon",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with dungeons",
+   "kind": "anime",
+   "action": "add",
+   "name": "BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense. Season 2",
+   "evidence": "https://www.ranker.com/list/best-anime-set-in-dungeons/anna-lindwasser",
+   "note": "VRMMO dungeons",
+   "tag": "Dungeon",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with dungeons",
+   "kind": "anime",
+   "action": "add",
+   "name": "Shangri-La Frontier",
+   "evidence": "https://myanimelist.net/stacks/40547",
+   "note": "Game dungeons and unique monster raids",
+   "tag": "Dungeon",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with dungeons",
+   "kind": "anime",
+   "action": "add",
+   "name": "Shangri-La Frontier Season 2",
+   "evidence": "https://myanimelist.net/stacks/40547",
+   "note": "Game dungeons and raids",
+   "tag": "Dungeon",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with dungeons",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Faraway Paladin: The Lord of Rust Mountains",
+   "evidence": "known canon",
+   "note": "Dungeon raid into the dwarven ruins under the Rust Mountains",
+   "tag": "Dungeon",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with trains",
+   "kind": "anime",
+   "action": "add",
+   "name": "Your Name.",
+   "evidence": "https://www.jrpass.com/blog/anime-and-manga-about-trains-railways-in-japanese-stories",
+   "note": "Tokyo/Itomori train scenes, the final train-window meeting",
+   "tag": "Trains",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with trains",
+   "kind": "anime",
+   "action": "add",
+   "name": "Spirited Away",
+   "evidence": "known canon",
+   "note": "The sea railway train ride to Zeniba's",
+   "tag": "Trains",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with trains",
+   "kind": "anime",
+   "action": "add",
+   "name": "Death Note",
+   "evidence": "known canon",
+   "note": "Light kills Raye Penber after the Yamanote line train scene",
+   "tag": "Trains",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with trains",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Girl Who Leapt Through Time",
+   "evidence": "known canon",
+   "note": "Railroad crossing accident drives the plot",
+   "tag": "Trains",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with trains",
+   "kind": "anime",
+   "action": "add",
+   "name": "Kiki's Delivery Service",
+   "evidence": "known canon",
+   "note": "Kiki sleeps on a freight train on her way to Koriko",
+   "tag": "Trains",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with trains",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Garden of Words",
+   "evidence": "known canon",
+   "note": "Takao's daily commute on the Sobu line",
+   "tag": "Trains",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with trains",
+   "kind": "anime",
+   "action": "add",
+   "name": "Fullmetal Alchemist",
+   "evidence": "known canon",
+   "note": "Train hijacking by Bald (ep. 3-4), like Brotherhood which is accepted",
+   "tag": "Trains",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with trains",
+   "kind": "anime",
+   "action": "add",
+   "name": "JUJUTSU KAISEN Season 2",
+   "evidence": "known canon",
+   "note": "Shibuya Incident fights in the subway station and train cars",
+   "tag": "Trains",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with trains",
+   "kind": "anime",
+   "action": "add",
+   "name": "Steamboy",
+   "evidence": "known canon",
+   "note": "Steam train chase in the opening act",
+   "tag": "Trains",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with trains",
+   "kind": "anime",
+   "action": "add",
+   "name": "Cowboy Bebop: The Movie - Knockin' on Heaven's Door",
+   "evidence": "known canon",
+   "note": "Spike fights Vincent on the monorail",
+   "tag": "Trains",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with trains",
+   "kind": "anime",
+   "action": "add",
+   "name": "Shinkansen Henkei Robo Shinkalion",
+   "evidence": "https://myanimelist.net/stacks/18067",
+   "note": "Bullet trains that transform into robots (not in database)",
+   "tag": "Trains",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with cyborgs",
+   "kind": "anime",
+   "action": "add",
+   "name": "Fullmetal Alchemist",
+   "evidence": "known canon",
+   "note": "Automail limbs (Ed, Barry, etc.), as in accepted Brotherhood",
+   "tag": "Cyborg",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with cyborgs",
+   "kind": "anime",
+   "action": "add",
+   "name": "Dragon Ball Z",
+   "evidence": "known canon",
+   "note": "Androids 17/18 are cyborgs; Mecha Frieza",
+   "tag": "Cyborg",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with cyborgs",
+   "kind": "anime",
+   "action": "add",
+   "name": "Dragon Ball Z Kai",
+   "evidence": "known canon",
+   "note": "Androids 17/18 are cyborgs; Mecha Frieza",
+   "tag": "Cyborg",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with cyborgs",
+   "kind": "anime",
+   "action": "add",
+   "name": "Dragon Ball Super",
+   "evidence": "known canon",
+   "note": "Androids 17/18 are cyborgs; Mecha Frieza",
+   "tag": "Cyborg",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with cyborgs",
+   "kind": "anime",
+   "action": "add",
+   "name": "Dragon Ball GT",
+   "evidence": "known canon",
+   "note": "Androids 17/18 are cyborgs; Mecha Frieza",
+   "tag": "Cyborg",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with cyborgs",
+   "kind": "anime",
+   "action": "add",
+   "name": "Dragon Ball",
+   "evidence": "known canon",
+   "note": "Mercenary Tao returns as a cyborg",
+   "tag": "Cyborg",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with cyborgs",
+   "kind": "anime",
+   "action": "add",
+   "name": "INUYASHIKI LAST HERO",
+   "evidence": "https://otakuusamagazine.com/anime-cyborg-list/",
+   "note": "Inuyashiki and Hiro rebuilt as weaponised cyborgs",
+   "tag": "Cyborg",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with cyborgs",
+   "kind": "anime",
+   "action": "add",
+   "name": "Black Bullet",
+   "evidence": "known canon",
+   "note": "Rentaro's Varanium cybernetic arm, leg and eye",
+   "tag": "Cyborg",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with cyborgs",
+   "kind": "anime",
+   "action": "add",
+   "name": "PSYCHO-PASS",
+   "evidence": "known canon",
+   "note": "Sibyl's Kasei in a cyborg body; Ginoza's prosthetic arm",
+   "tag": "Cyborg",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with cyborgs",
+   "kind": "anime",
+   "action": "add",
+   "name": "Trigun",
+   "evidence": "known canon",
+   "note": "Cyborg Gung-Ho Guns; Vash's prosthetic arm",
+   "tag": "Cyborg",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with cyborgs",
+   "kind": "anime",
+   "action": "add",
+   "name": "TRIGUN STAMPEDE",
+   "evidence": "known canon",
+   "note": "Cyborg Gung-Ho Guns; Vash's prosthetic arm",
+   "tag": "Cyborg",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with cyborgs",
+   "kind": "anime",
+   "action": "add",
+   "name": "Code Geass: Lelouch of the Rebellion R2",
+   "evidence": "known canon",
+   "note": "Jeremiah Gottwald rebuilt as a cyborg",
+   "tag": "Cyborg",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with cyborgs",
+   "kind": "anime",
+   "action": "add",
+   "name": "JoJo's Bizarre Adventure (TV)",
+   "evidence": "known canon",
+   "note": "Stroheim becomes a cyborg in Battle Tendency",
+   "tag": "Cyborg",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with cyborgs",
+   "kind": "anime",
+   "action": "add",
+   "name": "Ghost in the Shell: SAC_2045",
+   "evidence": "https://otakuusamagazine.com/anime-cyborg-list/",
+   "note": "Major Kusanagi full-body cyborg",
+   "tag": "Cyborg",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with cyborgs",
+   "kind": "anime",
+   "action": "add",
+   "name": "Appleseed (Movie)",
+   "evidence": "https://otakuusamagazine.com/anime-cyborg-list/",
+   "note": "Briareos is a cyborg",
+   "tag": "Cyborg",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with cyborgs",
+   "kind": "anime",
+   "action": "add",
+   "name": "Appleseed",
+   "evidence": "https://otakuusamagazine.com/anime-cyborg-list/",
+   "note": "Briareos is a cyborg",
+   "tag": "Cyborg",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with curses",
+   "kind": "anime",
+   "action": "add",
+   "name": "Ranma ½",
+   "evidence": "https://sportskeeda.com/anime/best-anime-featuring-curses-try",
+   "note": "Jusenkyo cursed springs",
+   "tag": "Curses",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with curses",
+   "kind": "anime",
+   "action": "add",
+   "name": "Ranma1/2 (2024)",
+   "evidence": "https://sportskeeda.com/anime/best-anime-featuring-curses-try",
+   "note": "Jusenkyo cursed springs",
+   "tag": "Curses",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with curses",
+   "kind": "anime",
+   "action": "add",
+   "name": "Ranma1/2 (2024) Season 2",
+   "evidence": "https://sportskeeda.com/anime/best-anime-featuring-curses-try",
+   "note": "Jusenkyo cursed springs",
+   "tag": "Curses",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with curses",
+   "kind": "anime",
+   "action": "add",
+   "name": "When They Cry",
+   "evidence": "https://sportskeeda.com/anime/best-anime-featuring-curses-try",
+   "note": "Oyashiro-sama's curse",
+   "tag": "Curses",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with curses",
+   "kind": "anime",
+   "action": "add",
+   "name": "When They Cry Kai",
+   "evidence": "https://sportskeeda.com/anime/best-anime-featuring-curses-try",
+   "note": "Oyashiro-sama's curse",
+   "tag": "Curses",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with curses",
+   "kind": "anime",
+   "action": "add",
+   "name": "Higurashi: When They Cry - GOU",
+   "evidence": "https://sportskeeda.com/anime/best-anime-featuring-curses-try",
+   "note": "Oyashiro-sama's curse",
+   "tag": "Curses",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with curses",
+   "kind": "anime",
+   "action": "add",
+   "name": "Monogatari Series Second Season",
+   "evidence": "known canon",
+   "note": "Nadeko's snake curse (Otorimonogatari)",
+   "tag": "Curses",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with curses",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Ancient Magus' Bride",
+   "evidence": "https://sportskeeda.com/anime/best-anime-featuring-curses-try",
+   "note": "Cartaphilus's curse",
+   "tag": "Curses",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with curses",
+   "kind": "anime",
+   "action": "add",
+   "name": "Re:ZERO -Starting Life in Another World-",
+   "evidence": "known canon",
+   "note": "Subaru cursed by the Mabeasts in the Roswaal mansion arc",
+   "tag": "Curses",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with curses",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Case Study of Vanitas",
+   "evidence": "https://sportskeeda.com/anime/best-anime-featuring-curses-try",
+   "note": "Vampires afflicted by the curse (malnomen)",
+   "tag": "Curses",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with curses",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Case Study of Vanitas Part 2",
+   "evidence": "https://sportskeeda.com/anime/best-anime-featuring-curses-try",
+   "note": "Curse-bearer vampires",
+   "tag": "Curses",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with curses",
+   "kind": "anime",
+   "action": "add",
+   "name": "Chainsaw Man",
+   "evidence": "known canon",
+   "note": "Aki's Curse Devil contract",
+   "tag": "Curses",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with curses",
+   "kind": "anime",
+   "action": "add",
+   "name": "Fairy Tail Series 2",
+   "evidence": "known canon",
+   "note": "Tartaros demons use Curses",
+   "tag": "Curses",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with curses",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Seven Deadly Sins: Revival of the Commandments",
+   "evidence": "https://sportskeeda.com/anime/best-anime-featuring-curses-try",
+   "note": "Meliodas and Elizabeth's curse",
+   "tag": "Curses",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with curses",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Seven Deadly Sins: Imperial Wrath of the Gods",
+   "evidence": "https://sportskeeda.com/anime/best-anime-featuring-curses-try",
+   "note": "Meliodas and Elizabeth's curse",
+   "tag": "Curses",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with curses",
+   "kind": "anime",
+   "action": "add",
+   "name": "Naruto",
+   "evidence": "known canon",
+   "note": "Orochimaru's Curse Mark",
+   "tag": "Curses",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with curses",
+   "kind": "anime",
+   "action": "add",
+   "name": "Naruto: Shippuden",
+   "evidence": "known canon",
+   "note": "Curse Mark, Hyuga caged-bird seal curse",
+   "tag": "Curses",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with curses",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Rising of the Shield Hero",
+   "evidence": "known canon",
+   "note": "Naofumi's Curse Series shield",
+   "tag": "Curses",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with curses",
+   "kind": "anime",
+   "action": "add",
+   "name": "KONOSUBA -God's blessing on this wonderful world!",
+   "evidence": "known canon",
+   "note": "Beldia places a death curse on Darkness",
+   "tag": "Curses",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with curses",
+   "kind": "anime",
+   "action": "add",
+   "name": "C3",
+   "evidence": "https://sportskeeda.com/anime/best-anime-featuring-curses-try",
+   "note": "Cursed tools seeking to break their curses",
+   "tag": "Curses",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with curses",
+   "kind": "anime",
+   "action": "add",
+   "name": "Sleepy Princess in the Demon Castle",
+   "evidence": "known canon",
+   "note": "Syalis uses cursed items and curses",
+   "tag": "Curses",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with curses",
+   "kind": "anime",
+   "action": "add",
+   "name": "Tokyo Ravens",
+   "evidence": "known canon",
+   "note": "Onmyouji curses",
+   "tag": "Curses",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with curses",
+   "kind": "anime",
+   "action": "add",
+   "name": "Ghost Hunt",
+   "evidence": "known canon",
+   "note": "Cases built around curses",
+   "tag": "Curses",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who fights with a sword",
+   "kind": "character",
+   "action": "add",
+   "name": "Eren Yeager",
+   "show": "Attack on Titan",
+   "evidence": "known canon",
+   "note": "Fights with ODM gear blades",
+   "trait": "fights with a sword",
+   "accepts": [
+    "fights with a sword"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who fights with a sword",
+   "kind": "character",
+   "action": "add",
+   "name": "Armin Arlert",
+   "show": "Attack on Titan",
+   "evidence": "known canon",
+   "note": "Fights with ODM gear blades",
+   "trait": "fights with a sword",
+   "accepts": [
+    "fights with a sword"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who fights with a sword",
+   "kind": "character",
+   "action": "add",
+   "name": "Erwin Smith",
+   "show": "Attack on Titan",
+   "evidence": "known canon",
+   "note": "Fights with ODM gear blades",
+   "trait": "fights with a sword",
+   "accepts": [
+    "fights with a sword"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who fights with a sword",
+   "kind": "character",
+   "action": "add",
+   "name": "Hange Zoe",
+   "show": "Attack on Titan",
+   "evidence": "known canon",
+   "note": "Fights with ODM gear blades",
+   "trait": "fights with a sword",
+   "accepts": [
+    "fights with a sword"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who fights with a sword",
+   "kind": "character",
+   "action": "add",
+   "name": "Jean Kirstein",
+   "show": "Attack on Titan",
+   "evidence": "known canon",
+   "note": "Fights with ODM gear blades",
+   "trait": "fights with a sword",
+   "accepts": [
+    "fights with a sword"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who fights with a sword",
+   "kind": "character",
+   "action": "add",
+   "name": "Annie Leonhart",
+   "show": "Attack on Titan",
+   "evidence": "known canon",
+   "note": "Fights with ODM gear blades",
+   "trait": "fights with a sword",
+   "accepts": [
+    "fights with a sword"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who fights with a sword",
+   "kind": "character",
+   "action": "add",
+   "name": "Itachi Uchiha",
+   "show": "Naruto",
+   "evidence": "known canon",
+   "note": "Totsuka Blade; Anbu tanto",
+   "trait": "fights with a sword",
+   "accepts": [
+    "fights with a sword"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who fights with a sword",
+   "kind": "character",
+   "action": "add",
+   "name": "Thorfinn Karlsefni",
+   "show": "Vinland Saga",
+   "evidence": "known canon",
+   "note": "Fights with short swords/daggers",
+   "trait": "fights with a sword",
+   "accepts": [
+    "fights with a sword"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who fights with a sword",
+   "kind": "character",
+   "action": "add",
+   "name": "Edward Elric",
+   "show": "Fullmetal Alchemist: Brotherhood",
+   "evidence": "known canon",
+   "note": "Transmutes his automail arm into a blade",
+   "trait": "fights with a sword",
+   "accepts": [
+    "fights with a sword"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who fights with a sword",
+   "kind": "character",
+   "action": "add",
+   "name": "Kurapika",
+   "show": "Hunter x Hunter (2011)",
+   "evidence": "known canon",
+   "note": "Twin wooden swords",
+   "trait": "fights with a sword",
+   "accepts": [
+    "fights with a sword"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who fights with a sword",
+   "kind": "character",
+   "action": "add",
+   "name": "Kento Nanami",
+   "show": "JUJUTSU KAISEN",
+   "evidence": "known canon",
+   "note": "Blunt cloth-wrapped sword",
+   "trait": "fights with a sword",
+   "accepts": [
+    "fights with a sword"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who fights with a sword",
+   "kind": "character",
+   "action": "add",
+   "name": "Touji Fushiguro",
+   "show": "JUJUTSU KAISEN Season 2",
+   "evidence": "known canon",
+   "note": "Inverted Spear of Heaven and Split Soul Katana",
+   "trait": "fights with a sword",
+   "accepts": [
+    "fights with a sword"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who fights with a sword",
+   "kind": "character",
+   "action": "add",
+   "name": "Kamina",
+   "show": "Gurren Lagann",
+   "evidence": "known canon",
+   "note": "Carries a katana",
+   "trait": "fights with a sword",
+   "accepts": [
+    "fights with a sword"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who fights with a sword",
+   "kind": "character",
+   "action": "add",
+   "name": "Gilgamesh",
+   "show": "Fate/Zero",
+   "evidence": "known canon",
+   "note": "Ea, the Sword of Rupture",
+   "trait": "fights with a sword",
+   "accepts": [
+    "fights with a sword"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who fights with a sword",
+   "kind": "character",
+   "action": "add",
+   "name": "Rimuru Tempest",
+   "show": "That Time I Got Reincarnated as a Slime",
+   "evidence": "known canon",
+   "note": "Fights with a katana",
+   "trait": "fights with a sword",
+   "accepts": [
+    "fights with a sword"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who fights with a sword",
+   "kind": "character",
+   "action": "add",
+   "name": "Esdeath",
+   "show": "Akame ga Kill!",
+   "evidence": "known canon",
+   "note": "Rapier",
+   "trait": "fights with a sword",
+   "accepts": [
+    "fights with a sword"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who fights with a sword",
+   "kind": "character",
+   "action": "add",
+   "name": "Cid Kagenou",
+   "show": "The Eminence in Shadow",
+   "evidence": "known canon",
+   "note": "Slime sword",
+   "trait": "fights with a sword",
+   "accepts": [
+    "fights with a sword"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who fights with a sword",
+   "kind": "character",
+   "action": "add",
+   "name": "Ulquiorra Cifer",
+   "show": "Bleach",
+   "evidence": "known canon",
+   "note": "Zanpakuto Murcielago",
+   "trait": "fights with a sword",
+   "accepts": [
+    "fights with a sword"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who fights with a sword",
+   "kind": "character",
+   "action": "add",
+   "name": "Sinbad",
+   "show": "Magi: The Labyrinth of Magic",
+   "evidence": "known canon",
+   "note": "Swordsman, Baal's sword",
+   "trait": "fights with a sword",
+   "accepts": [
+    "fights with a sword"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who fights with a sword",
+   "kind": "character",
+   "action": "add",
+   "name": "Lalatina Ford Dustiness",
+   "show": "KONOSUBA -God's blessing on this wonderful world!",
+   "evidence": "known canon",
+   "note": "Crusader with a greatsword",
+   "trait": "fights with a sword",
+   "accepts": [
+    "fights with a sword"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who fights with a sword",
+   "kind": "character",
+   "action": "add",
+   "name": "Allen Walker",
+   "show": "D.Gray-man",
+   "evidence": "known canon",
+   "note": "Sword of Exorcism",
+   "trait": "fights with a sword",
+   "accepts": [
+    "fights with a sword"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who fights with a sword",
+   "kind": "character",
+   "action": "add",
+   "name": "Dok-Ja Kim",
+   "show": "Omniscient Reader",
+   "evidence": "known canon",
+   "note": "Unbreakable Faith sword",
+   "trait": "fights with a sword",
+   "accepts": [
+    "fights with a sword"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who fights with a sword",
+   "kind": "character",
+   "action": "add",
+   "name": "Mirai Kuriyama",
+   "show": "Beyond the Boundary",
+   "evidence": "known canon",
+   "note": "Blood sword",
+   "trait": "fights with a sword",
+   "accepts": [
+    "fights with a sword"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who fights with a sword",
+   "kind": "character",
+   "action": "add",
+   "name": "Phosphophyllite",
+   "show": "Land of the Lustrous",
+   "evidence": "known canon",
+   "note": "Fights with a sword",
+   "trait": "fights with a sword",
+   "accepts": [
+    "fights with a sword"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who fights with a sword",
+   "kind": "character",
+   "action": "add",
+   "name": "Ghislaine Dedoldia",
+   "show": "Mushoku Tensei: Jobless Reincarnation",
+   "evidence": "known canon",
+   "note": "Sword King of the Sword God Style",
+   "trait": "fights with a sword",
+   "accepts": [
+    "fights with a sword"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who fights with a sword",
+   "kind": "character",
+   "action": "add",
+   "name": "Ragna",
+   "show": "Ragna Crimson",
+   "evidence": "known canon",
+   "note": "Giant sword",
+   "trait": "fights with a sword",
+   "accepts": [
+    "fights with a sword"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who fights with a sword",
+   "kind": "character",
+   "action": "add",
+   "name": "Kazuma Kuwabara",
+   "show": "Yu Yu Hakusho: Ghostfiles",
+   "evidence": "known canon",
+   "note": "Spirit Sword",
+   "trait": "fights with a sword",
+   "accepts": [
+    "fights with a sword"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who fights with a sword",
+   "kind": "character",
+   "action": "add",
+   "name": "Daryun",
+   "show": "The Heroic Legend of Arslan",
+   "evidence": "https://www.ranker.com/list/anime-characters-with-swords/ranker-anime?l=1",
+   "note": "Black knight swordsman (not in database)",
+   "trait": "fights with a sword",
+   "accepts": [
+    "fights with a sword"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character who fights with a sword",
+   "kind": "character",
+   "action": "add",
+   "name": "Arslan",
+   "show": "The Heroic Legend of Arslan",
+   "evidence": "known canon",
+   "note": "Prince who fights with a sword (not in database)",
+   "trait": "fights with a sword",
+   "accepts": [
+    "fights with a sword"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  }
+ ]
+}

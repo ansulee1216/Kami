@@ -1,0 +1,66 @@
+[
+ {
+  "q": "Name an anime with dungeons",
+  "anime": "Dungeon",
+  "kami": [
+   "Tower of Druaga: The Aegis of Uruk",
+   "2008 · TV"
+  ]
+ },
+ {
+  "q": "Name an anime with trains",
+  "anime": "Trains",
+  "kami": [
+   "Galaxy Express 999",
+   "1978 · TV"
+  ],
+  "answers": [
+   [
+    "Shinkansen Henkei Robo Shinkalion",
+    4,
+    "",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name an anime with cyborgs",
+  "anime": "Cyborg",
+  "kami": [
+   "Battle Angel Alita",
+   "1993 · OVA"
+  ]
+ },
+ {
+  "q": "Name an anime with curses",
+  "anime": "Curses",
+  "kami": [
+   "Hell Girl: Three Vessels",
+   "2008 · TV"
+  ]
+ },
+ {
+  "q": "Name a character who fights with a sword",
+  "trait": [
+   "fights with a sword"
+  ],
+  "kami": [
+   "Manji",
+   "Blade of the Immortal"
+  ],
+  "answers": [
+   [
+    "Daryun",
+    4,
+    "The Heroic Legend of Arslan",
+    []
+   ],
+   [
+    "Arslan",
+    4,
+    "The Heroic Legend of Arslan",
+    []
+   ]
+  ]
+ }
+]
