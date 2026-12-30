@@ -1,0 +1,153 @@
+[
+ {
+  "q": "Name an anime with exorcists",
+  "anime": "Exorcism",
+  "kami": [
+   "Mononoke The Movie: The Phantom in the Rain",
+   "2024 · MOVIE"
+  ],
+  "answers": [
+   [
+    "Jigoku Sensei Nube (1996)",
+    4,
+    "",
+    []
+   ],
+   [
+    "Ghost Sweeper Mikami",
+    4,
+    "",
+    []
+   ],
+   [
+    "Tokyo Babylon",
+    4,
+    "",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name an anime about aviation",
+  "anime": "Aviation",
+  "kami": [
+   "The Sky Crawlers",
+   "2008 · MOVIE"
+  ],
+  "answers": [
+   [
+    "Yukikaze",
+    4,
+    "",
+    []
+   ],
+   [
+    "Stratos 4",
+    4,
+    "",
+    []
+   ],
+   [
+    "Sky Girls",
+    4,
+    "",
+    []
+   ],
+   [
+    "World Witches Take Off!",
+    4,
+    "",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name an anime with butlers",
+  "anime": "Butler",
+  "kami": [
+   "The Dinner Table Detective",
+   "2025 · TV"
+  ],
+  "answers": [
+   [
+    "Butlers: Chitose Momotose Monogatari",
+    4,
+    "",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name a character with horns",
+  "trait": [
+   "has horns"
+  ],
+  "kami": [
+   "Ulti",
+   "ONE PIECE"
+  ],
+  "answers": [
+   [
+    "Kaido",
+    4,
+    "ONE PIECE",
+    []
+   ],
+   [
+    "Magellan",
+    4,
+    "ONE PIECE",
+    []
+   ],
+   [
+    "Kaguya Otsutsuki",
+    4,
+    "Naruto: Shippuden",
+    []
+   ],
+   [
+    "Momoshiki Otsutsuki",
+    4,
+    "Boruto: Naruto Next Generations",
+    []
+   ],
+   [
+    "Dabura",
+    4,
+    "Dragon Ball Z",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name a mercenary or bounty hunter",
+  "trait": [
+   "mercenary",
+   "bounty hunter"
+  ],
+  "kami": [
+   "Pip Bernadotte",
+   "Hellsing Ultimate"
+  ],
+  "answers": [
+   [
+    "D",
+    4,
+    "Vampire Hunter D",
+    []
+   ],
+   [
+    "Shin Kazama",
+    4,
+    "Area 88",
+    []
+   ],
+   [
+    "Ricardo Welkin",
+    4,
+    "Re:ZERO -Starting Life in Another World-",
+    []
+   ]
+  ]
+ }
+]

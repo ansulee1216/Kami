@@ -1,0 +1,1320 @@
+{
+ "date": "2026-12-30",
+ "items": [
+  {
+   "q": "Name an anime with exorcists",
+   "kind": "anime",
+   "action": "add",
+   "name": "Mob Psycho 100 II",
+   "evidence": "known canon",
+   "note": "Reigen's Spirits and Such exorcism agency",
+   "tag": "Exorcism",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with exorcists",
+   "kind": "anime",
+   "action": "add",
+   "name": "Mob Psycho 100 III",
+   "evidence": "known canon",
+   "note": "Reigen's Spirits and Such exorcism agency",
+   "tag": "Exorcism",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with exorcists",
+   "kind": "anime",
+   "action": "add",
+   "name": "InuYasha",
+   "evidence": "known canon",
+   "note": "Miroku the monk and Kikyo/Kagome the priestesses exorcise demons",
+   "tag": "Exorcism",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with exorcists",
+   "kind": "anime",
+   "action": "add",
+   "name": "Yu Yu Hakusho: Ghostfiles",
+   "evidence": "known canon",
+   "note": "Yusuke as Spirit Detective, Genkai's spirit training against demons",
+   "tag": "Exorcism",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with exorcists",
+   "kind": "anime",
+   "action": "add",
+   "name": "Beyond the Boundary",
+   "evidence": "known canon",
+   "note": "Spirit World Warriors exterminate youmu",
+   "tag": "Exorcism",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with exorcists",
+   "kind": "anime",
+   "action": "add",
+   "name": "Nisemonogatari",
+   "evidence": "known canon",
+   "note": "Apparition specialists (Kagenui, Oshino) like Bakemonogatari, which is accepted",
+   "tag": "Exorcism",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with exorcists",
+   "kind": "anime",
+   "action": "add",
+   "name": "Monogatari Series Second Season",
+   "evidence": "known canon",
+   "note": "Apparition specialists (Kagenui, Oshino) like Bakemonogatari, which is accepted",
+   "tag": "Exorcism",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with exorcists",
+   "kind": "anime",
+   "action": "add",
+   "name": "Kekkaishi",
+   "evidence": "https://en.wikipedia.org/wiki/Kekkaishi",
+   "note": "Barrier masters exterminate ayakashi",
+   "tag": "Exorcism",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with exorcists",
+   "kind": "anime",
+   "action": "add",
+   "name": "Ushio and Tora (TV)",
+   "evidence": "known canon",
+   "note": "Ushio's Beast Spear and the Kouhamei exorcists; season 2 already accepted",
+   "tag": "Exorcism",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with exorcists",
+   "kind": "anime",
+   "action": "add",
+   "name": "xxxHOLiC",
+   "evidence": "known canon",
+   "note": "Doumeki's purifying bow, spirit-cleansing jobs",
+   "tag": "Exorcism",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with exorcists",
+   "kind": "anime",
+   "action": "add",
+   "name": "Ghost Stories",
+   "evidence": "known canon",
+   "note": "Satsuki seals ghosts with her mother's book",
+   "tag": "Exorcism",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with exorcists",
+   "kind": "anime",
+   "action": "add",
+   "name": "Shonen Onmyoji",
+   "evidence": "known canon",
+   "note": "Onmyoji Masahiro exorcises demons",
+   "tag": "Exorcism",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with exorcists",
+   "kind": "anime",
+   "action": "add",
+   "name": "Jigoku Sensei Nube (1996)",
+   "evidence": "https://www.anime-planet.com/anime/tags/exorcists",
+   "note": "Exorcist protagonist(s)",
+   "tag": "Exorcism",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with exorcists",
+   "kind": "anime",
+   "action": "add",
+   "name": "Ghost Sweeper Mikami",
+   "evidence": "https://www.anime-planet.com/anime/tags/exorcists",
+   "note": "Exorcist protagonist(s)",
+   "tag": "Exorcism",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with exorcists",
+   "kind": "anime",
+   "action": "add",
+   "name": "Muhyo & Roji's Bureau of Supernatural Investigation",
+   "evidence": "https://www.anime-planet.com/anime/tags/exorcists",
+   "note": "Exorcist protagonist(s)",
+   "tag": "Exorcism",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with exorcists",
+   "kind": "anime",
+   "action": "add",
+   "name": "Tokyo Babylon",
+   "evidence": "https://www.anime-planet.com/anime/tags/exorcists",
+   "note": "Exorcist protagonist(s)",
+   "tag": "Exorcism",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime about aviation",
+   "kind": "anime",
+   "action": "add",
+   "name": "Macross Frontier",
+   "evidence": "known canon",
+   "note": "Valkyrie fighter pilots; Macross and Macross Plus already accepted",
+   "tag": "Aviation",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime about aviation",
+   "kind": "anime",
+   "action": "add",
+   "name": "Macross Delta",
+   "evidence": "known canon",
+   "note": "Valkyrie fighter pilots; Macross and Macross Plus already accepted",
+   "tag": "Aviation",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime about aviation",
+   "kind": "anime",
+   "action": "add",
+   "name": "Macross Zero",
+   "evidence": "known canon",
+   "note": "Valkyrie fighter pilots; Macross and Macross Plus already accepted",
+   "tag": "Aviation",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime about aviation",
+   "kind": "anime",
+   "action": "add",
+   "name": "Macross 7",
+   "evidence": "known canon",
+   "note": "Valkyrie fighter pilots; Macross and Macross Plus already accepted",
+   "tag": "Aviation",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime about aviation",
+   "kind": "anime",
+   "action": "add",
+   "name": "Area 88",
+   "evidence": "https://en.wikipedia.org/wiki/Area_88",
+   "note": "Mercenary fighter pilots",
+   "tag": "Aviation",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime about aviation",
+   "kind": "anime",
+   "action": "add",
+   "name": "Saga of Tanya the Evil",
+   "evidence": "known canon",
+   "note": "Aerial mage air battalion, like Strike Witches",
+   "tag": "Aviation",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime about aviation",
+   "kind": "anime",
+   "action": "add",
+   "name": "Saga of Tanya the Evil - the Movie -",
+   "evidence": "known canon",
+   "note": "Aerial mage air battalion, like Strike Witches",
+   "tag": "Aviation",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime about aviation",
+   "kind": "anime",
+   "action": "add",
+   "name": "Yukikaze",
+   "evidence": "https://www.sportskeeda.com/anime/10-best-flying-anime-pilots-aviation",
+   "note": "Fighter pilot / aviation series",
+   "tag": "Aviation",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime about aviation",
+   "kind": "anime",
+   "action": "add",
+   "name": "Stratos 4",
+   "evidence": "https://www.sportskeeda.com/anime/10-best-flying-anime-pilots-aviation",
+   "note": "Fighter pilot / aviation series",
+   "tag": "Aviation",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime about aviation",
+   "kind": "anime",
+   "action": "add",
+   "name": "Sky Girls",
+   "evidence": "https://www.sportskeeda.com/anime/10-best-flying-anime-pilots-aviation",
+   "note": "Fighter pilot / aviation series",
+   "tag": "Aviation",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime about aviation",
+   "kind": "anime",
+   "action": "add",
+   "name": "World Witches Take Off!",
+   "evidence": "https://www.sportskeeda.com/anime/10-best-flying-anime-pilots-aviation",
+   "note": "Fighter pilot / aviation series",
+   "tag": "Aviation",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with butlers",
+   "kind": "anime",
+   "action": "add",
+   "name": "Hellsing",
+   "evidence": "known canon",
+   "note": "Walter C. Dornez, the Hellsing family butler",
+   "tag": "Butler",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with butlers",
+   "kind": "anime",
+   "action": "add",
+   "name": "Overlord III",
+   "evidence": "known canon",
+   "note": "Sebas Tian, Nazarick's butler; Overlord I/II already accepted",
+   "tag": "Butler",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with butlers",
+   "kind": "anime",
+   "action": "add",
+   "name": "Overlord IV",
+   "evidence": "known canon",
+   "note": "Sebas Tian, Nazarick's butler; Overlord I/II already accepted",
+   "tag": "Butler",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with butlers",
+   "kind": "anime",
+   "action": "add",
+   "name": "Hunter x Hunter (2011)",
+   "evidence": "known canon",
+   "note": "Gotoh and the Zoldyck family butlers",
+   "tag": "Butler",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with butlers",
+   "kind": "anime",
+   "action": "add",
+   "name": "Hunter x Hunter",
+   "evidence": "known canon",
+   "note": "Gotoh and the Zoldyck family butlers",
+   "tag": "Butler",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with butlers",
+   "kind": "anime",
+   "action": "add",
+   "name": "Butlers: Chitose Momotose Monogatari",
+   "evidence": "https://en.wikipedia.org/wiki/Butlers:_Chitose_Momotose_Monogatari",
+   "note": "Butler title characters",
+   "tag": "Butler",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character with horns",
+   "kind": "character",
+   "action": "add",
+   "name": "Chopper Tony Tony",
+   "show": "ONE PIECE",
+   "evidence": "known canon",
+   "note": "Reindeer antlers",
+   "trait": "has horns",
+   "accepts": [
+    "has horns"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with horns",
+   "kind": "character",
+   "action": "add",
+   "name": "Ulquiorra Cifer",
+   "show": "Bleach",
+   "evidence": "https://www.ranker.com/list/anime-characters-with-horns/ranker-anime",
+   "note": "Horned helmet mask remnant",
+   "trait": "has horns",
+   "accepts": [
+    "has horns"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with horns",
+   "kind": "character",
+   "action": "add",
+   "name": "Mina Ashido",
+   "show": "My Hero Academia",
+   "evidence": "https://www.ranker.com/list/anime-characters-with-horns/ranker-anime",
+   "note": "Small horns on her head",
+   "trait": "has horns",
+   "accepts": [
+    "has horns"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with horns",
+   "kind": "character",
+   "action": "add",
+   "name": "Nezuko Kamado",
+   "show": "Demon Slayer: Kimetsu no Yaiba",
+   "evidence": "known canon",
+   "note": "Grows a horn in her awakened demon form",
+   "trait": "has horns",
+   "accepts": [
+    "has horns"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with horns",
+   "kind": "character",
+   "action": "add",
+   "name": "Shion",
+   "show": "That Time I Got Reincarnated as a Slime",
+   "evidence": "known canon",
+   "note": "Kijin (ogre) horn",
+   "trait": "has horns",
+   "accepts": [
+    "has horns"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with horns",
+   "kind": "character",
+   "action": "add",
+   "name": "Benimaru",
+   "show": "That Time I Got Reincarnated as a Slime",
+   "evidence": "known canon",
+   "note": "Kijin (ogre) horns",
+   "trait": "has horns",
+   "accepts": [
+    "has horns"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with horns",
+   "kind": "character",
+   "action": "add",
+   "name": "Shuna",
+   "show": "That Time I Got Reincarnated as a Slime",
+   "evidence": "known canon",
+   "note": "Kijin (ogre) horns",
+   "trait": "has horns",
+   "accepts": [
+    "has horns"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with horns",
+   "kind": "character",
+   "action": "add",
+   "name": "Hakurou",
+   "show": "That Time I Got Reincarnated as a Slime",
+   "evidence": "known canon",
+   "note": "Kijin (ogre) horns",
+   "trait": "has horns",
+   "accepts": [
+    "has horns"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with horns",
+   "kind": "character",
+   "action": "add",
+   "name": "Souei",
+   "show": "That Time I Got Reincarnated as a Slime",
+   "evidence": "known canon",
+   "note": "Kijin (ogre) horn",
+   "trait": "has horns",
+   "accepts": [
+    "has horns"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with horns",
+   "kind": "character",
+   "action": "add",
+   "name": "Ranga",
+   "show": "That Time I Got Reincarnated as a Slime",
+   "evidence": "known canon",
+   "note": "Tempest Star Wolf horn",
+   "trait": "has horns",
+   "accepts": [
+    "has horns"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with horns",
+   "kind": "character",
+   "action": "add",
+   "name": "Aura",
+   "show": "Frieren: Beyond Journey’s End",
+   "evidence": "known canon",
+   "note": "Demons in Frieren have horns",
+   "trait": "has horns",
+   "accepts": [
+    "has horns"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with horns",
+   "kind": "character",
+   "action": "add",
+   "name": "Elma",
+   "show": "Miss Kobayashi's Dragon Maid",
+   "evidence": "known canon",
+   "note": "Dragon horn",
+   "trait": "has horns",
+   "accepts": [
+    "has horns"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with horns",
+   "kind": "character",
+   "action": "add",
+   "name": "Quetzalcoatl",
+   "show": "Miss Kobayashi's Dragon Maid",
+   "evidence": "known canon",
+   "note": "Lucoa's dragon horns",
+   "trait": "has horns",
+   "accepts": [
+    "has horns"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with horns",
+   "kind": "character",
+   "action": "add",
+   "name": "Ilulu",
+   "show": "Miss Kobayashi's Dragon Maid S",
+   "evidence": "known canon",
+   "note": "Dragon horns",
+   "trait": "has horns",
+   "accepts": [
+    "has horns"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with horns",
+   "kind": "character",
+   "action": "add",
+   "name": "Freeza",
+   "show": "Dragon Ball Z",
+   "evidence": "known canon",
+   "note": "Horns in his first form",
+   "trait": "has horns",
+   "accepts": [
+    "has horns"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with horns",
+   "kind": "character",
+   "action": "add",
+   "name": "Zodd",
+   "show": "Berserk",
+   "evidence": "known canon",
+   "note": "Nosferatu Zodd's horns",
+   "trait": "has horns",
+   "accepts": [
+    "has horns"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with horns",
+   "kind": "character",
+   "action": "add",
+   "name": "Hoozuki",
+   "show": "Hozuki's Coolheadedness",
+   "evidence": "known canon",
+   "note": "Oni horn",
+   "trait": "has horns",
+   "accepts": [
+    "has horns"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with horns",
+   "kind": "character",
+   "action": "add",
+   "name": "Satan Jacob",
+   "show": "The Devil is a Part-Timer!",
+   "evidence": "known canon",
+   "note": "Demon King form horns",
+   "trait": "has horns",
+   "accepts": [
+    "has horns"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with horns",
+   "kind": "character",
+   "action": "add",
+   "name": "Nana",
+   "show": "Elfen Lied",
+   "evidence": "known canon",
+   "note": "Diclonius horns",
+   "trait": "has horns",
+   "accepts": [
+    "has horns"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with horns",
+   "kind": "character",
+   "action": "add",
+   "name": "Hiro",
+   "show": "DARLING in the FRANXX",
+   "evidence": "known canon",
+   "note": "Grows horns late in the series",
+   "trait": "has horns",
+   "accepts": [
+    "has horns"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with horns",
+   "kind": "character",
+   "action": "add",
+   "name": "Wamuu",
+   "show": "JoJo's Bizarre Adventure (TV)",
+   "evidence": "known canon",
+   "note": "Horn on his forehead",
+   "trait": "has horns",
+   "accepts": [
+    "has horns"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with horns",
+   "kind": "character",
+   "action": "add",
+   "name": "Sullivan",
+   "show": "Welcome to Demon School! Iruma-kun",
+   "evidence": "known canon",
+   "note": "Demon horns",
+   "trait": "has horns",
+   "accepts": [
+    "has horns"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with horns",
+   "kind": "character",
+   "action": "add",
+   "name": "Ruri Aoki",
+   "show": "Ruri Dragon",
+   "evidence": "known canon",
+   "note": "Wakes up with dragon horns",
+   "trait": "has horns",
+   "accepts": [
+    "has horns"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with horns",
+   "kind": "character",
+   "action": "add",
+   "name": "Hanyuu Furude",
+   "show": "When They Cry Kai",
+   "evidence": "known canon",
+   "note": "Horns",
+   "trait": "has horns",
+   "accepts": [
+    "has horns"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with horns",
+   "kind": "character",
+   "action": "add",
+   "name": "Liebe",
+   "show": "Black Clover",
+   "evidence": "known canon",
+   "note": "Devil horns",
+   "trait": "has horns",
+   "accepts": [
+    "has horns"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with horns",
+   "kind": "character",
+   "action": "add",
+   "name": "Asta",
+   "show": "Black Clover",
+   "evidence": "known canon",
+   "note": "Horn in his devil union form",
+   "trait": "has horns",
+   "accepts": [
+    "has horns"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with horns",
+   "kind": "character",
+   "action": "add",
+   "name": "Kaido",
+   "show": "ONE PIECE",
+   "evidence": "https://www.ranker.com/list/anime-characters-with-horns/ranker-anime",
+   "note": "Horned Emperor of the Beasts",
+   "trait": "has horns",
+   "accepts": [
+    "has horns"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character with horns",
+   "kind": "character",
+   "action": "add",
+   "name": "Magellan",
+   "show": "ONE PIECE",
+   "evidence": "known canon",
+   "note": "Impel Down warden's horns",
+   "trait": "has horns",
+   "accepts": [
+    "has horns"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character with horns",
+   "kind": "character",
+   "action": "add",
+   "name": "Lum",
+   "show": "Urusei Yatsura",
+   "evidence": "https://www.ranker.com/list/anime-characters-with-horns/ranker-anime",
+   "note": "Oni horns",
+   "trait": "has horns",
+   "accepts": [
+    "has horns"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with horns",
+   "kind": "character",
+   "action": "add",
+   "name": "Kaguya Otsutsuki",
+   "show": "Naruto: Shippuden",
+   "evidence": "known canon",
+   "note": "Horns",
+   "trait": "has horns",
+   "accepts": [
+    "has horns"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character with horns",
+   "kind": "character",
+   "action": "add",
+   "name": "Momoshiki Otsutsuki",
+   "show": "Boruto: Naruto Next Generations",
+   "evidence": "known canon",
+   "note": "Horns",
+   "trait": "has horns",
+   "accepts": [
+    "has horns"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character with horns",
+   "kind": "character",
+   "action": "add",
+   "name": "Dabura",
+   "show": "Dragon Ball Z",
+   "evidence": "known canon",
+   "note": "Demon King horns",
+   "trait": "has horns",
+   "accepts": [
+    "has horns"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character with horns",
+   "kind": "character",
+   "action": "remove",
+   "name": "Allen Walker",
+   "show": "D.Gray-man",
+   "trait": "has horns",
+   "evidence": "known canon",
+   "note": "No horns in his design",
+   "accepts": [
+    "has horns"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character with horns",
+   "kind": "character",
+   "action": "remove",
+   "name": "Tenya Iida",
+   "show": "My Hero Academia",
+   "trait": "has horns",
+   "evidence": "known canon",
+   "note": "No horns; his quirk is engines in his calves",
+   "accepts": [
+    "has horns"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character with horns",
+   "kind": "character",
+   "action": "remove",
+   "name": "Gash Bell",
+   "show": "Zatch Bell!",
+   "trait": "has horns",
+   "evidence": "known canon",
+   "note": "No horns in his design",
+   "accepts": [
+    "has horns"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a mercenary or bounty hunter",
+   "kind": "character",
+   "action": "add",
+   "name": "Jet Black",
+   "show": "Cowboy Bebop",
+   "evidence": "https://www.sportskeeda.com/anime/10-best-anime-bounty-hunters",
+   "note": "Bounty hunter, captain of the Bebop",
+   "trait": "mercenary",
+   "accepts": [
+    "mercenary",
+    "bounty hunter"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a mercenary or bounty hunter",
+   "kind": "character",
+   "action": "add",
+   "name": "Edward Wong Hau Pepelu Tivrusky IV",
+   "show": "Cowboy Bebop",
+   "evidence": "known canon",
+   "note": "Hacker in the Bebop bounty-hunting crew",
+   "trait": "mercenary",
+   "accepts": [
+    "mercenary",
+    "bounty hunter"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a mercenary or bounty hunter",
+   "kind": "character",
+   "action": "add",
+   "name": "Dutch",
+   "show": "Black Lagoon",
+   "evidence": "known canon",
+   "note": "Lagoon Company mercenary leader",
+   "trait": "mercenary",
+   "accepts": [
+    "mercenary",
+    "bounty hunter"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a mercenary or bounty hunter",
+   "kind": "character",
+   "action": "add",
+   "name": "Benny",
+   "show": "Black Lagoon",
+   "evidence": "known canon",
+   "note": "Lagoon Company mercenary",
+   "trait": "mercenary",
+   "accepts": [
+    "mercenary",
+    "bounty hunter"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a mercenary or bounty hunter",
+   "kind": "character",
+   "action": "add",
+   "name": "Kakuzu",
+   "show": "Naruto: Shippuden",
+   "evidence": "known canon",
+   "note": "Akatsuki's bounty collector",
+   "trait": "mercenary",
+   "accepts": [
+    "mercenary",
+    "bounty hunter"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a mercenary or bounty hunter",
+   "kind": "character",
+   "action": "add",
+   "name": "Zabuza Momochi",
+   "show": "Naruto",
+   "evidence": "known canon",
+   "note": "Hired by Gato as a mercenary",
+   "trait": "mercenary",
+   "accepts": [
+    "mercenary",
+    "bounty hunter"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a mercenary or bounty hunter",
+   "kind": "character",
+   "action": "add",
+   "name": "Sanosuke Sagara",
+   "show": "Rurouni Kenshin",
+   "evidence": "known canon",
+   "note": "Fighter for hire (Zanza)",
+   "trait": "mercenary",
+   "accepts": [
+    "mercenary",
+    "bounty hunter"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a mercenary or bounty hunter",
+   "kind": "character",
+   "action": "add",
+   "name": "Bjorn",
+   "show": "Vinland Saga",
+   "evidence": "known canon",
+   "note": "Askeladd's mercenary band",
+   "trait": "mercenary",
+   "accepts": [
+    "mercenary",
+    "bounty hunter"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a mercenary or bounty hunter",
+   "kind": "character",
+   "action": "add",
+   "name": "Thorfinn Karlsefni",
+   "show": "Vinland Saga",
+   "evidence": "known canon",
+   "note": "Fought in Askeladd's mercenary band",
+   "trait": "mercenary",
+   "accepts": [
+    "mercenary",
+    "bounty hunter"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a mercenary or bounty hunter",
+   "kind": "character",
+   "action": "add",
+   "name": "Judeau",
+   "show": "Berserk",
+   "evidence": "known canon",
+   "note": "Band of the Hawk mercenary",
+   "trait": "mercenary",
+   "accepts": [
+    "mercenary",
+    "bounty hunter"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a mercenary or bounty hunter",
+   "kind": "character",
+   "action": "add",
+   "name": "Maine",
+   "show": "Cyberpunk: Edgerunners",
+   "evidence": "known canon",
+   "note": "Edgerunner mercenary crew leader",
+   "trait": "mercenary",
+   "accepts": [
+    "mercenary",
+    "bounty hunter"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a mercenary or bounty hunter",
+   "kind": "character",
+   "action": "add",
+   "name": "Dandy",
+   "show": "Space Dandy",
+   "evidence": "known canon",
+   "note": "Alien bounty hunter",
+   "trait": "mercenary",
+   "accepts": [
+    "mercenary",
+    "bounty hunter"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a mercenary or bounty hunter",
+   "kind": "character",
+   "action": "add",
+   "name": "Jonathan Mar",
+   "show": "Jormungand",
+   "evidence": "known canon",
+   "note": "Former child soldier, Koko's hired guard",
+   "trait": "mercenary",
+   "accepts": [
+    "mercenary",
+    "bounty hunter"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a mercenary or bounty hunter",
+   "kind": "character",
+   "action": "add",
+   "name": "Sofia Velmer",
+   "show": "Jormungand",
+   "evidence": "known canon",
+   "note": "Valmet, Koko's mercenary bodyguard",
+   "trait": "mercenary",
+   "accepts": [
+    "mercenary",
+    "bounty hunter"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a mercenary or bounty hunter",
+   "kind": "character",
+   "action": "add",
+   "name": "Kurz Weber",
+   "show": "Full Metal Panic!",
+   "evidence": "known canon",
+   "note": "Mithril mercenary",
+   "trait": "mercenary",
+   "accepts": [
+    "mercenary",
+    "bounty hunter"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a mercenary or bounty hunter",
+   "kind": "character",
+   "action": "add",
+   "name": "Melissa Mao",
+   "show": "Full Metal Panic!",
+   "evidence": "known canon",
+   "note": "Mithril mercenary",
+   "trait": "mercenary",
+   "accepts": [
+    "mercenary",
+    "bounty hunter"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a mercenary or bounty hunter",
+   "kind": "character",
+   "action": "add",
+   "name": "Train Heartnet",
+   "show": "Black Cat",
+   "evidence": "https://www.sportskeeda.com/anime/10-best-anime-bounty-hunters",
+   "note": "Sweeper (bounty hunter)",
+   "trait": "mercenary",
+   "accepts": [
+    "mercenary",
+    "bounty hunter"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a mercenary or bounty hunter",
+   "kind": "character",
+   "action": "add",
+   "name": "Sven Vollfied",
+   "show": "Black Cat",
+   "evidence": "https://www.sportskeeda.com/anime/10-best-anime-bounty-hunters",
+   "note": "Sweeper (bounty hunter)",
+   "trait": "mercenary",
+   "accepts": [
+    "mercenary",
+    "bounty hunter"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a mercenary or bounty hunter",
+   "kind": "character",
+   "action": "add",
+   "name": "Rally Vincent",
+   "show": "Gunsmith Cats",
+   "evidence": "known canon",
+   "note": "Bounty hunter",
+   "trait": "mercenary",
+   "accepts": [
+    "mercenary",
+    "bounty hunter"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a mercenary or bounty hunter",
+   "kind": "character",
+   "action": "add",
+   "name": "Mikazuki Augus",
+   "show": "Mobile Suit GUNDAM Iron Blooded Orphans",
+   "evidence": "known canon",
+   "note": "Tekkadan private military company",
+   "trait": "mercenary",
+   "accepts": [
+    "mercenary",
+    "bounty hunter"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a mercenary or bounty hunter",
+   "kind": "character",
+   "action": "add",
+   "name": "Orga Itsuka",
+   "show": "Mobile Suit GUNDAM Iron Blooded Orphans",
+   "evidence": "known canon",
+   "note": "Leads Tekkadan mercenary company",
+   "trait": "mercenary",
+   "accepts": [
+    "mercenary",
+    "bounty hunter"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a mercenary or bounty hunter",
+   "kind": "character",
+   "action": "add",
+   "name": "Kiritsugu Emiya",
+   "show": "Fate/Zero",
+   "evidence": "known canon",
+   "note": "Freelance Magus Killer/mercenary",
+   "trait": "mercenary",
+   "accepts": [
+    "mercenary",
+    "bounty hunter"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a mercenary or bounty hunter",
+   "kind": "character",
+   "action": "add",
+   "name": "Touji Fushiguro",
+   "show": "JUJUTSU KAISEN Season 2",
+   "evidence": "known canon",
+   "note": "Sorcerer killer for hire",
+   "trait": "mercenary",
+   "accepts": [
+    "mercenary",
+    "bounty hunter"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a mercenary or bounty hunter",
+   "kind": "character",
+   "action": "add",
+   "name": "Zoro Roronoa",
+   "show": "ONE PIECE",
+   "evidence": "known canon",
+   "note": "Was a pirate hunter (bounty hunter)",
+   "trait": "mercenary",
+   "accepts": [
+    "mercenary",
+    "bounty hunter"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a mercenary or bounty hunter",
+   "kind": "character",
+   "action": "add",
+   "name": "I-Jin Yu",
+   "show": "Teenage Mercenary",
+   "evidence": "known canon",
+   "note": "Former child mercenary",
+   "trait": "mercenary",
+   "accepts": [
+    "mercenary",
+    "bounty hunter"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a mercenary or bounty hunter",
+   "kind": "character",
+   "action": "add",
+   "name": "D",
+   "show": "Vampire Hunter D",
+   "evidence": "known canon",
+   "note": "Vampire hunter for hire",
+   "trait": "mercenary",
+   "accepts": [
+    "mercenary",
+    "bounty hunter"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a mercenary or bounty hunter",
+   "kind": "character",
+   "action": "add",
+   "name": "Shin Kazama",
+   "show": "Area 88",
+   "evidence": "known canon",
+   "note": "Mercenary fighter pilot",
+   "trait": "mercenary",
+   "accepts": [
+    "mercenary",
+    "bounty hunter"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a mercenary or bounty hunter",
+   "kind": "character",
+   "action": "add",
+   "name": "Ricardo Welkin",
+   "show": "Re:ZERO -Starting Life in Another World-",
+   "evidence": "known canon",
+   "note": "Leader of the Iron Fang mercenaries",
+   "trait": "mercenary",
+   "accepts": [
+    "mercenary",
+    "bounty hunter"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a mercenary or bounty hunter",
+   "kind": "character",
+   "action": "remove",
+   "name": "Yoshikage Kira",
+   "show": "JoJo's Bizarre Adventure: Diamond is Unbreakable",
+   "trait": "mercenary",
+   "evidence": "known canon",
+   "note": "Office worker and serial killer, not a mercenary",
+   "accepts": [
+    "mercenary",
+    "bounty hunter"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a mercenary or bounty hunter",
+   "kind": "character",
+   "action": "remove",
+   "name": "Aerith Gainsborough",
+   "show": "Final Fantasy VII: Advent Children",
+   "trait": "mercenary",
+   "evidence": "known canon",
+   "note": "Flower seller; Cloud is the mercenary",
+   "accepts": [
+    "mercenary",
+    "bounty hunter"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a mercenary or bounty hunter",
+   "kind": "character",
+   "action": "remove",
+   "name": "Echidna",
+   "show": "Re:ZERO -Starting Life in Another World- Season 2",
+   "trait": "mercenary",
+   "evidence": "known canon",
+   "note": "Witch of Greed, not a mercenary",
+   "accepts": [
+    "mercenary",
+    "bounty hunter"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a mercenary or bounty hunter",
+   "kind": "character",
+   "action": "remove",
+   "name": "Tenshinhan",
+   "show": "Dragon Ball Z",
+   "trait": "mercenary",
+   "evidence": "known canon",
+   "note": "Martial artist; the mercenary assassin is Tao Pai Pai",
+   "accepts": [
+    "mercenary",
+    "bounty hunter"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a mercenary or bounty hunter",
+   "kind": "character",
+   "action": "remove",
+   "name": "Barry the Chopper",
+   "show": "Fullmetal Alchemist",
+   "trait": "mercenary",
+   "evidence": "known canon",
+   "note": "Serial killer butcher, not a mercenary",
+   "accepts": [
+    "mercenary",
+    "bounty hunter"
+   ],
+   "result": "will remove"
+  }
+ ]
+}
