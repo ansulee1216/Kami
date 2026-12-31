@@ -1,0 +1,941 @@
+{
+ "date": "2026-12-31",
+ "items": [
+  {
+   "q": "Name an anime about dancing",
+   "kind": "anime",
+   "action": "add",
+   "name": "Tribe Cool Crew",
+   "evidence": "https://wegotthiscovered.com/anime/the-best-dancing-anime-of-all-time/",
+   "note": "street-dance anime",
+   "tag": "Dancing",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime about dancing",
+   "kind": "anime",
+   "action": "add",
+   "name": "Brave Beats",
+   "evidence": "https://wegotthiscovered.com/anime/the-best-dancing-anime-of-all-time/",
+   "note": "street-dance anime",
+   "tag": "Dancing",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime about dancing",
+   "kind": "anime",
+   "action": "add",
+   "name": "Pretty Rhythm: Aurora Dream",
+   "evidence": "known canon",
+   "note": "prism-show dance competitions",
+   "tag": "Dancing",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime about dancing",
+   "kind": "anime",
+   "action": "add",
+   "name": "King of Prism by PrettyRhythm",
+   "evidence": "known canon",
+   "note": "prism-show dance performances",
+   "tag": "Dancing",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime about dancing",
+   "kind": "anime",
+   "action": "add",
+   "name": "PriPara",
+   "evidence": "known canon",
+   "note": "idol dance live shows",
+   "tag": "Dancing",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime about dancing",
+   "kind": "anime",
+   "action": "add",
+   "name": "Hula Fulla Dance",
+   "evidence": "known canon",
+   "note": "hula dance movie",
+   "tag": "Dancing",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime about dancing",
+   "kind": "anime",
+   "action": "add",
+   "name": "Ensemble Stars!",
+   "evidence": "known canon",
+   "note": "idol unit dance performances",
+   "tag": "Dancing",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with motorcycles",
+   "kind": "anime",
+   "action": "add",
+   "name": "Megalo Box",
+   "evidence": "https://fictionhorizon.com/best-motorcycles-anime/",
+   "note": "listed among motorcycle anime",
+   "tag": "Motorcycles",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with motorcycles",
+   "kind": "anime",
+   "action": "add",
+   "name": "Genesis Climber MOSPEADA",
+   "evidence": "https://fictionhorizon.com/best-motorcycles-anime/",
+   "note": "listed among motorcycle anime",
+   "tag": "Motorcycles",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with motorcycles",
+   "kind": "anime",
+   "action": "add",
+   "name": "Circuit Angel: Ketsui no Starting Grid",
+   "evidence": "https://fictionhorizon.com/best-motorcycles-anime/",
+   "note": "listed among motorcycle anime",
+   "tag": "Motorcycles",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with motorcycles",
+   "kind": "anime",
+   "action": "add",
+   "name": "Galactic Gale Baxingar",
+   "evidence": "https://fictionhorizon.com/best-motorcycles-anime/",
+   "note": "listed among motorcycle anime",
+   "tag": "Motorcycles",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with motorcycles",
+   "kind": "anime",
+   "action": "add",
+   "name": "Scared Rider Xechs",
+   "evidence": "https://fictionhorizon.com/best-motorcycles-anime/",
+   "note": "listed among motorcycle anime",
+   "tag": "Motorcycles",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with motorcycles",
+   "kind": "anime",
+   "action": "add",
+   "name": "Venus Wars",
+   "evidence": "https://fictionhorizon.com/best-motorcycles-anime/",
+   "note": "listed among motorcycle anime",
+   "tag": "Motorcycles",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with motorcycles",
+   "kind": "anime",
+   "action": "add",
+   "name": "Futari Daka",
+   "evidence": "https://fictionhorizon.com/best-motorcycles-anime/",
+   "note": "listed among motorcycle anime",
+   "tag": "Motorcycles",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with motorcycles",
+   "kind": "anime",
+   "action": "add",
+   "name": "Robotech",
+   "evidence": "https://fictionhorizon.com/best-motorcycles-anime/",
+   "note": "listed among motorcycle anime",
+   "tag": "Motorcycles",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with motorcycles",
+   "kind": "anime",
+   "action": "add",
+   "name": "Michiko & Hatchin",
+   "evidence": "https://fictionhorizon.com/best-motorcycles-anime/",
+   "note": "listed among motorcycle anime",
+   "tag": "Motorcycles",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with motorcycles",
+   "kind": "anime",
+   "action": "add",
+   "name": "Megazone 23",
+   "evidence": "https://fictionhorizon.com/best-motorcycles-anime/",
+   "note": "listed among motorcycle anime",
+   "tag": "Motorcycles",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with motorcycles",
+   "kind": "anime",
+   "action": "add",
+   "name": "RideBack",
+   "evidence": "https://fictionhorizon.com/best-motorcycles-anime/",
+   "note": "listed among motorcycle anime",
+   "tag": "Motorcycles",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with motorcycles",
+   "kind": "anime",
+   "action": "add",
+   "name": "One Off",
+   "evidence": "https://fictionhorizon.com/best-motorcycles-anime/",
+   "note": "listed among motorcycle anime",
+   "tag": "Motorcycles",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with motorcycles",
+   "kind": "anime",
+   "action": "add",
+   "name": "Two Car",
+   "evidence": "https://fictionhorizon.com/best-motorcycles-anime/",
+   "note": "listed among motorcycle anime",
+   "tag": "Motorcycles",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with motorcycles",
+   "kind": "anime",
+   "action": "add",
+   "name": "Terror in Resonance",
+   "evidence": "https://fictionhorizon.com/best-motorcycles-anime/",
+   "note": "listed among motorcycle anime",
+   "tag": "Motorcycles",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with motorcycles",
+   "kind": "anime",
+   "action": "add",
+   "name": "Bari Bari Densetsu",
+   "evidence": "https://fictionhorizon.com/best-motorcycles-anime/",
+   "note": "listed among motorcycle anime",
+   "tag": "Motorcycles",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with motorcycles",
+   "kind": "anime",
+   "action": "add",
+   "name": "FLCL",
+   "evidence": "https://fictionhorizon.com/best-motorcycles-anime/",
+   "note": "listed among motorcycle anime",
+   "tag": "Motorcycles",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with motorcycles",
+   "kind": "anime",
+   "action": "add",
+   "name": "Akira",
+   "evidence": "https://fictionhorizon.com/best-motorcycles-anime/",
+   "note": "listed among motorcycle anime",
+   "tag": "Motorcycles",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with motorcycles",
+   "kind": "anime",
+   "action": "add",
+   "name": "GTO: Great Teacher Onizuka",
+   "evidence": "known canon",
+   "note": "Onizuka is an ex-biker who rides a motorcycle",
+   "tag": "Motorcycles",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with motorcycles",
+   "kind": "anime",
+   "action": "add",
+   "name": "High School of the Dead",
+   "evidence": "known canon",
+   "note": "Takashi and Rei escape on a motorcycle",
+   "tag": "Motorcycles",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with fairies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Midnight Occult Civil Servants",
+   "evidence": "https://www.cbr.com/best-anime-about-fairies/",
+   "note": "listed among fairy anime",
+   "tag": "Fairy",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with fairies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Bottle Fairy",
+   "evidence": "https://www.cbr.com/best-anime-about-fairies/",
+   "note": "listed among fairy anime",
+   "tag": "Fairy",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with fairies",
+   "kind": "anime",
+   "action": "add",
+   "name": "La Corda d'Oro: Primo Passo",
+   "evidence": "https://www.cbr.com/best-anime-about-fairies/",
+   "note": "listed among fairy anime",
+   "tag": "Fairy",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with fairies",
+   "kind": "anime",
+   "action": "add",
+   "name": "A Little Snow Fairy Sugar",
+   "evidence": "https://www.cbr.com/best-anime-about-fairies/",
+   "note": "listed among fairy anime",
+   "tag": "Fairy",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with fairies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Berserk",
+   "evidence": "known canon",
+   "note": "Puck the pixie-like elf travels with Guts",
+   "tag": "Fairy",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with fairies",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Seven Deadly Sins: Signs of A Holy War",
+   "evidence": "known canon",
+   "note": "King, the Fairy King, and fairy characters",
+   "tag": "Fairy",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with fairies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Witchy Precure!",
+   "evidence": "known canon",
+   "note": "Ha-chan is a fairy",
+   "tag": "Fairy",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime set in the desert",
+   "kind": "anime",
+   "action": "add",
+   "name": "Sand Land",
+   "evidence": "https://myanimelist.net/stacks/6880",
+   "note": "MAL 'Desert Zone' stack",
+   "tag": "Desert",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime set in the desert",
+   "kind": "anime",
+   "action": "add",
+   "name": "Gensoumaden Saiyuki",
+   "evidence": "https://myanimelist.net/stacks/6880",
+   "note": "MAL 'Desert Zone' stack",
+   "tag": "Desert",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime set in the desert",
+   "kind": "anime",
+   "action": "add",
+   "name": "Gun Frontier",
+   "evidence": "https://myanimelist.net/stacks/6880",
+   "note": "MAL 'Desert Zone' stack",
+   "tag": "Desert",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime set in the desert",
+   "kind": "anime",
+   "action": "add",
+   "name": "Ozma",
+   "evidence": "https://myanimelist.net/stacks/6880",
+   "note": "MAL 'Desert Zone' stack",
+   "tag": "Desert",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime set in the desert",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Third: The Girl with the Blue Eye",
+   "evidence": "https://myanimelist.net/stacks/6880",
+   "note": "MAL 'Desert Zone' stack",
+   "tag": "Desert",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime set in the desert",
+   "kind": "anime",
+   "action": "add",
+   "name": "Appare-Ranman!",
+   "evidence": "https://myanimelist.net/stacks/6880",
+   "note": "MAL 'Desert Zone' stack",
+   "tag": "Desert",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime set in the desert",
+   "kind": "anime",
+   "action": "add",
+   "name": "Area 88",
+   "evidence": "https://myanimelist.net/stacks/6880",
+   "note": "MAL 'Desert Zone' stack",
+   "tag": "Desert",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime set in the desert",
+   "kind": "anime",
+   "action": "add",
+   "name": "Asatir: Mirai no Mukashi Banashi",
+   "evidence": "https://myanimelist.net/stacks/6880",
+   "note": "MAL 'Desert Zone' stack",
+   "tag": "Desert",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime set in the desert",
+   "kind": "anime",
+   "action": "add",
+   "name": "Yuugo: Koushounin",
+   "evidence": "https://myanimelist.net/stacks/6880",
+   "note": "MAL 'Desert Zone' stack",
+   "tag": "Desert",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime set in the desert",
+   "kind": "anime",
+   "action": "add",
+   "name": "El Cazador de la Bruja",
+   "evidence": "https://myanimelist.net/stacks/6880",
+   "note": "MAL 'Desert Zone' stack",
+   "tag": "Desert",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime set in the desert",
+   "kind": "anime",
+   "action": "add",
+   "name": "Jing: King of Bandits",
+   "evidence": "https://myanimelist.net/stacks/6880",
+   "note": "MAL 'Desert Zone' stack",
+   "tag": "Desert",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime set in the desert",
+   "kind": "anime",
+   "action": "add",
+   "name": "Sword Art Online Alternative: Gun Gale Online",
+   "evidence": "https://myanimelist.net/stacks/6880",
+   "note": "MAL 'Desert Zone' stack",
+   "tag": "Desert",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime set in the desert",
+   "kind": "anime",
+   "action": "add",
+   "name": "Combat Mecha Xabungle",
+   "evidence": "https://myanimelist.net/stacks/6880",
+   "note": "MAL 'Desert Zone' stack",
+   "tag": "Desert",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime set in the desert",
+   "kind": "anime",
+   "action": "add",
+   "name": "JoJo's Bizarre Adventure: Stardust Crusaders - Battle in Egypt",
+   "evidence": "https://myanimelist.net/stacks/6880",
+   "note": "MAL 'Desert Zone' stack",
+   "tag": "Desert",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime set in the desert",
+   "kind": "anime",
+   "action": "add",
+   "name": "Casshern Sins",
+   "evidence": "https://myanimelist.net/stacks/6880",
+   "note": "MAL 'Desert Zone' stack",
+   "tag": "Desert",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime set in the desert",
+   "kind": "anime",
+   "action": "add",
+   "name": "Gun x Sword",
+   "evidence": "https://myanimelist.net/stacks/6880",
+   "note": "MAL 'Desert Zone' stack",
+   "tag": "Desert",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime set in the desert",
+   "kind": "anime",
+   "action": "add",
+   "name": "Kaze no Na wa Amnesia",
+   "evidence": "https://myanimelist.net/stacks/6880",
+   "note": "MAL 'Desert Zone' stack",
+   "tag": "Desert",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime set in the desert",
+   "kind": "anime",
+   "action": "add",
+   "name": "Wild Arms: Twilight Venom",
+   "evidence": "https://myanimelist.net/stacks/6880",
+   "note": "MAL 'Desert Zone' stack",
+   "tag": "Desert",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime set in the desert",
+   "kind": "anime",
+   "action": "add",
+   "name": "Arabian Nights: Sinbad's Adventures",
+   "evidence": "https://myanimelist.net/stacks/6880",
+   "note": "MAL 'Desert Zone' stack",
+   "tag": "Desert",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime set in the desert",
+   "kind": "anime",
+   "action": "add",
+   "name": "Venus Wars",
+   "evidence": "https://myanimelist.net/stacks/6880",
+   "note": "MAL 'Desert Zone' stack",
+   "tag": "Desert",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime set in the desert",
+   "kind": "anime",
+   "action": "add",
+   "name": "Cannon Busters",
+   "evidence": "https://myanimelist.net/stacks/6880",
+   "note": "MAL 'Desert Zone' stack",
+   "tag": "Desert",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime set in the desert",
+   "kind": "anime",
+   "action": "add",
+   "name": "Children of the Whales",
+   "evidence": "https://myanimelist.net/stacks/6880",
+   "note": "MAL 'Desert Zone' stack",
+   "tag": "Desert",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime set in the desert",
+   "kind": "anime",
+   "action": "add",
+   "name": "Nomad: Megalo Box 2",
+   "evidence": "https://myanimelist.net/stacks/6880",
+   "note": "MAL 'Desert Zone' stack",
+   "tag": "Desert",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime set in the desert",
+   "kind": "anime",
+   "action": "add",
+   "name": "Shin Angyo Onshi",
+   "evidence": "https://myanimelist.net/stacks/6880",
+   "note": "MAL 'Desert Zone' stack",
+   "tag": "Desert",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime set in the desert",
+   "kind": "anime",
+   "action": "add",
+   "name": "Trigun",
+   "evidence": "https://myanimelist.net/stacks/6880",
+   "note": "MAL 'Desert Zone' stack",
+   "tag": "Desert",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime set in the desert",
+   "kind": "anime",
+   "action": "add",
+   "name": "Magi: The Labyrinth of Magic",
+   "evidence": "https://myanimelist.net/stacks/6880",
+   "note": "MAL 'Desert Zone' stack",
+   "tag": "Desert",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime set in the desert",
+   "kind": "anime",
+   "action": "add",
+   "name": "Magi: Adventure of Sinbad",
+   "evidence": "known canon",
+   "note": "desert kingdoms of the Magi world",
+   "tag": "Desert",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can transform",
+   "kind": "character",
+   "action": "add",
+   "name": "Gon Freecss",
+   "show": "Hunter x Hunter (2011)",
+   "evidence": "known canon",
+   "note": "transforms into adult Gon vs Pitou",
+   "trait": "can transform",
+   "accepts": [
+    "can transform"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can transform",
+   "kind": "character",
+   "action": "add",
+   "name": "Madoka Kaname",
+   "show": "Puella Magi Madoka Magica",
+   "evidence": "known canon",
+   "note": "magical girl transformation",
+   "trait": "can transform",
+   "accepts": [
+    "can transform"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can transform",
+   "kind": "character",
+   "action": "add",
+   "name": "Homura Akemi",
+   "show": "Puella Magi Madoka Magica",
+   "evidence": "known canon",
+   "note": "magical girl transformation",
+   "trait": "can transform",
+   "accepts": [
+    "can transform"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can transform",
+   "kind": "character",
+   "action": "add",
+   "name": "Sayaka Miki",
+   "show": "Puella Magi Madoka Magica",
+   "evidence": "known canon",
+   "note": "magical girl transformation",
+   "trait": "can transform",
+   "accepts": [
+    "can transform"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can transform",
+   "kind": "character",
+   "action": "add",
+   "name": "Mami Tomoe",
+   "show": "Puella Magi Madoka Magica",
+   "evidence": "known canon",
+   "note": "magical girl transformation",
+   "trait": "can transform",
+   "accepts": [
+    "can transform"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can transform",
+   "kind": "character",
+   "action": "add",
+   "name": "Kyouko Sakura",
+   "show": "Puella Magi Madoka Magica",
+   "evidence": "known canon",
+   "note": "magical girl transformation",
+   "trait": "can transform",
+   "accepts": [
+    "can transform"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can transform",
+   "kind": "character",
+   "action": "add",
+   "name": "Koro-sensei",
+   "show": "Assassination Classroom",
+   "evidence": "known canon",
+   "note": "Absolute Defense Form and other forms",
+   "trait": "can transform",
+   "accepts": [
+    "can transform"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can transform",
+   "kind": "character",
+   "action": "add",
+   "name": "Asta",
+   "show": "Black Clover",
+   "evidence": "known canon",
+   "note": "Black Asta / devil union form",
+   "trait": "can transform",
+   "accepts": [
+    "can transform"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can transform",
+   "kind": "character",
+   "action": "add",
+   "name": "Erza Scarlet",
+   "show": "Fairy Tail",
+   "evidence": "known canon",
+   "note": "Requip armor transformations",
+   "trait": "can transform",
+   "accepts": [
+    "can transform"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can transform",
+   "kind": "character",
+   "action": "add",
+   "name": "Lucy Heartfilia",
+   "show": "Fairy Tail",
+   "evidence": "known canon",
+   "note": "Star Dress forms",
+   "trait": "can transform",
+   "accepts": [
+    "can transform"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can transform",
+   "kind": "character",
+   "action": "add",
+   "name": "Rukia Kuchiki",
+   "show": "Bleach",
+   "evidence": "known canon",
+   "note": "Bankai Hakka no Togame form",
+   "trait": "can transform",
+   "accepts": [
+    "can transform"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can transform",
+   "kind": "character",
+   "action": "add",
+   "name": "Meliodas",
+   "show": "The Seven Deadly Sins",
+   "evidence": "known canon",
+   "note": "Demon Mode / Assault Mode",
+   "trait": "can transform",
+   "accepts": [
+    "can transform"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can transform",
+   "kind": "character",
+   "action": "add",
+   "name": "Satsuki Kiryuuin",
+   "show": "Kill la Kill",
+   "evidence": "known canon",
+   "note": "transforms with Junketsu",
+   "trait": "can transform",
+   "accepts": [
+    "can transform"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can transform",
+   "kind": "character",
+   "action": "add",
+   "name": "Sinbad",
+   "show": "Magi: The Labyrinth of Magic",
+   "evidence": "known canon",
+   "note": "Djinn Equip transformations",
+   "trait": "can transform",
+   "accepts": [
+    "can transform"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can transform",
+   "kind": "character",
+   "action": "add",
+   "name": "Allen Walker",
+   "show": "D.Gray-man",
+   "evidence": "known canon",
+   "note": "Crown Clown transformation",
+   "trait": "can transform",
+   "accepts": [
+    "can transform"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can transform",
+   "kind": "character",
+   "action": "add",
+   "name": "Gaara",
+   "show": "Naruto",
+   "evidence": "known canon",
+   "note": "partial/full Shukaku transformation",
+   "trait": "can transform",
+   "accepts": [
+    "can transform"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can transform",
+   "kind": "character",
+   "action": "add",
+   "name": "Majin Buu",
+   "show": "Dragon Ball Z",
+   "evidence": "known canon",
+   "note": "shifts between Fat, Super and Kid Buu",
+   "trait": "can transform",
+   "accepts": [
+    "can transform"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character who can transform",
+   "kind": "character",
+   "action": "remove",
+   "name": "Riza Hawkeye",
+   "show": "Fullmetal Alchemist: Brotherhood",
+   "trait": "can transform",
+   "evidence": "known canon",
+   "note": "no transformation ability; Envy is the shapeshifter",
+   "accepts": [
+    "can transform"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character who can transform",
+   "kind": "character",
+   "action": "remove",
+   "name": "Maes Hughes",
+   "show": "Fullmetal Alchemist: Brotherhood",
+   "trait": "can transform",
+   "evidence": "known canon",
+   "note": "Envy disguised as Hughes; Hughes himself can't",
+   "accepts": [
+    "can transform"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character who can transform",
+   "kind": "character",
+   "action": "remove",
+   "name": "Hannes",
+   "show": "Attack on Titan",
+   "trait": "can transform",
+   "evidence": "known canon",
+   "note": "human soldier, not a Titan shifter",
+   "accepts": [
+    "can transform"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character who can transform",
+   "kind": "character",
+   "action": "remove",
+   "name": "Keith Shadis",
+   "show": "Attack on Titan",
+   "trait": "can transform",
+   "evidence": "known canon",
+   "note": "human instructor, not a Titan shifter",
+   "accepts": [
+    "can transform"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character who can transform",
+   "kind": "character",
+   "action": "remove",
+   "name": "Shirase Kobuchizawa",
+   "show": "A Place Further Than the Universe",
+   "trait": "can transform",
+   "evidence": "known canon",
+   "note": "ordinary girl, no transformation",
+   "accepts": [
+    "can transform"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character who can transform",
+   "kind": "character",
+   "action": "remove",
+   "name": "Sakaki",
+   "show": "Azumanga Daioh",
+   "trait": "can transform",
+   "evidence": "known canon",
+   "note": "ordinary student, no transformation",
+   "accepts": [
+    "can transform"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name a character who can transform",
+   "kind": "character",
+   "action": "remove",
+   "name": "Satoko Houjou",
+   "show": "When They Cry",
+   "trait": "can transform",
+   "evidence": "known canon",
+   "note": "no transformation ability",
+   "accepts": [
+    "can transform"
+   ],
+   "result": "will remove"
+  }
+ ]
+}

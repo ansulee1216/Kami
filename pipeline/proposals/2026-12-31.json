@@ -1,0 +1,208 @@
+[
+ {
+  "q": "Name an anime about dancing",
+  "anime": "Dancing",
+  "kami": [
+   "Wandance",
+   "2025 · TV"
+  ],
+  "answers": [
+   [
+    "Tribe Cool Crew",
+    4,
+    "",
+    []
+   ],
+   [
+    "Brave Beats",
+    4,
+    "",
+    []
+   ],
+   [
+    "Pretty Rhythm: Aurora Dream",
+    4,
+    "",
+    []
+   ],
+   [
+    "King of Prism by PrettyRhythm",
+    4,
+    "",
+    []
+   ],
+   [
+    "Hula Fulla Dance",
+    4,
+    "",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name an anime with motorcycles",
+  "anime": "Motorcycles",
+  "kami": [
+   "Bakuon!!",
+   "2016 · TV"
+  ],
+  "answers": [
+   [
+    "Genesis Climber MOSPEADA",
+    4,
+    "",
+    []
+   ],
+   [
+    "Circuit Angel: Ketsui no Starting Grid",
+    4,
+    "",
+    []
+   ],
+   [
+    "Galactic Gale Baxingar",
+    4,
+    "",
+    []
+   ],
+   [
+    "Scared Rider Xechs",
+    4,
+    "",
+    []
+   ],
+   [
+    "Venus Wars",
+    4,
+    "",
+    []
+   ],
+   [
+    "Futari Daka",
+    4,
+    "",
+    []
+   ],
+   [
+    "Robotech",
+    4,
+    "",
+    []
+   ],
+   [
+    "One Off",
+    4,
+    "",
+    []
+   ],
+   [
+    "Bari Bari Densetsu",
+    4,
+    "",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name an anime with fairies",
+  "anime": "Fairy",
+  "kami": [
+   "Sugar Apple Fairy Tale Season 2",
+   "2023 · TV"
+  ],
+  "answers": [
+   [
+    "Bottle Fairy",
+    4,
+    "",
+    []
+   ],
+   [
+    "A Little Snow Fairy Sugar",
+    4,
+    "",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name an anime set in the desert",
+  "anime": "Desert",
+  "kami": [
+   "Sand Land: The Series",
+   "2024 · ONA"
+  ],
+  "answers": [
+   [
+    "Gun Frontier",
+    4,
+    "",
+    []
+   ],
+   [
+    "Ozma",
+    4,
+    "",
+    []
+   ],
+   [
+    "The Third: The Girl with the Blue Eye",
+    4,
+    "",
+    []
+   ],
+   [
+    "Asatir: Mirai no Mukashi Banashi",
+    4,
+    "",
+    []
+   ],
+   [
+    "Yuugo: Koushounin",
+    4,
+    "",
+    []
+   ],
+   [
+    "Combat Mecha Xabungle",
+    4,
+    "",
+    []
+   ],
+   [
+    "Wild Arms: Twilight Venom",
+    4,
+    "",
+    []
+   ],
+   [
+    "Arabian Nights: Sinbad's Adventures",
+    4,
+    "",
+    []
+   ],
+   [
+    "Venus Wars",
+    4,
+    "",
+    []
+   ],
+   [
+    "Shin Angyo Onshi",
+    4,
+    "",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name a character who can transform",
+  "trait": [
+   "can transform"
+  ],
+  "kami": [
+   "Daisuke Niwa",
+   "D.N.Angel"
+  ]
+ }
+]
