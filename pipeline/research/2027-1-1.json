@@ -1,0 +1,889 @@
+{
+ "date": "2027-1-1",
+ "items": [
+  {
+   "q": "Name an anime with alchemy",
+   "kind": "anime",
+   "action": "add",
+   "name": "Arifureta: From Commonplace to World's Strongest",
+   "evidence": "https://sportskeeda.com/anime/best-anime-watch-like-possibly-greatest-alchemist-all-time",
+   "note": "Hajime's class is Synergist (alchemy-style transmutation)",
+   "tag": "Alchemy",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with alchemy",
+   "kind": "anime",
+   "action": "add",
+   "name": "Arifureta: From Commonplace to World's Strongest Season 2",
+   "evidence": "https://sportskeeda.com/anime/best-anime-watch-like-possibly-greatest-alchemist-all-time",
+   "note": "Hajime's transmutation continues",
+   "tag": "Alchemy",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with alchemy",
+   "kind": "anime",
+   "action": "add",
+   "name": "Fate/Zero",
+   "evidence": "known canon",
+   "note": "the Einzbern are a family of alchemists; Irisviel is their homunculus",
+   "tag": "Alchemy",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with alchemy",
+   "kind": "anime",
+   "action": "add",
+   "name": "Fate/Zero Season 2",
+   "evidence": "known canon",
+   "note": "Einzbern alchemists, homunculus Irisviel",
+   "tag": "Alchemy",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with alchemy",
+   "kind": "anime",
+   "action": "add",
+   "name": "Arifureta: From Commonplace to World's Strongest Season 3",
+   "evidence": "https://sportskeeda.com/anime/best-anime-watch-like-possibly-greatest-alchemist-all-time",
+   "note": "Hajime's transmutation continues",
+   "tag": "Alchemy",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime with alchemy",
+   "kind": "anime",
+   "action": "add",
+   "name": "Fate/Apocrypha",
+   "evidence": "known canon",
+   "note": "homunculi made by Yggdmillennia alchemy; Sieg is one",
+   "tag": "Alchemy",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with alchemy",
+   "kind": "anime",
+   "action": "add",
+   "name": "Rozen Maiden",
+   "evidence": "known canon",
+   "note": "the dolls were made by the alchemist Rozen",
+   "tag": "Alchemy",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with mermaids",
+   "kind": "anime",
+   "action": "add",
+   "name": "Mermaid Forest",
+   "evidence": "https://guessanime.com/anime-with-mermaid",
+   "note": "Rumiko Takahashi's Mermaid Saga: eating mermaid flesh grants immortality",
+   "tag": "Mermaid",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with mermaids",
+   "kind": "anime",
+   "action": "add",
+   "name": "Mermaid's Scar",
+   "evidence": "https://guessanime.com/anime-with-mermaid",
+   "note": "Mermaid Saga OVA",
+   "tag": "Mermaid",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with mermaids",
+   "kind": "anime",
+   "action": "add",
+   "name": "ChaO",
+   "evidence": "https://guessanime.com/anime-with-mermaid",
+   "note": "2025 film about a mermaid princess",
+   "tag": "Mermaid",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with mermaids",
+   "kind": "anime",
+   "action": "add",
+   "name": "Seto no Hanayome Picture Drama",
+   "evidence": "https://guessanime.com/anime-with-mermaid",
+   "note": "My Bride is a Mermaid side story",
+   "tag": "Mermaid",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with mermaids",
+   "kind": "anime",
+   "action": "add",
+   "name": "Akazukin Chacha",
+   "evidence": "https://guessanime.com/anime-with-mermaid",
+   "note": "listed among mermaid anime",
+   "tag": "Mermaid",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with mermaids",
+   "kind": "anime",
+   "action": "add",
+   "name": "Go! Princess Precure",
+   "evidence": "known canon",
+   "note": "Minami Kaidou is Cure Mermaid",
+   "tag": "Mermaid",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with mermaids",
+   "kind": "anime",
+   "action": "add",
+   "name": "Fairy Tail",
+   "evidence": "known canon",
+   "note": "the celestial spirit Aquarius is a mermaid",
+   "tag": "Mermaid",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with mermaids",
+   "kind": "anime",
+   "action": "add",
+   "name": "Rosario + Vampire",
+   "evidence": "known canon",
+   "note": "the swim club members are mermaids",
+   "tag": "Mermaid",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with mermaids",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Little Mermaid (1975)",
+   "evidence": "known canon",
+   "note": "Toei's Andersen adaptation (Andersen Douwa Ningyo Hime)",
+   "tag": "Mermaid",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with mermaids",
+   "kind": "anime",
+   "action": "add",
+   "name": "Interspecies Reviewers",
+   "evidence": "known canon",
+   "note": "the reviewers visit mermaid establishments",
+   "tag": "Mermaid",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime about drawing",
+   "kind": "anime",
+   "action": "add",
+   "name": "Honey and Clover",
+   "evidence": "https://myanimelist.net/anime/genre/80/Visual_Arts",
+   "note": "art college students; Hagu is a painter",
+   "tag": "Drawing",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime about drawing",
+   "kind": "anime",
+   "action": "add",
+   "name": "Honey and Clover II",
+   "evidence": "https://myanimelist.net/anime/genre/80/Visual_Arts",
+   "note": "art college students",
+   "tag": "Drawing",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime about drawing",
+   "kind": "anime",
+   "action": "add",
+   "name": "Genshiken",
+   "evidence": "known canon",
+   "note": "Ogiue draws doujinshi; club makes a manga",
+   "tag": "Drawing",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime about drawing",
+   "kind": "anime",
+   "action": "add",
+   "name": "Genshiken 2",
+   "evidence": "known canon",
+   "note": "Ogiue's manga-artist storyline",
+   "tag": "Drawing",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime about drawing",
+   "kind": "anime",
+   "action": "add",
+   "name": "Genshiken Second Generation",
+   "evidence": "known canon",
+   "note": "Ogiue is a published manga artist; club draws doujinshi",
+   "tag": "Drawing",
+   "result": "will add tag"
+  },
+  {
+   "q": "Name an anime about drawing",
+   "kind": "anime",
+   "action": "add",
+   "name": "Comic Party",
+   "evidence": "known canon",
+   "note": "about doujinshi artists at comic markets",
+   "tag": "Drawing",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime about drawing",
+   "kind": "anime",
+   "action": "add",
+   "name": "Animation Runner Kuromi",
+   "evidence": "known canon",
+   "note": "anime production studio",
+   "tag": "Drawing",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a character with super strength",
+   "kind": "character",
+   "action": "add",
+   "name": "Levi",
+   "show": "Attack on Titan",
+   "evidence": "known canon",
+   "note": "Ackerman superhuman strength",
+   "trait": "super strength",
+   "accepts": [
+    "super strength"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with super strength",
+   "kind": "character",
+   "action": "add",
+   "name": "Mikasa Ackerman",
+   "show": "Attack on Titan",
+   "evidence": "known canon",
+   "note": "Ackerman superhuman strength",
+   "trait": "super strength",
+   "accepts": [
+    "super strength"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with super strength",
+   "kind": "character",
+   "action": "add",
+   "name": "Guts",
+   "show": "Berserk",
+   "evidence": "known canon",
+   "note": "swings the Dragonslayer",
+   "trait": "super strength",
+   "accepts": [
+    "super strength"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with super strength",
+   "kind": "character",
+   "action": "add",
+   "name": "Yuuji Itadori",
+   "show": "JUJUTSU KAISEN",
+   "evidence": "known canon",
+   "note": "superhuman physique",
+   "trait": "super strength",
+   "accepts": [
+    "super strength"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with super strength",
+   "kind": "character",
+   "action": "add",
+   "name": "Maki Zenin",
+   "show": "JUJUTSU KAISEN",
+   "evidence": "known canon",
+   "note": "Heavenly Restriction",
+   "trait": "super strength",
+   "accepts": [
+    "super strength"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with super strength",
+   "kind": "character",
+   "action": "add",
+   "name": "Touji Fushiguro",
+   "show": "JUJUTSU KAISEN Season 2",
+   "evidence": "known canon",
+   "note": "Heavenly Restriction",
+   "trait": "super strength",
+   "accepts": [
+    "super strength"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with super strength",
+   "kind": "character",
+   "action": "add",
+   "name": "Aoi Toudou",
+   "show": "JUJUTSU KAISEN",
+   "evidence": "known canon",
+   "note": "immense physical strength",
+   "trait": "super strength",
+   "accepts": [
+    "super strength"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with super strength",
+   "kind": "character",
+   "action": "add",
+   "name": "Escanor",
+   "show": "The Seven Deadly Sins: Revival of the Commandments",
+   "evidence": "known canon",
+   "note": "Sunshine: strength grows toward noon",
+   "trait": "super strength",
+   "accepts": [
+    "super strength"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with super strength",
+   "kind": "character",
+   "action": "add",
+   "name": "Vegeta",
+   "show": "Dragon Ball Z",
+   "evidence": "known canon",
+   "note": "Saiyan",
+   "trait": "super strength",
+   "accepts": [
+    "super strength"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with super strength",
+   "kind": "character",
+   "action": "add",
+   "name": "Gohan Son",
+   "show": "Dragon Ball Z",
+   "evidence": "known canon",
+   "note": "Saiyan",
+   "trait": "super strength",
+   "accepts": [
+    "super strength"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with super strength",
+   "kind": "character",
+   "action": "add",
+   "name": "Kenpachi Zaraki",
+   "show": "Bleach",
+   "evidence": "known canon",
+   "note": "monstrous strength",
+   "trait": "super strength",
+   "accepts": [
+    "super strength"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with super strength",
+   "kind": "character",
+   "action": "add",
+   "name": "Rem",
+   "show": "Re:ZERO -Starting Life in Another World-",
+   "evidence": "known canon",
+   "note": "oni strength, swings a flail",
+   "trait": "super strength",
+   "accepts": [
+    "super strength"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with super strength",
+   "kind": "character",
+   "action": "add",
+   "name": "Sebastian Michaelis",
+   "show": "Black Butler",
+   "evidence": "known canon",
+   "note": "demon butler",
+   "trait": "super strength",
+   "accepts": [
+    "super strength"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with super strength",
+   "kind": "character",
+   "action": "add",
+   "name": "Ryuuko Matoi",
+   "show": "Kill la Kill",
+   "evidence": "known canon",
+   "note": "superhuman in Senketsu",
+   "trait": "super strength",
+   "accepts": [
+    "super strength"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with super strength",
+   "kind": "character",
+   "action": "add",
+   "name": "Tohru",
+   "show": "Miss Kobayashi's Dragon Maid",
+   "evidence": "known canon",
+   "note": "dragon",
+   "trait": "super strength",
+   "accepts": [
+    "super strength"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with super strength",
+   "kind": "character",
+   "action": "add",
+   "name": "Kanna Kamui",
+   "show": "Miss Kobayashi's Dragon Maid",
+   "evidence": "known canon",
+   "note": "dragon; lifts huge loads",
+   "trait": "super strength",
+   "accepts": [
+    "super strength"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with super strength",
+   "kind": "character",
+   "action": "add",
+   "name": "Yor Forger",
+   "show": "SPY x FAMILY",
+   "evidence": "known canon",
+   "note": "superhuman strength, kicks cars",
+   "trait": "super strength",
+   "accepts": [
+    "super strength"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with super strength",
+   "kind": "character",
+   "action": "add",
+   "name": "Meruem",
+   "show": "Hunter x Hunter (2011)",
+   "evidence": "known canon",
+   "note": "Chimera Ant King",
+   "trait": "super strength",
+   "accepts": [
+    "super strength"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with super strength",
+   "kind": "character",
+   "action": "add",
+   "name": "Jin-U Seong",
+   "show": "Solo Leveling",
+   "evidence": "known canon",
+   "note": "Strength stat",
+   "trait": "super strength",
+   "accepts": [
+    "super strength"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with super strength",
+   "kind": "character",
+   "action": "add",
+   "name": "Garou",
+   "show": "One-Punch Man",
+   "evidence": "known canon",
+   "note": "monster-level martial artist",
+   "trait": "super strength",
+   "accepts": [
+    "super strength"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with super strength",
+   "kind": "character",
+   "action": "add",
+   "name": "Sakura Haruno",
+   "show": "Naruto",
+   "evidence": "known canon",
+   "note": "chakra-enhanced monstrous strength",
+   "trait": "super strength",
+   "accepts": [
+    "super strength"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with super strength",
+   "kind": "character",
+   "action": "add",
+   "name": "Gyoumei Himejima",
+   "show": "Demon Slayer: Kimetsu no Yaiba",
+   "evidence": "known canon",
+   "note": "strongest Hashira physically",
+   "trait": "super strength",
+   "accepts": [
+    "super strength"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with super strength",
+   "kind": "character",
+   "action": "add",
+   "name": "Mash Burnedead",
+   "show": "MASHLE: MAGIC AND MUSCLES",
+   "evidence": "known canon",
+   "note": "muscles instead of magic",
+   "trait": "super strength",
+   "accepts": [
+    "super strength"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with super strength",
+   "kind": "character",
+   "action": "add",
+   "name": "Baki Hanma",
+   "show": "Baki",
+   "evidence": "known canon",
+   "note": "superhuman fighter",
+   "trait": "super strength",
+   "accepts": [
+    "super strength"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with super strength",
+   "kind": "character",
+   "action": "add",
+   "name": "Yuujirou Hanma",
+   "show": "BAKI",
+   "evidence": "known canon",
+   "note": "the Ogre",
+   "trait": "super strength",
+   "accepts": [
+    "super strength"
+   ],
+   "result": "will add trait"
+  },
+  {
+   "q": "Name a character with super strength",
+   "kind": "character",
+   "action": "add",
+   "name": "Kafka Hibino",
+   "show": "Kaiju No. 8",
+   "evidence": "known canon",
+   "note": "kaiju form",
+   "trait": "super strength",
+   "accepts": [
+    "super strength"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with super strength",
+   "kind": "character",
+   "action": "add",
+   "name": "Broly",
+   "show": "Dragon Ball Super: Broly",
+   "evidence": "known canon",
+   "note": "Legendary Super Saiyan",
+   "trait": "super strength",
+   "accepts": [
+    "super strength"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a character with super strength",
+   "kind": "character",
+   "action": "remove",
+   "name": "Aladdin",
+   "show": "Magi: The Labyrinth of Magic",
+   "trait": "super strength",
+   "evidence": "known canon",
+   "note": "Aladdin is physically weak; the strength belongs to his djinn Ugo",
+   "accepts": [
+    "super strength"
+   ],
+   "result": "will remove"
+  },
+  {
+   "q": "Name an orange-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Petra Ral",
+   "show": "Attack on Titan",
+   "evidence": "https://fictionhorizon.com/?p=30550",
+   "note": "orange hair",
+   "trait": "orange hair",
+   "accepts": [
+    "orange hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an orange-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Pain",
+   "show": "Naruto",
+   "evidence": "https://fictionhorizon.com/?p=30550",
+   "note": "orange hair",
+   "trait": "orange hair",
+   "accepts": [
+    "orange hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an orange-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Chuuya Nakahara",
+   "show": "Bungo Stray Dogs",
+   "evidence": "https://fictionhorizon.com/?p=30550",
+   "note": "orange hair",
+   "trait": "orange hair",
+   "accepts": [
+    "orange hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an orange-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Chiyo Sakura",
+   "show": "Monthly Girls' Nozaki-kun",
+   "evidence": "https://fictionhorizon.com/?p=30550",
+   "note": "orange hair",
+   "trait": "orange hair",
+   "accepts": [
+    "orange hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an orange-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Nishiki Nishio",
+   "show": "Tokyo Ghoul",
+   "evidence": "https://fictionhorizon.com/?p=30550",
+   "note": "orange hair",
+   "trait": "orange hair",
+   "accepts": [
+    "orange hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an orange-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Rangiku Matsumoto",
+   "show": "Bleach",
+   "evidence": "https://fictionhorizon.com/?p=30550",
+   "note": "orange hair",
+   "trait": "orange hair",
+   "accepts": [
+    "orange hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an orange-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Escanor",
+   "show": "The Seven Deadly Sins: Revival of the Commandments",
+   "evidence": "https://fictionhorizon.com/?p=30550",
+   "note": "orange hair",
+   "trait": "orange hair",
+   "accepts": [
+    "orange hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an orange-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Itori",
+   "show": "Tokyo Ghoul",
+   "evidence": "https://fictionhorizon.com/?p=30550",
+   "note": "orange hair",
+   "trait": "orange hair",
+   "accepts": [
+    "orange hair"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an orange-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Itsuka Kendou",
+   "show": "My Hero Academia",
+   "evidence": "https://fictionhorizon.com/?p=30550",
+   "note": "orange hair",
+   "trait": "orange hair",
+   "accepts": [
+    "orange hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an orange-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Sora Takenouchi",
+   "show": "Digimon Adventure",
+   "evidence": "https://fictionhorizon.com/?p=30550",
+   "note": "orange hair",
+   "trait": "orange hair",
+   "accepts": [
+    "orange hair"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an orange-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Misty",
+   "show": "Pokémon",
+   "evidence": "https://fictionhorizon.com/?p=30550",
+   "note": "orange hair",
+   "trait": "orange hair",
+   "accepts": [
+    "orange hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an orange-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Kirino Kousaka",
+   "show": "My Little Sister Can't Be This Cute",
+   "evidence": "https://thefilibusterblog.com/ranking-the-12-most-iconic-orangehaired-anime-girls/",
+   "note": "orange hair",
+   "trait": "orange hair",
+   "accepts": [
+    "orange hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an orange-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Asuna Yuuki",
+   "show": "Sword Art Online",
+   "evidence": "https://thefilibusterblog.com/ranking-the-12-most-iconic-orangehaired-anime-girls/",
+   "note": "orange hair",
+   "trait": "orange hair",
+   "accepts": [
+    "orange hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an orange-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Kagura",
+   "show": "Gintama",
+   "evidence": "known canon",
+   "note": "orange hair",
+   "trait": "orange hair",
+   "accepts": [
+    "orange hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an orange-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Honoka Kosaka",
+   "show": "Love Live! School Idol Project",
+   "evidence": "known canon",
+   "note": "orange hair",
+   "trait": "orange hair",
+   "accepts": [
+    "orange hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an orange-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Shirley Fenette",
+   "show": "Code Geass: Lelouch of the Rebellion",
+   "evidence": "known canon",
+   "note": "orange hair",
+   "trait": "orange hair",
+   "accepts": [
+    "orange hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an orange-haired character",
+   "kind": "character",
+   "action": "add",
+   "name": "Lina Inverse",
+   "show": "Slayers",
+   "evidence": "known canon",
+   "note": "orange hair",
+   "trait": "orange hair",
+   "accepts": [
+    "orange hair"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an orange-haired character",
+   "kind": "character",
+   "action": "remove",
+   "name": "Darkness",
+   "show": "KONOSUBA -God's blessing on this wonderful world!",
+   "trait": "orange hair",
+   "evidence": "known canon",
+   "note": "Darkness has blonde hair",
+   "accepts": [
+    "orange hair"
+   ],
+   "result": "will remove"
+  }
+ ]
+}

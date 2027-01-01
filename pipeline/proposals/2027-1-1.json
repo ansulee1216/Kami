@@ -1,0 +1,132 @@
+[
+ {
+  "q": "Name an anime with alchemy",
+  "anime": "Alchemy",
+  "kami": [
+   "Atelier Escha & Logy ~Alchemists of the Dusk Sky~",
+   "2014 · TV"
+  ]
+ },
+ {
+  "q": "Name an anime with mermaids",
+  "anime": "Mermaid",
+  "kami": [
+   "Mermaid Melody: Pichi Pichi Pitch",
+   "2003 · TV"
+  ],
+  "answers": [
+   [
+    "Mermaid Forest",
+    4,
+    "",
+    []
+   ],
+   [
+    "Mermaid's Scar",
+    4,
+    "",
+    []
+   ],
+   [
+    "ChaO",
+    4,
+    "",
+    []
+   ],
+   [
+    "Seto no Hanayome Picture Drama",
+    4,
+    "",
+    []
+   ],
+   [
+    "Akazukin Chacha",
+    4,
+    "",
+    []
+   ],
+   [
+    "The Little Mermaid (1975)",
+    4,
+    "",
+    []
+   ],
+   [
+    "Interspecies Reviewers",
+    4,
+    "",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name an anime about drawing",
+  "anime": "Drawing",
+  "kami": [
+   "Hidamari Sketch x 365",
+   "2008 · TV"
+  ],
+  "answers": [
+   [
+    "Comic Party",
+    4,
+    "",
+    []
+   ],
+   [
+    "Animation Runner Kuromi",
+    4,
+    "",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name a character with super strength",
+  "trait": [
+   "super strength"
+  ],
+  "kami": [
+   "Finnian",
+   "Black Butler"
+  ],
+  "answers": [
+   [
+    "Gyomei Himejima",
+    4,
+    "Demon Slayer: Kimetsu no Yaiba",
+    []
+   ],
+   [
+    "Yujiro Hanma",
+    4,
+    "Baki",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name an orange-haired character",
+  "trait": [
+   "orange hair"
+  ],
+  "kami": [
+   "Lotte Jansson",
+   "Little Witch Academia (TV)"
+  ],
+  "answers": [
+   [
+    "Itori",
+    4,
+    "Tokyo Ghoul",
+    []
+   ],
+   [
+    "Sora Takenouchi",
+    4,
+    "Digimon Adventure",
+    []
+   ]
+  ]
+ }
+]
