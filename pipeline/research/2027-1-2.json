@@ -2,74 +2,14 @@
  "date": "2027-1-2",
  "items": [
   {
-   "q": "Name an anime with photography",
+   "q": "Name an anime about photography",
    "kind": "anime",
    "action": "add",
-   "name": "FLCL",
-   "evidence": "https://sportskeeda.com/anime/10-photographer-anime-characters-ranked-popularity",
-   "note": "Mamimi is always taking photos with her camera",
+   "name": "Tamayura: Graduation Photo",
+   "evidence": "https://www.livechart.me/anime/750",
+   "note": "Tamayura: Sotsugyou Shashin film series; Fu's photography",
    "tag": "Photography",
-   "result": "already accepted"
-  },
-  {
-   "q": "Name an anime with photography",
-   "kind": "anime",
-   "action": "add",
-   "name": "Maria-sama ga Miteru",
-   "evidence": "https://sportskeeda.com/anime/10-photographer-anime-characters-ranked-popularity",
-   "note": "Tsutako Takeshima, photography club member",
-   "tag": "Photography",
-   "result": "already accepted"
-  },
-  {
-   "q": "Name an anime with photography",
-   "kind": "anime",
-   "action": "add",
-   "name": "Eureka Seven",
-   "evidence": "https://sportskeeda.com/anime/10-photographer-anime-characters-ranked-popularity",
-   "note": "Stoner is a photographer for the ray=out magazine",
-   "tag": "Photography",
-   "result": "already accepted"
-  },
-  {
-   "q": "Name an anime with photography",
-   "kind": "anime",
-   "action": "add",
-   "name": "Kimagure Orange Road",
-   "evidence": "known canon",
-   "note": "Kyosuke Kasuga's hobby is photography",
-   "tag": "Photography",
-   "result": "already accepted"
-  },
-  {
-   "q": "Name an anime with photography",
-   "kind": "anime",
-   "action": "add",
-   "name": "Girls' Last Tour",
-   "evidence": "known canon",
-   "note": "Chito and Yuuri find a camera and take photos",
-   "tag": "Photography",
-   "result": "already accepted"
-  },
-  {
-   "q": "Name an anime with photography",
-   "kind": "anime",
-   "action": "add",
-   "name": "Tamayura: More Aggressive",
-   "evidence": "https://en.wikipedia.com/wiki/Tamayura",
-   "note": "Fu's photography continues",
-   "tag": "Photography",
-   "result": "already accepted"
-  },
-  {
-   "q": "Name an anime with photography",
-   "kind": "anime",
-   "action": "add",
-   "name": "Photo Kano",
-   "evidence": "https://en.wikipedia.com/wiki/Photo_Kano",
-   "note": "photography club premise",
-   "tag": "Photography",
-   "result": "already accepted"
+   "result": "not in database: extra answer for that day (Kami tier)"
   },
   {
    "q": "Name an anime with tanks",

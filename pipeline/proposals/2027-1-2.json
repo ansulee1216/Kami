@@ -1,10 +1,18 @@
 [
  {
-  "q": "Name an anime with photography",
+  "q": "Name an anime about photography",
   "anime": "Photography",
   "kami": [
    "Tamayura: Hitotose",
    "2011 · TV"
+  ],
+  "answers": [
+   [
+    "Tamayura: Graduation Photo",
+    4,
+    "",
+    []
+   ]
   ]
  },
  {
