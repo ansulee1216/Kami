@@ -1,0 +1,740 @@
+{
+ "date": "2027-1-2",
+ "items": [
+  {
+   "q": "Name an anime with photography",
+   "kind": "anime",
+   "action": "add",
+   "name": "FLCL",
+   "evidence": "https://sportskeeda.com/anime/10-photographer-anime-characters-ranked-popularity",
+   "note": "Mamimi is always taking photos with her camera",
+   "tag": "Photography",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with photography",
+   "kind": "anime",
+   "action": "add",
+   "name": "Maria-sama ga Miteru",
+   "evidence": "https://sportskeeda.com/anime/10-photographer-anime-characters-ranked-popularity",
+   "note": "Tsutako Takeshima, photography club member",
+   "tag": "Photography",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with photography",
+   "kind": "anime",
+   "action": "add",
+   "name": "Eureka Seven",
+   "evidence": "https://sportskeeda.com/anime/10-photographer-anime-characters-ranked-popularity",
+   "note": "Stoner is a photographer for the ray=out magazine",
+   "tag": "Photography",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with photography",
+   "kind": "anime",
+   "action": "add",
+   "name": "Kimagure Orange Road",
+   "evidence": "known canon",
+   "note": "Kyosuke Kasuga's hobby is photography",
+   "tag": "Photography",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with photography",
+   "kind": "anime",
+   "action": "add",
+   "name": "Girls' Last Tour",
+   "evidence": "known canon",
+   "note": "Chito and Yuuri find a camera and take photos",
+   "tag": "Photography",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with photography",
+   "kind": "anime",
+   "action": "add",
+   "name": "Tamayura: More Aggressive",
+   "evidence": "https://en.wikipedia.com/wiki/Tamayura",
+   "note": "Fu's photography continues",
+   "tag": "Photography",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with photography",
+   "kind": "anime",
+   "action": "add",
+   "name": "Photo Kano",
+   "evidence": "https://en.wikipedia.com/wiki/Photo_Kano",
+   "note": "photography club premise",
+   "tag": "Photography",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with tanks",
+   "kind": "anime",
+   "action": "add",
+   "name": "86 EIGHTY-SIX",
+   "evidence": "known canon",
+   "note": "Juggernaut drones and Legion tank-types",
+   "tag": "Tanks",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with tanks",
+   "kind": "anime",
+   "action": "add",
+   "name": "86 EIGHTY-SIX Part 2",
+   "evidence": "known canon",
+   "note": "Juggernauts and Legion tanks",
+   "tag": "Tanks",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with tanks",
+   "kind": "anime",
+   "action": "add",
+   "name": "Fullmetal Alchemist: Brotherhood",
+   "evidence": "known canon",
+   "note": "Amestris army tanks in the Promised Day battle",
+   "tag": "Tanks",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with tanks",
+   "kind": "anime",
+   "action": "add",
+   "name": "Nausicaä of the Valley of the Wind",
+   "evidence": "known canon",
+   "note": "Tolmekian army tanks",
+   "tag": "Tanks",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with tanks",
+   "kind": "anime",
+   "action": "add",
+   "name": "Ghost in the Shell",
+   "evidence": "known canon",
+   "note": "the spider tank finale",
+   "tag": "Tanks",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with tanks",
+   "kind": "anime",
+   "action": "add",
+   "name": "Valkyria Chronicles",
+   "evidence": "known canon",
+   "note": "Welkin commands the tank Edelweiss",
+   "tag": "Tanks",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with tanks",
+   "kind": "anime",
+   "action": "add",
+   "name": "Girls und Panzer",
+   "evidence": "https://myanimelist.net/featured/1886/Top_13_Best_Military_War_Anime_of_All_Time",
+   "note": "tank warfare sport",
+   "tag": "Tanks",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime where people swap bodies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Kokoro Connect",
+   "evidence": "https://gamerant.com/best-body-swap-anime-ranked/",
+   "note": "the club members randomly swap bodies",
+   "tag": "Body Swapping",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime where people swap bodies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Dragon Ball Z",
+   "evidence": "https://gamerant.com/best-body-swap-anime-ranked/",
+   "note": "Captain Ginyu's Body Change",
+   "tag": "Body Swapping",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime where people swap bodies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Dragon Ball Super",
+   "evidence": "known canon",
+   "note": "Zamasu takes Goku's body (Goku Black)",
+   "tag": "Body Swapping",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime where people swap bodies",
+   "kind": "anime",
+   "action": "add",
+   "name": "ONE PIECE",
+   "evidence": "https://gamerant.com/best-body-swap-anime-ranked/",
+   "note": "Law swaps the Straw Hats' bodies on Punk Hazard",
+   "tag": "Body Swapping",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime where people swap bodies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Gintama",
+   "evidence": "https://gamerant.com/best-body-swap-anime-ranked/",
+   "note": "Soul Switch arc (Gintoki and Hijikata)",
+   "tag": "Body Swapping",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime where people swap bodies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Punch Line",
+   "evidence": "https://gamerant.com/best-body-swap-anime-ranked/",
+   "note": "Yuuta's spirit swaps in and out of bodies",
+   "tag": "Body Swapping",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime where people swap bodies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Charlotte",
+   "evidence": "https://gamerant.com/best-body-swap-anime-ranked/",
+   "note": "Yuu takes over other people's bodies",
+   "tag": "Body Swapping",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime where people swap bodies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Rascal Does Not Dream of Bunny Girl Senpai",
+   "evidence": "https://gamerant.com/best-body-swap-anime-ranked/",
+   "note": "Mai and Nodoka swap bodies (eps 9-10)",
+   "tag": "Body Swapping",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime where people swap bodies",
+   "kind": "anime",
+   "action": "add",
+   "name": "JoJo's Bizarre Adventure: Golden Wind",
+   "evidence": "known canon",
+   "note": "Silver Chariot Requiem swaps everyone's souls",
+   "tag": "Body Swapping",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime where people swap bodies",
+   "kind": "anime",
+   "action": "add",
+   "name": "Atashin'chi",
+   "evidence": "https://gamerant.com/best-body-swap-anime-ranked/",
+   "note": "Mikan and her mother swap bodies (movie)",
+   "tag": "Body Swapping",
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name an anime with skeletons",
+   "kind": "anime",
+   "action": "add",
+   "name": "Bleach",
+   "evidence": "https://www.ranker.com/list/best-anime-skeleton-characters",
+   "note": "Baraggan's skeletal Resurrección",
+   "tag": "Skeleton",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with skeletons",
+   "kind": "anime",
+   "action": "add",
+   "name": "That Time I Got Reincarnated as a Slime Season 2",
+   "evidence": "https://www.ranker.com/list/best-anime-skeleton-characters",
+   "note": "Adalmann and the undead skeleton knight Alberto",
+   "tag": "Skeleton",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with skeletons",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Misfit of Demon King Academy",
+   "evidence": "https://www.ranker.com/list/best-anime-skeleton-characters",
+   "note": "Ivis Necron",
+   "tag": "Skeleton",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with skeletons",
+   "kind": "anime",
+   "action": "add",
+   "name": "Sword Art Online",
+   "evidence": "known canon",
+   "note": "the Skull Reaper boss on floor 75",
+   "tag": "Skeleton",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with skeletons",
+   "kind": "anime",
+   "action": "add",
+   "name": "Skeleton Knight in Another World",
+   "evidence": "https://www.ranker.com/list/best-anime-skeleton-characters",
+   "note": "Arc",
+   "tag": "Skeleton",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name an anime with skeletons",
+   "kind": "anime",
+   "action": "add",
+   "name": "The Ancient Magus' Bride",
+   "evidence": "https://www.ranker.com/list/best-anime-skeleton-characters",
+   "note": "Elias Ainsworth's skull head",
+   "tag": "Skeleton",
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a psychic character",
+   "kind": "character",
+   "action": "add",
+   "name": "Anya Forger",
+   "show": "SPY x FAMILY",
+   "evidence": "https://otakukart.com/50-best-anime-characters-with-telekinetic-psychic-powers/",
+   "note": "telepath",
+   "trait": "psychic",
+   "accepts": [
+    "psychic",
+    "telekinesis"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a psychic character",
+   "kind": "character",
+   "action": "add",
+   "name": "Hina",
+   "show": "HINAMATSURI",
+   "evidence": "https://otakukart.com/50-best-anime-characters-with-telekinetic-psychic-powers/",
+   "note": "telekinetic esper",
+   "trait": "psychic",
+   "accepts": [
+    "psychic",
+    "telekinesis"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a psychic character",
+   "kind": "character",
+   "action": "add",
+   "name": "Teruki Hanazawa",
+   "show": "Mob Psycho 100",
+   "evidence": "known canon",
+   "note": "esper",
+   "trait": "psychic",
+   "accepts": [
+    "psychic",
+    "telekinesis"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a psychic character",
+   "kind": "character",
+   "action": "add",
+   "name": "Shou Suzuki",
+   "show": "Mob Psycho 100 III",
+   "evidence": "known canon",
+   "note": "esper, Toichiro's son",
+   "trait": "psychic",
+   "accepts": [
+    "psychic",
+    "telekinesis"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a psychic character",
+   "kind": "character",
+   "action": "add",
+   "name": "Touichirou Suzuki",
+   "show": "Mob Psycho 100 II",
+   "evidence": "known canon",
+   "note": "Claw's boss, powerful esper",
+   "trait": "psychic",
+   "accepts": [
+    "psychic",
+    "telekinesis"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a psychic character",
+   "kind": "character",
+   "action": "add",
+   "name": "Kiyoko",
+   "show": "Akira",
+   "evidence": "known canon",
+   "note": "precognitive esper",
+   "trait": "psychic",
+   "accepts": [
+    "psychic",
+    "telekinesis"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a psychic character",
+   "kind": "character",
+   "action": "add",
+   "name": "Takashi",
+   "show": "Akira",
+   "evidence": "known canon",
+   "note": "telekinetic esper",
+   "trait": "psychic",
+   "accepts": [
+    "psychic",
+    "telekinesis"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a psychic character",
+   "kind": "character",
+   "action": "add",
+   "name": "Masaru",
+   "show": "Akira",
+   "evidence": "known canon",
+   "note": "telekinetic esper",
+   "trait": "psychic",
+   "accepts": [
+    "psychic",
+    "telekinesis"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a psychic character",
+   "kind": "character",
+   "action": "add",
+   "name": "Nana",
+   "show": "Elfen Lied",
+   "evidence": "known canon",
+   "note": "Diclonius with telekinetic vectors",
+   "trait": "psychic",
+   "accepts": [
+    "psychic",
+    "telekinesis"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a psychic character",
+   "kind": "character",
+   "action": "add",
+   "name": "Mariko",
+   "show": "Elfen Lied",
+   "evidence": "known canon",
+   "note": "Diclonius with telekinetic vectors",
+   "trait": "psychic",
+   "accepts": [
+    "psychic",
+    "telekinesis"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a psychic character",
+   "kind": "character",
+   "action": "add",
+   "name": "Kaoru Akashi",
+   "show": "Unlimited Psychic Squad",
+   "evidence": "known canon",
+   "note": "Level 7 psychokinetic",
+   "trait": "psychic",
+   "accepts": [
+    "psychic",
+    "telekinesis"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a psychic character",
+   "kind": "character",
+   "action": "add",
+   "name": "Aoi Nogami",
+   "show": "Unlimited Psychic Squad",
+   "evidence": "known canon",
+   "note": "Level 7 teleporter",
+   "trait": "psychic",
+   "accepts": [
+    "psychic",
+    "telekinesis"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a psychic character",
+   "kind": "character",
+   "action": "add",
+   "name": "Shiho Sannomiya",
+   "show": "Unlimited Psychic Squad",
+   "evidence": "known canon",
+   "note": "Level 7 psychometer",
+   "trait": "psychic",
+   "accepts": [
+    "psychic",
+    "telekinesis"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a psychic character",
+   "kind": "character",
+   "action": "add",
+   "name": "Teitoku Kakine",
+   "show": "A Certain Scientific Railgun",
+   "evidence": "known canon",
+   "note": "Level 5 esper",
+   "trait": "psychic",
+   "accepts": [
+    "psychic",
+    "telekinesis"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a psychic character",
+   "kind": "character",
+   "action": "add",
+   "name": "Shizuri Mugino",
+   "show": "A Certain Scientific Railgun S",
+   "evidence": "known canon",
+   "note": "Level 5 esper",
+   "trait": "psychic",
+   "accepts": [
+    "psychic",
+    "telekinesis"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a psychic character",
+   "kind": "character",
+   "action": "add",
+   "name": "Awaki Musujime",
+   "show": "A Certain Magical Index",
+   "evidence": "known canon",
+   "note": "teleporter esper",
+   "trait": "psychic",
+   "accepts": [
+    "psychic",
+    "telekinesis"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a psychic character",
+   "kind": "character",
+   "action": "add",
+   "name": "Haruka Kotoura",
+   "show": "Kotoura-san",
+   "evidence": "https://www.cbr.com/anime-characters-who-can-read-minds/",
+   "note": "can read minds",
+   "trait": "psychic",
+   "accepts": [
+    "psychic",
+    "telekinesis"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a psychic character",
+   "kind": "character",
+   "action": "add",
+   "name": "Sabrina",
+   "show": "Pokémon",
+   "evidence": "known canon",
+   "note": "psychic Gym Leader",
+   "trait": "psychic",
+   "accepts": [
+    "psychic",
+    "telekinesis"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a psychic character",
+   "kind": "character",
+   "action": "add",
+   "name": "Masako Hara",
+   "show": "Ghost Hunt",
+   "evidence": "known canon",
+   "note": "spirit medium",
+   "trait": "psychic",
+   "accepts": [
+    "psychic",
+    "telekinesis"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a psychic character",
+   "kind": "character",
+   "action": "add",
+   "name": "Mai Taniyama",
+   "show": "Ghost Hunt",
+   "evidence": "known canon",
+   "note": "latent ESP",
+   "trait": "psychic",
+   "accepts": [
+    "psychic",
+    "telekinesis"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a psychic character",
+   "kind": "character",
+   "action": "add",
+   "name": "Yakumo Saitou",
+   "show": "Psychic Detective Yakumo",
+   "evidence": "known canon",
+   "note": "sees spirits with his red eye",
+   "trait": "psychic",
+   "accepts": [
+    "psychic",
+    "telekinesis"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a psychic character",
+   "kind": "character",
+   "action": "add",
+   "name": "Mikoto Aiura",
+   "show": "The Disastrous Life of Saiki K.",
+   "evidence": "known canon",
+   "note": "psychic who can see auras",
+   "trait": "psychic",
+   "accepts": [
+    "psychic",
+    "telekinesis"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a psychic character",
+   "kind": "character",
+   "action": "add",
+   "name": "Reita Toritsuka",
+   "show": "The Disastrous Life of Saiki K.",
+   "evidence": "known canon",
+   "note": "spirit medium",
+   "trait": "psychic",
+   "accepts": [
+    "psychic",
+    "telekinesis"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a psychic character",
+   "kind": "character",
+   "action": "add",
+   "name": "Chiaotzu",
+   "show": "Dragon Ball",
+   "evidence": "known canon",
+   "note": "telekinesis and telepathy",
+   "trait": "psychic",
+   "accepts": [
+    "psychic",
+    "telekinesis"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a psychic character",
+   "kind": "character",
+   "action": "add",
+   "name": "Kazuma Kuwabara",
+   "show": "Yu Yu Hakusho: Ghostfiles",
+   "evidence": "known canon",
+   "note": "strong psychic awareness",
+   "trait": "psychic",
+   "accepts": [
+    "psychic",
+    "telekinesis"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a psychic character",
+   "kind": "character",
+   "action": "add",
+   "name": "Seiko Ayase",
+   "show": "DAN DA DAN",
+   "evidence": "known canon",
+   "note": "spirit medium, Momo's grandmother",
+   "trait": "psychic",
+   "accepts": [
+    "psychic",
+    "telekinesis"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a psychic character",
+   "kind": "character",
+   "action": "add",
+   "name": "Inko Midoriya",
+   "show": "My Hero Academia",
+   "evidence": "known canon",
+   "note": "Quirk: pulls small objects by telekinesis",
+   "trait": "psychic",
+   "accepts": [
+    "psychic",
+    "telekinesis"
+   ],
+   "result": "not in database: extra answer for that day (Kami tier)"
+  },
+  {
+   "q": "Name a psychic character",
+   "kind": "character",
+   "action": "add",
+   "name": "Rei Hino",
+   "show": "Sailor Moon",
+   "evidence": "known canon",
+   "note": "shrine maiden with psychic senses",
+   "trait": "psychic",
+   "accepts": [
+    "psychic",
+    "telekinesis"
+   ],
+   "result": "already accepted"
+  },
+  {
+   "q": "Name a psychic character",
+   "kind": "character",
+   "action": "add",
+   "name": "Kusuo Saiki",
+   "show": "The Disastrous Life of Saiki K.",
+   "evidence": "https://otakukart.com/50-best-anime-characters-with-telekinetic-psychic-powers/",
+   "note": "the ultimate psychic",
+   "trait": "psychic",
+   "accepts": [
+    "psychic",
+    "telekinesis"
+   ],
+   "result": "already accepted"
+  }
+ ]
+}

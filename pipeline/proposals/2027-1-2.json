@@ -1,0 +1,145 @@
+[
+ {
+  "q": "Name an anime with photography",
+  "anime": "Photography",
+  "kami": [
+   "Tamayura: Hitotose",
+   "2011 · TV"
+  ]
+ },
+ {
+  "q": "Name an anime with tanks",
+  "anime": "Tanks",
+  "kami": [
+   "Pumpkin Scissors",
+   "2006 · TV"
+  ]
+ },
+ {
+  "q": "Name an anime where people swap bodies",
+  "anime": "Body Swapping",
+  "kami": [
+   "Murder Princess",
+   "2007 · OVA"
+  ],
+  "answers": [
+   [
+    "Atashin'chi",
+    4,
+    "",
+    []
+   ]
+  ]
+ },
+ {
+  "q": "Name an anime with skeletons",
+  "anime": "Skeleton",
+  "kami": [
+   "Skull-face Bookseller Honda-san",
+   "2018 · TV SHORT"
+  ]
+ },
+ {
+  "q": "Name a psychic character",
+  "trait": [
+   "psychic",
+   "telekinesis"
+  ],
+  "kami": [
+   "Kyousuke Hyoubu",
+   "Unlimited Psychic Squad"
+  ],
+  "answers": [
+   [
+    "Touichirou Suzuki",
+    4,
+    "Mob Psycho 100 II",
+    []
+   ],
+   [
+    "Kiyoko",
+    4,
+    "Akira",
+    []
+   ],
+   [
+    "Takashi",
+    4,
+    "Akira",
+    []
+   ],
+   [
+    "Masaru",
+    4,
+    "Akira",
+    []
+   ],
+   [
+    "Mariko",
+    4,
+    "Elfen Lied",
+    []
+   ],
+   [
+    "Kaoru Akashi",
+    4,
+    "Unlimited Psychic Squad",
+    []
+   ],
+   [
+    "Aoi Nogami",
+    4,
+    "Unlimited Psychic Squad",
+    []
+   ],
+   [
+    "Shiho Sannomiya",
+    4,
+    "Unlimited Psychic Squad",
+    []
+   ],
+   [
+    "Teitoku Kakine",
+    4,
+    "A Certain Scientific Railgun",
+    []
+   ],
+   [
+    "Shizuri Mugino",
+    4,
+    "A Certain Scientific Railgun S",
+    []
+   ],
+   [
+    "Awaki Musujime",
+    4,
+    "A Certain Magical Index",
+    []
+   ],
+   [
+    "Sabrina",
+    4,
+    "Pokémon",
+    []
+   ],
+   [
+    "Masako Hara",
+    4,
+    "Ghost Hunt",
+    []
+   ],
+   [
+    "Chiaotzu",
+    4,
+    "Dragon Ball",
+    []
+   ],
+   [
+    "Inko Midoriya",
+    4,
+    "My Hero Academia",
+    []
+   ]
+  ]
+ }
+]
